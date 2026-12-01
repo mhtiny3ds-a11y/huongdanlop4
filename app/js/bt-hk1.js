@@ -697,3 +697,51 @@
     [120, 'Luyện tập 3', 4, '>; <; = ? (biểu thức)', 'sosanh', [['a)', '<', SS], ['b)', '>', SS]], 'a) 135 900 − 120 850 = 15 050 và 26 000 − 4 500 + 14 000 = 35 500 → <.\nb) 34 785 + 20 300 − 2 785 = 52 300 và 20 350 + 18 127 + 8 450 = 46 927 → >.'],
   ]);
 })(window.GV);
+
+/* ===================== BÀI 35–37 (SGK) ===================== */
+(function (GV) {
+  const A = GV.HK1_ADD, { SS } = GV.HK1_C;
+  const HANG = ['hàng đơn vị', 'hàng chục', 'hàng trăm', 'hàng nghìn', 'hàng chục nghìn', 'hàng trăm nghìn', 'hàng triệu'];
+  A('T35', 'sgk', [
+    [121, 'Luyện tập 1', 1, 'Hai kim đồng hồ tạo góc tù', 'chon', null, 'Góc tù rộng hơn góc vuông (lúc 3 giờ) nhưng chưa thẳng hàng (lúc 6 giờ). Ví dụ 4 giờ, 5 giờ, 7 giờ, 8 giờ.'],
+    [121, 'Luyện tập 1', 2, 'Tên các góc nhọn, vuông, tù trong hình', 've', null, 'Ướm ê-ke vào từng góc: hẹp hơn → nhọn; khít → vuông; rộng hơn → tù.'],
+    [121, 'Luyện tập 1', 3, 'Đo các góc của tứ giác MNPQ', 've', null, 'Đặt tâm thước đo góc trùng mỗi đỉnh, đọc số đo; tìm các cặp góc có số đo bằng nhau.'],
+    [121, 'Luyện tập 1', 4, 'Số góc nhọn, vuông, tù trong hình', 've', null, 'Đếm lần lượt ở từng đỉnh, đánh dấu góc đã đếm.'],
+    [122, 'Luyện tập 2', 1, 'Tứ giác ABCD có góc A, góc C vuông', 've', null, 'a) AB ⊥ AD; CB ⊥ CD.\nb) Cắt nhau mà không vuông góc: AB và BC; AD và DC.'],
+    [122, 'Luyện tập 2', 2, 'Vẽ hình chữ nhật, đường qua M song song AD', 've', null, 'MN song song với AD; vì AD ⊥ CD nên MN cũng vuông góc với CD (kiểm tra bằng ê-ke).'],
+    [122, 'Luyện tập 2', 3, 'Que tính: số hình thoi; que song song', 'chon', null, 'Đếm các hình 4 cạnh bằng nhau; tìm que cùng hướng với que màu đỏ.'],
+    [122, 'Luyện tập 2', 4, 'Vẽ hình rồi tô màu (theo mẫu)', 've', null, 'Đếm ô để vẽ đúng như mẫu.'],
+    [123, 'Luyện tập 3', 1, 'Hình bình hành; hình có song song và vuông góc', 'chon', null, 'Hình bình hành: hai cặp cạnh đối song song. Hình vừa song song vừa vuông góc: thường là hình chữ nhật, hình vuông, hình thang vuông.'],
+    [123, 'Luyện tập 3', 2, 'Độ dài cạnh hình bình hành, hình thoi', 've', [['DC (cm)', '5']], 'a) Hình bình hành có cạnh đối bằng nhau: DC = AB = 5 cm; BC = AD.\nb) Hình thoi có bốn cạnh bằng nhau: NP = PQ = QM = MN.'],
+    [123, 'Luyện tập 3', 3, 'Vẽ góc nhọn, góc tù (theo mẫu)', 've', null, 'Vẽ trên giấy ô vuông, kiểm tra bằng ê-ke.'],
+    [124, 'Trò chơi', 1, 'Rút que tính', 've', null, 'Chơi cùng ba mẹ; trước mỗi lượt, nhìn xem hình còn lại có hình thoi, hình bình hành nào.'],
+  ]);
+  A('T36', 'sgk', [
+    [125, 'Luyện tập 1', 1, 'Số? (yến, tạ, tấn)', 'so', [['1 tạ = ? kg', '100'], ['1 tấn = ? kg', '1000'], ['3 tạ 60 kg = ? kg', '360'], ['4 tấn = ? tạ', '40'], ['1 tấn 7 tạ = ? tạ', '17']], 'a) 10 kg; 1 yến; 10 yến = 100 kg; 1 tạ; 10 tạ = 1 000 kg; 1 tấn\nb) 200 kg; 360 kg; 40 tạ = 4 000 kg; 17 tạ'],
+    [125, 'Luyện tập 1', 2, 'Tính (yến, tạ, tấn)', 'so', [['5 yến + 7 yến', '12'], ['43 tấn − 25 tấn', '18'], ['3 tạ × 5', '15'], ['15 tạ : 3', '5'], ['15 tạ : 5', '3']], 'a) 12 yến; 18 tấn  b) 15 tạ; 5 tạ; 3 tạ'],
+    [125, 'Luyện tập 1', 3, '>; <; = ? (khối lượng)', 'sosanh', [['3 kg 250 g … 3 250 g', '=', SS], ['5 tạ 4 yến … 538 kg', '>', SS], ['2 tấn 2 tạ … 2 220 kg', '<', SS]], 'Đổi về cùng đơn vị: 3 250 g = 3 250 g; 540 kg > 538 kg; 2 200 kg < 2 220 kg.'],
+    [125, 'Luyện tập 1', 4, 'Con bò, con bê, con voi', 'giaitoan', [['Con bê (kg)', '140'], ['Con bò (kg)', '360'], ['a) Cả hai (kg)', '500'], ['b) Con voi (tấn)', '1']], 'a) 1 tạ 40 kg = 140 kg. Con bò: 140 + 220 = 360 (kg). Cả hai: 140 + 360 = 500 (kg).\nb) Con voi: 500 × 2 = 1 000 (kg) = 1 tấn.'],
+    [126, 'Luyện tập 2', 1, 'Số? (diện tích, thời gian)', 'so', [['1 m² = ? cm²', '10000'], ['5 m² = ? cm²', '50000'], ['1 dm² 6 cm² = ? cm²', '106'], ['1 m² 5 dm² = ? dm²', '105'], ['1 phút 30 giây = ? giây', '90']], 'a) 100 mm²; 1 cm²; 100 cm²; 1 dm²; 100 dm²; 10 000 cm²\nb) 200 mm²; 50 000 cm²; 400 cm²; 106 cm²; 300 dm² = 30 000 cm²; 105 dm²\nc) 60 giây; 100 năm; 90 giây; 1 thế kỉ'],
+    [126, 'Luyện tập 2', 2, 'Tính (đơn vị diện tích)', 'so', [['20 mm² + 30 mm²', '50'], ['36 cm² − 17 cm²', '19'], ['6 m² × 4', '24'], ['30 dm² : 5', '6']], '50 mm²; 19 cm²; 24 m²; 6 dm².'],
+    [126, 'Luyện tập 2', 3, '>; <; = ? (diện tích)', 'sosanh', [['2 cm² 50 mm² … 250 mm²', '=', SS], ['3 dm² 90 cm² … 4 dm²', '<', SS], ['2 m² 25 dm² … 250 dm²', '<', SS]], '250 mm² = 250 mm²; 390 cm² < 400 cm²; 225 dm² < 250 dm².'],
+    [126, 'Luyện tập 2', 4, 'Đo góc đỉnh B và đỉnh M', 've', null, 'Đặt tâm thước đo góc trùng đỉnh, một cạnh ở vạch 0, đọc số ở cạnh còn lại.'],
+    [126, 'Luyện tập 2', 5, 'Diện tích mảnh đất trồng rau', 'giaitoan', [['Chiều rộng (m)', '9'], ['Diện tích (m²)', '135']], 'Bài giải\nChiều rộng mảnh đất là:\n15 − 6 = 9 (m)\nDiện tích mảnh đất là:\n15 × 9 = 135 (m²)\nĐáp số: 135 m².'],
+  ]);
+  A('T37', 'sgk', [
+    [127, 'Luyện tập 1', 1, 'Nêu số và cách đọc số (bảng)', 'so', null, 'Ghép các chữ số theo thứ tự các hàng để viết số, rồi đọc theo từng lớp như dòng mẫu.'],
+    [127, 'Luyện tập 1', 2, 'Chữ số 7 thuộc hàng nào; giá trị chữ số 6', 'so', [['5 343 627 (chữ số 7)', 'hàng đơn vị', HANG], ['1 571 210', 'hàng chục nghìn', HANG], ['2 180 764', 'hàng chục', HANG], ['7 042 500', 'hàng triệu', HANG], ['Giá trị 6 trong 12 631', '600'], ['Giá trị 6 trong 1 263 015', '60000'], ['Giá trị 6 trong 41 263', '60'], ['Giá trị 6 trong 6 314 508', '6000000'], ['Giá trị 6 trong 276 310', '6000']], 'a) hàng đơn vị (lớp đơn vị); hàng chục nghìn (lớp nghìn); hàng chục (lớp đơn vị); hàng triệu (lớp triệu).\nb) 600; 60 000; 60; 6 000 000; 6 000.'],
+    [127, 'Luyện tập 1', 3, 'Sắp xếp các số', 'sosanh', [['a) Số bé nhất', '5216'], ['b) Số lớn nhất', '21025']], 'a) 5 216; 5 612; 6 251; 6 521.\nb) 21 025; 20 152; 12 509; 9 999.'],
+    [127, 'Luyện tập 1', 4, 'Đặt tính rồi tính', 'dattinh', [['3 675 + 2 918', '6593'], ['40 613 + 47 519', '88132'], ['7 641 − 2 815', '4826'], ['62 748 − 35 261', '27487']], '6 593; 88 132; 4 826; 27 487.'],
+    [128, 'Luyện tập 1', 5, 'Hàng rào vườn ươm (để cửa 4 m)', 'giaitoan', [['Chiều dài (m)', '90'], ['Chu vi (m)', '270'], ['Hàng rào (m)', '266']], 'Bài giải\nChiều dài khu vườn là:\n45 × 2 = 90 (m)\nChu vi khu vườn là:\n(90 + 45) × 2 = 270 (m)\nHàng rào khu vườn dài là:\n270 − 4 = 266 (m)\nĐáp số: 266 m.'],
+    [128, 'Luyện tập 2', 1, 'Đặt tính rồi tính (nhân, chia)', 'dattinh', [['23 152 × 4', '92608'], ['6 071 × 3', '18213'], ['24 185 : 5', '4837'], ['5 208 : 4', '1302']], '92 608; 18 213; 4 837; 1 302.'],
+    [128, 'Luyện tập 2', 2, 'Hình có diện tích lớn nhất; ô tô chở nhẹ nhất', 'chon', null, 'Đổi tất cả về cùng một đơn vị (mm² hoặc kg) rồi so sánh.'],
+    [129, 'Luyện tập 2', 3, 'Lớp học bơi nhiều hơn lớp bóng đá', 'giaitoan', [['Một lớp bơi', '24'], ['Một lớp bóng đá', '12'], ['Nhiều hơn', '12']], 'Bài giải\nMột lớp học bơi có số học sinh là:\n120 : 5 = 24 (học sinh)\nMột lớp học bóng đá có số học sinh là:\n60 : 5 = 12 (học sinh)\nMột lớp học bơi nhiều hơn một lớp học bóng đá số học sinh là:\n24 − 12 = 12 (học sinh)\nĐáp số: 12 học sinh.'],
+    [129, 'Luyện tập 2', 4, 'Bảng huy chương ASEAN Para Games 11', 'so', [['Tổng HCV', '65'], ['Tổng HCB', '62'], ['Tổng HCĐ', '56'], ['Môn nhiều HCV nhất', 'Bơi', ['Bơi', 'Điền kinh', 'Cờ vua', 'Cử tạ']]], 'Dòng "Tổng" của bảng: 65 HCV; 62 HCB; 56 HCĐ. Môn có nhiều HCV nhất: Bơi (27).'],
+    [129, 'Luyện tập 2', 5, 'Hai ô tô chở 5 tấn muối', 'giaitoan', [['Ô tô thứ nhất (tạ)', '27'], ['Ô tô thứ hai (tạ)', '23']], 'Bài giải\nĐổi: 5 tấn = 50 tạ.\nÔ tô thứ nhất chở được số tạ muối là:\n(50 + 4) : 2 = 27 (tạ)\nÔ tô thứ hai chở được số tạ muối là:\n27 − 4 = 23 (tạ)\nĐáp số: Ô tô thứ nhất 27 tạ; ô tô thứ hai 23 tạ.'],
+    [129, 'Luyện tập 3', 1, 'Băng giấy có bao nhiêu số chẵn', 'chon', null, 'Tìm quy luật của dãy số trên băng giấy, điền các ô "?" rồi đếm số chẵn.'],
+    [130, 'Luyện tập 3', 2, '>; <; = ? (đổi đơn vị)', 'sosanh', null, 'Đổi hai vế về cùng đơn vị rồi so sánh.'],
+    [130, 'Luyện tập 3', 3, 'Tính giá trị của biểu thức', 'bieuthuc', [['a) 78 060 : (10 − 7) + 300 045', '326065'], ['b) 26 000 + 9 015 × 6', '80090']], 'a) 78 060 : 3 + 300 045 = 26 020 + 300 045 = 326 065\nb) 26 000 + 54 090 = 80 090'],
+    [130, 'Luyện tập 3', 4, 'Đ, S? hình thoi, hình bình hành; đoạn vuông góc', 've', null, 'Kiểm tra từng hình: 4 cạnh bằng nhau → hình thoi; hai cặp cạnh đối song song → hình bình hành. Dùng ê-ke tìm đoạn vuông góc.'],
+    [130, 'Luyện tập 3', 5, 'Cây ổi và cây chuối (tổng 760, hơn 40)', 'giaitoan', [['Cây chuối', '360'], ['Cây ổi', '400']], 'Bài giải\nSố cây chuối là:\n(760 − 40) : 2 = 360 (cây)\nSố cây ổi là:\n360 + 40 = 400 (cây)\nĐáp số: 360 cây chuối; 400 cây ổi.'],
+  ]);
+})(window.GV);
