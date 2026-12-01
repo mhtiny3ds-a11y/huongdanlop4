@@ -527,3 +527,52 @@
     [89, 'Luyện tập 2', 5, 'Đổi chỗ thẻ: từ 178 265 thành 268 157', 'so', [['Số lượt ít nhất', '3']], 'Lượt 1: đổi thẻ 1 và 2 → 278 165. Lượt 2: đổi thẻ 7 và 6 → 268 175. Lượt 3: đổi thẻ 7 và 5 → 268 157. Cần ít nhất 3 lượt.'],
   ]);
 })(window.GV);
+
+/* ===================== VBT BÀI 22–25 ===================== */
+(function (GV) {
+  const A = GV.HK1_ADD;
+  const TH = 'Số lớn = (Tổng + Hiệu) : 2; Số bé = (Tổng − Hiệu) : 2.';
+  A('T22', 'vbt', [
+    [75, 'Tiết 1', 1, 'Tính rồi tô màu kết quả lớn nhất, bé nhất', 'so', null, 'Tính kết quả phép cộng trên từng trang giấy, so sánh rồi tô màu.'],
+    [75, 'Tiết 1', 2, 'Đặt tính rồi tính', 'dattinh', [['5 218 + 4 071', '9289'], ['53 728 + 6 251', '59979'], ['152 367 + 437 432', '589799'], ['360 738 + 582 352', '943090']], '9 289; 59 979; 589 799; 943 090.'],
+    [75, 'Tiết 1', 3, 'Lượt truy cập trang web hai ngày', 'giaitoan', [['a) Ngày thứ hai', '235595'], ['b) Cả hai ngày', '450977']], 'Bài giải\na) Ngày thứ hai có số lượt truy cập là:\n215 382 + 20 213 = 235 595 (lượt)\nb) Cả hai ngày có số lượt truy cập là:\n215 382 + 235 595 = 450 977 (lượt)\nĐáp số: a) 235 595 lượt; b) 450 977 lượt.'],
+    [76, 'Tiết 1', 4, 'Rô-bốt đi trên bảng vuông: số lớn nhất, bé nhất', 'so', null, 'Từ ô trung tâm, mỗi bước đi sang ô chung cạnh. Muốn số lớn nhất: chọn ô có chữ số lớn nhất ở mỗi bước; số bé nhất: chọn chữ số bé nhất (khác 0 ở bước đầu nếu cần).'],
+    [77, 'Tiết 2', 1, 'Đặt tính rồi tính', 'dattinh', [['6 705 + 826', '7531'], ['625 280 + 26 342', '651622'], ['627 924 + 128 036', '755960']], '7 531; 651 622; 755 960.'],
+    [77, 'Tiết 2', 2, 'Mua đồ chơi với 100 000 đồng', 'chon', null, 'a) Lấy 100 000 trừ giá xe buýt, xem còn đủ mua đồ chơi nào. b) Cộng giá từng cặp, chọn cặp có tổng lớn nhất.'],
+    [78, 'Tiết 2', 3, 'Viết chữ số vào ô trống (phép cộng)', 'so', null, 'Đi từ hàng đơn vị sang trái, nhớ "nhớ 1".'],
+    [78, 'Tiết 2', 4, 'Chuột túi nhảy bậc thang', 'so', null, 'Mỗi bước nhảy qua hai bậc → đánh dấu các bậc chuột túi dừng, cộng các số trên đó.'],
+  ]);
+  A('T23', 'vbt', [
+    [79, 'Tiết 1', 1, 'Đặt tính rồi tính (trừ)', 'dattinh', [['74 825 − 3 562', '71263'], ['627 395 − 416 343', '211052'], ['687 240 − 563 513', '123727']], '71 263; 211 052; 123 727.'],
+    [79, 'Tiết 1', 2, 'Máy bay đi nhiều hơn ô tô bao nhiêu mét', 'giaitoan', [['Số mét', '720000']], '800 000 − 80 000 = 720 000 (m).'],
+    [79, 'Tiết 1', 3, 'Tàu nào chở nhiều dầu hơn', 'giaitoan', [['Tàu nhiều hơn', 'Tàu màu trắng', ['Tàu màu trắng', 'Tàu màu đỏ']], ['Nhiều hơn (lít)', '162060']], 'Bài giải\nVì 247 560 > 85 500 nên tàu màu trắng chở nhiều dầu hơn và nhiều hơn:\n247 560 − 85 500 = 162 060 (l)\nĐáp số: Tàu màu trắng; 162 060 l.'],
+    [80, 'Tiết 1', 4, 'Cá voi xanh nặng hơn voi bao nhiêu', 'chon', [['Đáp án', 'A', ['A', 'B', 'C']]], '188 230 − 4 500 = 183 730 (kg). Khoanh A.'],
+    [80, 'Tiết 2', 1, 'Số? (số bị trừ, số trừ, hiệu)', 'so', [['Hiệu cột 1 (67 232 − 41 320)', '25912']], 'Hiệu = số bị trừ − số trừ; số trừ = số bị trừ − hiệu; số bị trừ = hiệu + số trừ.'],
+    [80, 'Tiết 2', 2, 'Viết chữ số vào ô trống (phép trừ)', 'so', null, 'Đi từ hàng đơn vị sang trái, nhớ "mượn 10 – trả 1".'],
+    [81, 'Tiết 2', 3, 'Cô Lan mua hoa quả, được trả lại', 'giaitoan', [['Tiền mua (đồng)', '270000'], ['Tiền trả lại (đồng)', '230000']], 'Bài giải\nCô Lan mua hoa quả hết số tiền là:\n150 000 + 120 000 = 270 000 (đồng)\nNgười bán hàng phải trả lại cô Lan số tiền là:\n500 000 − 270 000 = 230 000 (đồng)\nĐáp số: 230 000 đồng.'],
+    [81, 'Tiết 2', 4, 'Xóa một chữ số của 7 132 956', 'so', [['Số lớn nhất', '732956'], ['Số bé nhất', '132956'], ['Hiệu', '600000']], 'Xóa chữ số 1 → 732 956 (lớn nhất). Xóa chữ số 7 → 132 956 (bé nhất).\nHiệu: 732 956 − 132 956 = 600 000.'],
+  ]);
+  A('T24', 'vbt', [
+    [82, 'Tiết 1', 1, 'Viết kết quả không cần tính (đổi chỗ số hạng)', 'so', [['918 + 871', '1789'], ['1 949 + 6 311', '8260'], ['8 371 + 84', '8455']], 'Đổi chỗ các số hạng, tổng không đổi: 1 789; 8 260; 8 455.'],
+    [82, 'Tiết 1', 2, 'Tô màu biểu thức bằng a + b + c', 'so', null, 'Biểu thức có đúng ba chữ a, b, c cộng với nhau (thứ tự nào cũng được) thì bằng a + b + c.'],
+    [82, 'Tiết 1', 3, 'Nối các biểu thức có giá trị bằng nhau', 'so', null, '1 + 2 + … + 7 = 7 + 6 + … + 1; 1 935 + a = a + 1 935; a + b + c + 1 935 = 1 935 + b + a + c; 76 + 54 + 321 = 321 + 76 + 54.'],
+    [83, 'Tiết 1', 4, 'Tính bằng cách thuận tiện', 'thuantien', [['a) 8 + 9 + 2', '19'], ['b) 28 + 93 + 72', '193'], ['c) 90 + 76 + 10', '176']], 'a) (8 + 2) + 9 = 19  b) (28 + 72) + 93 = 193  c) (90 + 10) + 76 = 176  d) cộng lần lượt.'],
+    [83, 'Tiết 2', 1, 'Tính giá trị biểu thức (theo mẫu bảng)', 'bieuthuc', null, 'Tính (a + b) + c và a + (b + c) với từng dòng, thấy hai kết quả luôn bằng nhau.'],
+    [83, 'Tiết 2', 2, 'Tính bằng cách thuận tiện', 'thuantien', [['83 + 450 + 50', '583'], ['25 + 982 + 75', '1082'], ['800 + 381 + 200', '1381'], ['70 + 75 + 30 + 25', '200']], '83 + (450 + 50) = 583; (25 + 75) + 982 = 1 082; (800 + 200) + 381 = 1 381; (70 + 30) + (75 + 25) = 200.'],
+    [83, 'Tiết 2', 3, 'Viết số hoặc chữ thích hợp', 'so', [['81 + 3 + a = … + 3 + 81', 'a'], ['a + (b + c) = (a + …) + c', 'b'], ['(92 + 73) + 8 = … + (8 + 92)', '73'], ['a + b + c + d = a + b + (… + d)', 'c']], 'a; b; 73; c.'],
+    [84, 'Tiết 2', 4, 'Tính tổng bằng cách thuận tiện', 'thuantien', null, 'Ghép các số "bạn" cho tròn chục, tròn trăm trước.'],
+    [84, 'Tiết 3', 1, 'Viết số hoặc chữ thích hợp', 'so', [['a)', '817'], ['b)', '2021'], ['c)', 'a'], ['d)', '13']], 'a) 817 + 819 = 819 + 817  b) 2 021 + 2 022 = 2 022 + 2 021\nc) a + b + c = b + (c + a)  d) 87 + 15 + 13 + 85 = (87 + 13) + (15 + 85)'],
+    [84, 'Tiết 3', 2, 'Tính bằng cách thuận tiện', 'thuantien', [['b) 31 + 34 + 36 + 39', '140'], ['c) 700 + 983 + 300', '1983'], ['d) 30 + 40 + 60 + 70', '200']], 'b) (31 + 39) + (34 + 36) = 70 + 70 = 140\nc) (700 + 300) + 983 = 1 983\nd) (30 + 70) + (40 + 60) = 200'],
+    [85, 'Tiết 3', 3, 'Giá trị a + b + c + d', 'bieuthuc', [['a)', '2000'], ['b)', '200']], 'a) 400 + 999 + 600 + 1 = (400 + 600) + (999 + 1) = 2 000\nb) 75 + 80 + 20 + 25 = (75 + 25) + (80 + 20) = 200'],
+    [85, 'Tiết 3', 4, 'Số ô bán được trong ba ngày', 'giaitoan', [['Tổng số ô', '219']], 'Bài giải\nTrong ba ngày cửa hàng bán được số chiếc ô là:\n75 + 119 + 25 = 219 (chiếc)\n(Mẹo: 75 + 25 = 100.)\nĐáp số: 219 chiếc ô.'],
+  ]);
+  A('T25', 'vbt', [
+    [86, 'Tiết 1', 1, 'Gà và vịt trên sân (tổng 120, hiệu 40)', 'giaitoan', [['Số gà', '80'], ['Số vịt', '40']], TH + '\nBài giải\nSố con gà là:\n(120 + 40) : 2 = 80 (con)\nSố con vịt là:\n80 − 40 = 40 (con)\nĐáp số: 80 con gà; 40 con vịt.'],
+    [86, 'Tiết 1', 2, 'Tuổi mẹ và con (tổng 35, hơn 25)', 'giaitoan', [['Mẹ (tuổi)', '30'], ['Con (tuổi)', '5']], 'Bài giải\nTuổi mẹ năm nay là:\n(35 + 25) : 2 = 30 (tuổi)\nTuổi con năm nay là:\n30 − 25 = 5 (tuổi)\nĐáp số: Mẹ 30 tuổi; con 5 tuổi.'],
+    [86, 'Tiết 1', 3, 'Chim đậu cành dưới (tổng 28, hiệu 8)', 'giaitoan', [['Cành dưới (con)', '18']], 'Bài giải\nSố chim đậu ở cành dưới là:\n(28 + 8) : 2 = 18 (con)\nĐáp số: 18 con chim.'],
+    [87, 'Tiết 2', 1, 'Lớp học võ: nữ nhiều hơn nam 2 bạn', 'giaitoan', [['Bạn nữ', '22'], ['Bạn nam', '20']], 'Bài giải\nSố bạn nữ là:\n(42 + 2) : 2 = 22 (bạn)\nSố bạn nam là:\n22 − 2 = 20 (bạn)\nĐáp số: 22 bạn nữ; 20 bạn nam.'],
+    [87, 'Tiết 2', 2, 'Diện tích hình chữ nhật (nửa chu vi 15 cm)', 'giaitoan', [['Chiều dài (cm)', '9'], ['Chiều rộng (cm)', '6'], ['Diện tích (cm²)', '54']], 'Bài giải\nChiều dài hình chữ nhật là:\n(15 + 3) : 2 = 9 (cm)\nChiều rộng hình chữ nhật là:\n9 − 3 = 6 (cm)\nDiện tích hình chữ nhật là:\n9 × 6 = 54 (cm²)\nĐáp số: 54 cm².'],
+    [88, 'Tiết 2', 3, 'Ba đợt tham quan (170 học sinh)', 'giaitoan', [['Hai đợt đầu', '120'], ['Đợt thứ nhất', '65'], ['Đợt thứ hai', '55']], 'Bài giải\nSố học sinh đi đợt một và đợt hai là:\n170 − 50 = 120 (học sinh)\nSố học sinh đợt thứ nhất là:\n(120 + 10) : 2 = 65 (học sinh)\nSố học sinh đợt thứ hai là:\n65 − 10 = 55 (học sinh)\nĐáp số: Đợt 1: 65; đợt 2: 55; đợt 3: 50 học sinh.'],
+    [88, 'Tiết 2', 4, 'Hai số chẵn liên tiếp có tổng 46', 'giaitoan', [['Số lớn', '24'], ['Số bé', '22']], 'Hai số chẵn liên tiếp hơn kém nhau 2.\nSố lớn: (46 + 2) : 2 = 24. Số bé: 24 − 2 = 22.'],
+  ]);
+})(window.GV);
