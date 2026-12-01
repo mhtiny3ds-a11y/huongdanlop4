@@ -322,3 +322,74 @@
     [56, 'Tiết 3', 5, 'Ghép chữ số theo vòng đời chuồn chuồn', 'so', null, 'Sắp xếp theo thứ tự thời gian, chữ số 3 đứng ngay trước 7, chữ số 5 đứng cuối.'],
   ]);
 })(window.GV);
+
+/* ===================== BÀI 17–21 (SGK) ===================== */
+(function (GV) {
+  const A = GV.HK1_ADD, { ABCD } = GV.HK1_C;
+  const TK = ['Thế kỉ X', 'Thế kỉ XIII', 'Thế kỉ XIV', 'Thế kỉ XVII', 'Thế kỉ XIX', 'Thế kỉ XX', 'Thế kỉ XXI', 'Thế kỉ XXIII'];
+  const DOI = 'Bậc thang khối lượng: tấn → tạ → yến → kg, mỗi bậc gấp 10. Lớn → nhỏ: nhân; nhỏ → lớn: chia. "4 yến 5 kg": đổi 4 yến ra kg rồi cộng thêm 5 kg.';
+  const DT = 'Đơn vị diện tích: m² → dm² → cm² → mm², mỗi bậc gấp 100.';
+  A('T17', 'sgk', [
+    [56, 'Hoạt động', 1, 'Chọn số cân nặng thích hợp với mỗi con vật', 'so', null, 'Con vật nhỏ (như mèo) khoảng 4 kg; con vật to dần chọn 4 yến (40 kg), 4 tạ (400 kg); con voi khoảng 4 tấn.'],
+    [57, 'Hoạt động', 2, 'Số? (đổi yến, tạ, tấn)', 'so', [['2 yến = ? kg', '20'], ['20 kg = ? yến', '2'], ['3 tạ = ? kg', '300'], ['4 tạ = ? yến', '40'], ['2 tấn = ? kg', '2000'], ['3 tấn = ? tạ', '30']], DOI + '\na) 20 kg; 2 yến  b) 300 kg; 3 tạ; 40 yến; 4 tạ  c) 2 000 kg; 2 tấn; 30 tạ; 3 tấn'],
+    [57, 'Hoạt động', 3, 'Tính (có đơn vị đo)', 'so', [['a) 45 tấn − 18 tấn', '27'], ['b) 17 tạ + 36 tạ', '53'], ['c) 25 yến × 4', '100'], ['d) 138 tấn : 3', '46']], 'Tính như số bình thường, viết thêm đơn vị.\na) 27 tấn  b) 53 tạ  c) 100 yến  d) 46 tấn'],
+    [57, 'Hoạt động', 4, 'Voi con nặng khoảng 120 kg (làm tròn đến chục)', 'chon', [['Đáp án', 'B', ABCD]], 'A = 130 kg; B = 117 kg → làm tròn 120 kg; C = 102 kg → 100 kg; D = 109 kg → 110 kg. Chọn B.'],
+    [57, 'Luyện tập', 1, 'Xác định cân nặng mỗi con vật', 'so', null, '1 tấn = 1 000 kg < 1 300 kg < 2 tấn = 2 000 kg. Hươu cao cổ ở giữa → 1 300 kg. Con "nhẹ hơn hươu" nặng 1 tấn; con "nặng hơn hươu" nặng 2 tấn.'],
+    [58, 'Luyện tập', 2, 'Số? (đổi đơn vị kép)', 'so', [['a) 4 yến 5 kg', '45'], ['b) 5 tạ 5 kg', '505'], ['c) 6 tấn 40 kg', '6040'], ['d) 3 tạ 2 yến (yến)', '32'], ['e) 5 tấn 2 tạ (tạ)', '52'], ['g) 4 tấn 50 yến (yến)', '450']], DOI + '\na) 45 kg  b) 505 kg  c) 6 040 kg  d) 32 yến  e) 52 tạ  g) 450 yến'],
+    [58, 'Luyện tập', 3, 'Câu đúng về con vật sau ô cửa', 'chon', [['Đáp án', 'C', ['A', 'B', 'C']]], 'A sai (bò nặng 2 tạ = 200 kg, và chỉ "có thể"). B sai (dê đen 30 kg). C đúng: dê trắng 6 yến = 60 kg.'],
+    [58, 'Luyện tập', 4, 'Xe chở thêm 90 thùng na dai được không', 'giaitoan', [['Xe còn chở thêm được (kg)', '400'], ['90 thùng nặng (kg)', '450'], ['Chở được không?', 'Không', ['Có', 'Không']]], 'Bài giải\nĐổi: 7 tạ = 700 kg.\nXe còn chở thêm được số ki-lô-gam là:\n700 − 300 = 400 (kg)\n90 thùng na dai cân nặng là:\n5 × 90 = 450 (kg)\nVì 450 > 400 nên xe không chở thêm được 90 thùng na dai.'],
+    [59, 'Luyện tập', 5, 'Cân nặng chim cánh cụt con', 'giaitoan', [['Chim con (kg)', '20']], '1 tạ = 100 kg. Chim cánh cụt con nặng: 100 − 80 = 20 (kg).'],
+    [59, 'Luyện tập', 6, 'Tính (yến, tạ, tấn)', 'so', [['a) 124 tấn + 76 tấn', '200'], ['b) 365 yến − 199 yến', '166'], ['c) 20 tấn × 5', '100'], ['d) 2 400 tạ : 8', '300']], 'a) 200 tấn  b) 166 yến  c) 100 tấn  d) 300 tạ'],
+    [59, 'Luyện tập', 7, 'Voi con 150 kg đi qua cây cầu nào', 'so', null, 'Đổi số ghi trên mỗi cầu ra kg. Voi chỉ đi qua cầu chịu được từ 150 kg trở lên; nối các cầu đó thành đường đi.'],
+    [59, 'Luyện tập', 8, 'Ba người qua sông, thuyền chở tối đa 1 tạ', 'so', null, '1 tạ = 100 kg. Ghép đôi được: 50 + 45 = 95; 52 + 45 = 97 (52 + 50 = 102 thì quá).\nCách đi: người 50 kg và 45 kg sang trước; người 45 kg quay về; người 52 kg sang một mình; người 50 kg quay về; người 50 kg và 45 kg sang. Xong!'],
+  ]);
+  A('T18', 'sgk', [
+    [60, 'Hoạt động', 1, 'Hoàn thành bảng đọc – viết (dm²)', 'so', [['Ba trăm bốn mươi đề-xi-mét vuông', '340'], ['Năm nghìn đề-xi-mét vuông', '5000']], '340 dm²; 1 005 dm² đọc là "Một nghìn không trăm linh năm đề-xi-mét vuông"; 5 000 dm².'],
+    [61, 'Hoạt động', 2, 'Số? (dm² và cm²)', 'so', [['3 dm² = ? cm²', '300'], ['300 cm² = ? dm²', '3'], ['6 dm² = ? cm²', '600'], ['6 dm² 50 cm² = ? cm²', '650']], DT + '\n300 cm²; 3 dm²; 600 cm²; 6 dm²; 650 cm².'],
+    [61, 'Hoạt động', 3, 'So sánh diện tích hình vuông và hình chữ nhật', 'chon', null, 'Đổi cạnh về cùng đơn vị (2 dm = 20 cm), tính diện tích từng hình rồi so sánh.'],
+    [62, 'Hoạt động', 1, 'Chọn số đo phù hợp với cách đọc', 'so', [['Bốn mươi ba mét vuông', '43 m²', ['43 m²', '43 dm²', '43 cm²', '260 m²']], ['Hai trăm sáu mươi mét vuông', '260 m²', ['43 m²', '43 dm²', '43 cm²', '260 m²']], ['Bốn mươi ba đề-xi-mét vuông', '43 dm²', ['43 m²', '43 dm²', '43 cm²', '260 m²']]], '43 m²; 260 m²; 43 dm²; 43 cm².'],
+    [62, 'Hoạt động', 2, 'Số đo diện tích phù hợp với đồ vật', 'so', [['Mặt bàn', '1 m²', ['3 dm²', '1 m²', '6 cm²']], ['Cục tẩy', '6 cm²', ['3 dm²', '1 m²', '6 cm²']], ['Bìa sách', '3 dm²', ['3 dm²', '1 m²', '6 cm²']]], 'Mặt bàn: 1 m². Cục tẩy: 6 cm². Bìa sách: 3 dm².'],
+    [62, 'Hoạt động', 3, 'Số? (m² và dm²)', 'so', [['1 m² = ? dm²', '100'], ['5 m² = ? dm²', '500'], ['500 dm² = ? m²', '5'], ['1 m² 50 dm² = ? dm²', '150'], ['4 m² 20 dm² = ? dm²', '420'], ['3 m² 9 dm² = ? dm²', '309']], DT + '\na) 100; 500; 5  b) 150; 420; 309'],
+    [63, 'Hoạt động', 1, 'Hoàn thành bảng đọc – viết (mm²)', 'so', [['Hai trăm linh tư mi-li-mét vuông', '204'], ['Mười nghìn mi-li-mét vuông', '10000']], '204 mm²; 2 040 mm² đọc là "Hai nghìn không trăm bốn mươi mi-li-mét vuông"; 10 000 mm².'],
+    [63, 'Hoạt động', 2, 'Số? (cm² và mm²)', 'so', [['1 cm² = ? mm²', '100'], ['2 cm² = ? mm²', '200'], ['200 mm² = ? cm²', '2'], ['1 cm² 30 mm² = ? mm²', '130'], ['8 cm² 5 mm² = ? mm²', '805'], ['7 cm² 14 mm² = ? mm²', '714']], 'a) 100; 200; 2  b) 130; 805; 714'],
+    [63, 'Hoạt động', 3, 'Diện tích một nhãn vở khoảng', 'chon', [['Đáp án', 'B', ABCD]], 'Nhãn vở to cỡ vài ngón tay → khoảng 15 cm². Chọn B.'],
+    [64, 'Luyện tập', 1, 'Diện tích tấm pin ghép từ hai tấm 1 m²', 'chon', [['Đáp án', 'B', ABCD]], 'Hai tấm vuông cạnh 1 m có diện tích 1 m² + 1 m² = 2 m² = 200 dm². Chọn B.'],
+    [64, 'Luyện tập', 2, 'Hình nào là phòng khách nhà Nam', 'so', null, 'Tính diện tích từng hình. Hai hình có diện tích bằng nhau là nhà Mai và nhà Việt; hình còn lại là nhà Nam.'],
+    [64, 'Luyện tập', 3, 'Số tấm gỗ lát sàn phòng 3 m × 3 m', 'giaitoan', [['Diện tích sàn (dm²)', '900'], ['Diện tích 1 tấm gỗ (dm²)', '5'], ['Số tấm gỗ', '180']], 'Bài giải\nĐổi: 3 m = 30 dm.\nDiện tích mặt sàn là:\n30 × 30 = 900 (dm²)\nDiện tích một tấm gỗ là:\n5 × 1 = 5 (dm²)\nSố tấm gỗ cần dùng là:\n900 : 5 = 180 (tấm)\nĐáp số: 180 tấm gỗ.'],
+  ]);
+  A('T19', 'sgk', [
+    [67, 'Hoạt động', 1, 'Số? (giây, phút, thế kỉ, năm)', 'so', [['3 phút = ? giây', '180'], ['180 giây = ? phút', '3'], ['4 thế kỉ = ? năm', '400'], ['400 năm = ? thế kỉ', '4']], 'a) 60 giây; 180 giây; 1 phút; 3 phút  b) 100 năm; 400 năm; 1 thế kỉ; 4 thế kỉ'],
+    [67, 'Hoạt động', 2, 'Năm sinh nhân vật thuộc thế kỉ nào', 'so', [['Trần Hưng Đạo (1228)', 'Thế kỉ XIII', TK], ['Nguyễn Trãi (1380)', 'Thế kỉ XIV', TK], ['Phan Bội Châu (1867)', 'Thế kỉ XIX', TK], ['Đinh Bộ Lĩnh (924)', 'Thế kỉ X', TK]], 'Bỏ hai chữ số cuối rồi cộng thêm 1: 1228 → 12 + 1 = XIII; 1380 → XIV; 1867 → XIX; 924 → 9 + 1 = X.'],
+    [67, 'Hoạt động', 3, 'Năm Canh Tý tiếp theo sau 1900', 'so', [['Năm đó', '1960'], ['Thế kỉ', 'Thế kỉ XX', TK]], '1900 + 60 = 1960. Năm 1960 thuộc thế kỉ XX.'],
+    [67, 'Luyện tập', 1, 'Số? (ngày, giờ, tuần, phút, giây)', 'so', [['5 ngày = ? giờ', '120'], ['2 tuần = ? ngày', '14'], ['4 giờ 10 phút = ? phút', '250'], ['2 giờ = ? phút', '120'], ['28 ngày = ? tuần', '4'], ['2 phút 11 giây = ? giây', '131']], '1 ngày = 24 giờ; 1 tuần = 7 ngày; 1 giờ = 60 phút; 1 phút = 60 giây.\na) 120 giờ; 14 ngày; 250 phút  b) 120 phút; 4 tuần; 131 giây'],
+    [68, 'Luyện tập', 2, 'Năm thành lập Sài Gòn, thuộc thế kỉ nào', 'giaitoan', [['Năm thành lập', '1698'], ['Thế kỉ', 'Thế kỉ XVII', TK]], 'Thành phố được thành lập năm: 1998 − 300 = 1698. Năm 1698 thuộc thế kỉ XVII.'],
+    [68, 'Luyện tập', 3, 'Chọn thời gian cho mỗi sự việc', 'so', [['Nam chạy 100 m', '20 giây', ['20 giây', '1 giờ', '78 năm']], ['Chuyến bay Hà Nội – Đà Nẵng', '1 giờ', ['20 giây', '1 giờ', '78 năm']], ['Tuổi cây gỗ đỏ', '78 năm', ['20 giây', '1 giờ', '78 năm']]], 'Nam chạy 100 m: 20 giây. Chuyến bay: 1 giờ. Tuổi cây gỗ đỏ: 78 năm.'],
+    [68, 'Luyện tập', 4, 'Số chuyến bay từ 2001 đến hết 2009', 'giaitoan', [['Số năm', '9'], ['Số chuyến bay', '3600']], 'Từ đầu năm 2001 đến hết năm 2009 có 9 năm.\nSố chuyến bay: 400 × 9 = 3 600 (chuyến).'],
+    [68, 'Luyện tập', 5, 'Năm nhuận của thế kỉ XXI', 'so', [['a) Số năm nhuận', '24'], ['b) Năm cuối thế kỉ XX', '2000']], 'a) 2004, 2008, …, 2096: cứ 4 năm một lần → (2096 − 2004) : 4 + 1 = 24 năm nhuận.\nb) Năm cuối cùng của thế kỉ XX là năm 2000.'],
+  ]);
+  A('T20', 'sgk', [
+    [69, 'Luyện tập 1', 1, 'Cân nặng cát mịn; tổng có đủ 1 tạ không', 'chon', null, 'Đọc số trên mỗi bao, đổi về cùng đơn vị (1 yến = 10 kg; 1 tạ = 100 kg) rồi cộng và so sánh.'],
+    [69, 'Luyện tập 1', 2, 'Diện tích tấm bìa vuông cạnh 3 dm', 'chon', [['Đáp án', 'C', ABCD]], '3 × 3 = 9 (dm²). Chọn C (9 dm²).'],
+    [69, 'Luyện tập 1', 3, 'Chai nào lọc nước nhanh nhất', 'so', [['Chai cần ít thời gian nhất', 'Chai C', ['Chai A', 'Chai B', 'Chai C']]], 'Đổi ra giây: A = 250 giây; B = 4 phút = 240 giây; C = 3 phút 50 giây = 230 giây. Chai C nhanh nhất.'],
+    [70, 'Luyện tập 1', 4, 'Tự làm chai lọc nước ở nhà', 've', null, 'Làm cùng ba mẹ, bấm giờ xem lọc 100 ml nước hết bao nhiêu giây.'],
+    [70, 'Luyện tập 2', 1, 'Tấm gỗ biển tên trại; vị trí dựng trại', 'chon', [['a) Diện tích tấm gỗ khoảng', 'C', ABCD]], 'a) Biển tên trại cỡ một mặt bàn nhỏ → khoảng 40 dm². Chọn C.\nb) Tính diện tích từng vị trí (dài × rộng) rồi chọn vị trí lớn nhất.'],
+    [70, 'Luyện tập 2', 2, 'Mua 3 bộ dây đèn: dùng tờ tiền nào', 'chon', [['Tổng tiền (đồng)', '100000']], '30 000 + 34 000 + 36 000 = 100 000 (đồng). Chọn tờ 100 000 đồng.'],
+    [71, 'Luyện tập 2', 3, 'Trò chơi mua bán', 've', null, 'Cộng giá các đồ chọn mua, đưa tiền và tính tiền thừa = tiền đưa − tiền phải trả.'],
+    [72, 'Luyện tập 3', 1, 'Giá vé trò chơi cho cả gia đình', 'giaitoan', null, 'Giá vé 1 lượt × số người trong gia đình = tổng số tiền.'],
+    [72, 'Luyện tập 3', 2, 'Cân nặng con vật em thích (đổi ra kg)', 'so', [['6 yến 6 kg = ? kg', '66'], ['1 tấn 200 kg = ? kg', '1200']], '6 yến 6 kg = 66 kg; 1 tấn 200 kg = 1 200 kg.'],
+    [72, 'Luyện tập 3', 3, 'Diện tích khu vườn hoa hồng', 'chon', null, 'Đọc các kích thước trên hình, tính diện tích (dài × rộng), chọn đáp án đúng.'],
+    [72, 'Luyện tập 3', 4, 'Cây trồng năm 1864 thuộc thế kỉ nào', 'so', [['Thế kỉ', 'Thế kỉ XIX', TK]], '1864 → 18 + 1 = XIX.'],
+  ]);
+  A('T21', 'sgk', [
+    [73, 'Luyện tập 1', 1, 'Số? (đổi đơn vị diện tích)', 'so', [['8 m² = ? dm²', '800'], ['800 dm² = ? m²', '8'], ['2 dm² = ? cm²', '200'], ['3 cm² = ? mm²', '300']], 'a) 800 dm²; 8 m²  b) 200 cm²; 2 dm²  c) 300 mm²; 3 cm²'],
+    [73, 'Luyện tập 1', 2, 'Số? (đổi đơn vị khối lượng)', 'so', [['7 yến 3 kg', '73'], ['2 yến 5 kg', '25'], ['4 tạ 15 kg', '415'], ['3 tạ 3 yến (yến)', '33'], ['5 tấn (yến)', '500'], ['1 tấn 89 kg', '1089']], 'a) 73 kg; 25 kg  b) 415 kg; 33 yến  c) 500 yến; 1 089 kg'],
+    [73, 'Luyện tập 1', 3, 'Thửa ruộng 4 000 m² chia bốn phần', 'giaitoan', [['a) Mỗi phần (m²)', '1000'], ['b) Thu hoạch (tạ)', '28']], 'a) 4 000 : 4 = 1 000 (m²).\nb) 4 000 m² gồm 4 lần 1 000 m², thu được 7 × 4 = 28 (tạ thóc).'],
+    [74, 'Luyện tập 1', 4, 'Nam chạy hai vòng hết bao nhiêu giây', 'giaitoan', [['Một vòng (giây)', '150'], ['Hai vòng (giây)', '300']], '2 phút 30 giây = 120 + 30 = 150 giây. Hai vòng: 150 × 2 = 300 (giây).'],
+    [74, 'Luyện tập 1', 5, 'Chọn cân nặng thích hợp cho đồ vật', 'so', null, 'Nghĩ thật: gói nhỏ khoảng 500 g; bao gạo khoảng 5 yến; xe tải lớn 50 tạ; con tàu thủy khoảng 5 000 tấn.'],
+    [74, 'Luyện tập 2', 1, 'Số? (thế kỉ – năm, phút – giây)', 'so', [['5 thế kỉ = ? năm', '500'], ['500 năm = ? thế kỉ', '5'], ['5 phút = ? giây', '300'], ['300 giây = ? phút', '5']], '500 năm; 5 thế kỉ; 300 giây; 5 phút.'],
+    [74, 'Luyện tập 2', 2, 'Cân nặng con vật trong thực tế', 'so', null, 'Con vật nhỏ xíu (côn trùng, chim sâu) chỉ vài gam; mèo khoảng vài ki-lô-gam; voi vài tấn.'],
+    [75, 'Luyện tập 2', 3, 'Diện tích bảng mạch máy tính', 'giaitoan', null, 'Đọc chiều dài, chiều rộng trên hình (cùng đơn vị cm), diện tích = dài × rộng (cm²).'],
+    [75, 'Luyện tập 2', 4, 'Số đo diện tích phù hợp với bề mặt', 'so', null, 'Bề mặt nhỏ (con tem) → mm²; mặt bàn → dm²; sân bóng, mảnh vườn lớn → m².'],
+    [75, 'Luyện tập 2', 5, 'Kỉ niệm 500 năm động cơ hơi nước (1782)', 'giaitoan', [['Năm kỉ niệm', '2282'], ['Thế kỉ', 'Thế kỉ XXIII', TK]], '1782 + 500 = 2282. Năm 2282 thuộc thế kỉ XXIII.'],
+  ]);
+})(window.GV);
