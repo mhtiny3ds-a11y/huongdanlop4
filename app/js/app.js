@@ -519,7 +519,7 @@
     on('#tw', 'click', () => startTwin([e.id]));
   }
   function matchAns(v, a) {
-    const n = x => norm(String(x)).replace(/[\s.,]/g, '').replace(/[−–]/g, '-').replace(/×/g, 'x');
+    const n = x => norm(String(x)).replace(/[\s.,;()]/g, '').replace(/[−–]/g, '-').replace(/×/g, 'x');
     return (Array.isArray(a) ? a : [a]).some(x => n(x) === n(v));
   }
   function markEx(l, src) {

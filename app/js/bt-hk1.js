@@ -774,11 +774,117 @@
     [122, 'Tiết 2', 4, 'Tính bằng cách thuận tiện', 'thuantien', [['a)', '39900'], ['b)', '3500']], 'a) (25 360 + 4 540) + (5 300 + 4 700) = 29 900 + 10 000 = 39 900\nb) (4 800 + 2 450) + 3 500 − 7 250 = 7 250 + 3 500 − 7 250 = 3 500'],
     [122, 'Tiết 3', 1, 'Đặt tính rồi tính', 'dattinh', [['187 250 + 16 593', '203843'], ['307 864 − 146 160', '161704'], ['746 237 + 24 253', '770490']], '203 843; 161 704; 770 490.'],
     [123, 'Tiết 3', 2, 'Đ, S? (tính nhẩm)', 'tinhnham', [['a) 130 000 + 170 000 = 300 000', 'Đ', DS], ['b) 800 000 − 250 000 = 450 000', 'S', DS], ['c) 12 000 000 − 5 000 000 − 2 000 000 = 5 000 000', 'Đ', DS]], 'a) Đ  b) S (đúng là 550 000)  c) Đ'],
-    [123, 'Tiết 3', 3, 'Số ghế màu xanh, màu đỏ (tổng – hiệu)', 'giaitoan', null, 'Đọc tổng số ghế và số ghế màu đỏ ít hơn (hoặc nhiều hơn); dùng công thức tổng – hiệu.'],
+    [123, 'Tiết 3', 3, 'Thuỷ thu dọn 43 ghế xanh và đỏ', 'giaitoan', [['Ghế xanh', '24'], ['Ghế đỏ', '19']], 'Bài giải\nSố ghế màu xanh là:\n(43 + 5) : 2 = 24 (cái)\nSố ghế màu đỏ là:\n24 − 5 = 19 (cái)\nĐáp số: 24 ghế xanh; 19 ghế đỏ.'],
     [123, 'Tiết 3', 4, '>; <; = ? (biểu thức)', 'sosanh', [['a)', '>', SS], ['b)', '<', SS]], 'a) 91 080 + 2 050 − 4 000 = 89 130 và 186 013 − 100 000 = 86 013 → >.\nb) 27 569 + 200 124 − 5 569 = 222 124 và 1 034 400 + 200 651 + 2 600 = 1 237 651 → <.'],
   ]);
   A('T36', 'vbt', [
     [129, 'Tiết 1', 1, 'Số? (tạ, tấn, yến, kg)', 'so', [['2 tạ = ? yến', '20'], ['2 tạ = ? kg', '200'], ['2 tấn = ? tạ', '20'], ['2 tấn = ? kg', '2000']], '2 tạ = 20 yến = 200 kg; 200 kg = 2 tạ; 2 tấn = 20 tạ = 2 000 kg; 2 000 kg = 2 tấn.'],
-    [129, 'Tiết 1', 2, '>; <; = ? (khối lượng)', 'sosanh', [['a) 4 kg 120 g … 4 125 g', '<', SS], ['b) 6 tạ 5 yến … 649 kg', '>', SS]], 'a) 4 120 g < 4 125 g  b) 650 kg > 649 kg'],
+    [129, 'Tiết 1', 2, 'Số? (cộng, trừ, nhân, chia đơn vị khối lượng)', 'tinhnham', [['15 yến + 8 yến', '23'], ['25 tấn − 17 tấn', '8'], ['4 tạ × 6', '24'], ['45 tạ : 5', '9']], 'Tính như với số tự nhiên rồi viết tên đơn vị: 23 yến; 8 tấn; 24 tạ; 9 tạ.'],
+    [129, 'Tiết 1', 3, '>; <; = ? (khối lượng)', 'sosanh', [['a) 4 kg 120 g … 4 125 g', '<', SS], ['b) 6 tạ 5 yến … 649 kg', '>', SS], ['c) 3 tấn 70 kg … 3 700 kg', '<', SS]], 'Đổi về cùng đơn vị rồi so sánh.\na) 4 120 g < 4 125 g  b) 650 kg > 649 kg  c) 3 070 kg < 3 700 kg'],
+    [129, 'Tiết 1', 4, 'Con bò 4 tạ 20 kg, con trâu nặng hơn 160 kg; con voi', 'giaitoan', [['a) Bò và trâu (kg)', '1000'], ['b) Con voi (tấn)', '2']], 'Bài giải\na) Đổi: 4 tạ 20 kg = 420 kg\nCon trâu cân nặng là:\n420 + 160 = 580 (kg)\nCon bò và con trâu cân nặng tất cả là:\n420 + 580 = 1 000 (kg)\nb) Con voi cân nặng là:\n1 000 × 2 = 2 000 (kg)\n2 000 kg = 2 tấn\nĐáp số: a) 1 000 kg; b) 2 tấn.'],
+    [130, 'Tiết 2', 1, 'Số? (diện tích, thời gian)', 'so', [['2 cm² = ? mm²', '200'], ['300 mm² = ? cm²', '3'], ['2 dm² = ? cm²', '200'], ['300 cm² = ? dm²', '3'], ['2 m² = ? dm²', '200'], ['3 m² = ? cm²', '30000'], ['2 dm² 4 cm² = ? cm²', '204'], ['3 m² 7 dm² = ? dm²', '307'], ['4 phút 15 giây = ? giây', '255'], ['500 năm = ? thế kỉ', '5']], 'Nhớ: 1 cm² = 100 mm²; 1 dm² = 100 cm²; 1 m² = 100 dm² = 10 000 cm²; 1 phút = 60 giây; 1 thế kỉ = 100 năm.\na) 200; 3; 200; 3; 200; 30 000  b) 300; 60 000; 500; 204; 700 và 70 000; 307  c) 60; 200; 255; 5'],
+    [130, 'Tiết 2', 2, 'Số? (tính với đơn vị diện tích)', 'tinhnham', [['70 mm² + 20 mm²', '90'], ['42 cm² − 23 cm²', '19'], ['8 m² × 5', '40'], ['42 dm² : 7', '6']], '90 mm²; 19 cm²; 40 m²; 6 dm².'],
+    [131, 'Tiết 2', 3, '>; <; = ? (diện tích)', 'sosanh', [['a) 4 cm² 30 mm² … 430 mm²', '=', SS], ['b) 5 dm² 60 mm² … 8 dm²', '<', SS]], 'a) 430 mm² = 430 mm²  b) 5 dm² 60 mm² chưa tới 6 dm² nên < 8 dm²  c) đổi cả hai vế về dm² rồi so sánh.'],
+    [131, 'Tiết 2', 4, 'Đo góc đỉnh A, góc đỉnh M', 've', null, 'Đặt tâm thước đo góc trùng đỉnh, một cạnh trùng vạch 0°, đọc số ở cạnh còn lại.'],
+    [131, 'Tiết 2', 5, 'Mảnh đất trồng rau dài 15 m, hơn rộng 6 m', 'giaitoan', [['Chiều rộng (m)', '9'], ['Diện tích hình vuông (m²)', '81']], 'Bài giải\nChiều rộng mảnh đất trồng rau là:\n15 − 6 = 9 (m)\nDiện tích mảnh đất hình vuông là:\n9 × 9 = 81 (m²)\nĐáp số: 81 m².'],
+  ]);
+})(window.GV);
+
+/* ===================== VBT BÀI 27–32, 35, 37 ===================== */
+(function (GV) {
+  const A = GV.HK1_ADD, { ABCD, SS, DS } = GV.HK1_C;
+  const EKE = 'Đặt góc vuông của ê ke trùng đỉnh, một cạnh ê ke sát một đường. Đường kia sát cạnh còn lại của ê ke → vuông góc; hở ra → không vuông góc.';
+  const VEVG = 'Đặt một cạnh góc vuông của ê ke trùng đường thẳng cho trước, cạnh góc vuông còn lại đi qua điểm đã cho, rồi kẻ theo cạnh đó.';
+  const VESS = 'Bước 1: vẽ đường thẳng đi qua điểm và vuông góc với đường cho trước. Bước 2: vẽ tiếp đường đi qua điểm và vuông góc với đường vừa vẽ. Đường thứ hai song song với đường cho trước.';
+  const SS2 = 'Hai đường thẳng song song thì kéo dài mãi cũng không cắt nhau. Trong hình chữ nhật, hình vuông: các cạnh đối diện song song.';
+  A('T27', 'vbt', [
+    [94, 'Tiết 1', 1, 'Viết vuông góc hoặc không vuông góc', 've', null, EKE],
+    [94, 'Tiết 1', 2, 'Nêu tên các cặp đoạn thẳng vuông góc', 've', null, EKE + ' Ghi từng cặp, ví dụ: AB và BC.'],
+    [95, 'Tiết 1', 3, 'Khoanh hình ảnh có hai đoạn thẳng vuông góc', 've', null, 'Tìm chỗ hai cạnh gặp nhau tạo thành góc vuông (như góc bảng, góc cửa sổ, góc vở).'],
+    [95, 'Tiết 1', 4, 'Hai đường kẻ màu xanh có vuông góc không', 've', null, EKE],
+    [95, 'Tiết 2', 1, 'Các cặp cạnh vuông góc của tứ giác MNPQ', 've', null, 'Góc đỉnh N vuông → hai cạnh tạo nên góc N vuông góc với nhau; góc đỉnh P vuông → hai cạnh tạo nên góc P vuông góc với nhau.\nCác cặp cạnh vuông góc: MN và NP; NP và PQ.'],
+    [95, 'Tiết 2', 2, 'Hình vẽ của Rô-bốt', 'chon', null, 'Kiểm tra từng hình: đoạn xanh vuông góc đoạn đen thứ nhất, đoạn đen thứ hai vuông góc đoạn xanh.'],
+    [96, 'Tiết 2', 3, 'Hai thanh sắt sơn màu đỏ', 've', null, EKE + ' Tìm hai thanh tạo thành góc vuông.'],
+    [96, 'Tiết 2', 4, 'Đường đi của hai con vật vuông góc', 'chon', null, 'Nối dấu chân của mỗi con thành một đường, rồi dùng ê ke kiểm tra từng cặp.'],
+  ]);
+  A('T28', 'vbt', [
+    [97, 'Tiết 1', 1, 'Vẽ MN qua O, vuông góc với PQ', 've', null, VEVG],
+    [97, 'Tiết 1', 2, 'Vẽ đường kính AB vuông góc với bán kính OM', 've', null, 'Vẽ đường thẳng qua tâm O vuông góc với OM (dùng ê ke), cắt đường tròn tại A và B.'],
+    [97, 'Tiết 1', 3, 'Hình vuông MNPQ, vẽ đường qua E vuông góc với NP', 've', null, VEVG + '\nb) Ghi tên hai hình chữ nhật mới, ví dụ: MNEG và GEPQ.'],
+    [98, 'Tiết 1', 4, 'Vẽ đường thẳng để cắt ra 1 hình chữ nhật', 've', null, 'Vẽ đường vuông góc với hai cạnh song song của hình, phần cắt ra có 4 góc vuông.'],
+    [98, 'Tiết 2', 1, 'Vẽ AB qua H, vuông góc với MN', 've', null, VEVG],
+    [98, 'Tiết 2', 2, 'Vẽ MN ⊥ MC, NP ⊥ AB; ghép hình', 've', null, VEVG + '\nb) Cắt thử bằng giấy rồi ghép, hoặc so hình dạng các phần với từng hình.'],
+    [99, 'Tiết 2', 3, 'Vẽ hình theo mẫu; hai đường kẻ màu xanh', 've', null, 'Đếm ô vuông như hình mẫu. ' + EKE],
+  ]);
+  A('T29', 'vbt', [
+    [100, 'Tiết 1', 1, 'Viết song song hoặc không song song', 've', null, SS2],
+    [100, 'Tiết 1', 2, 'Cạnh RS song song với các cạnh nào', 've', null, SS2 + '\nRS song song với PQ (hình PQRS) và với MN (hình MNSR).'],
+    [100, 'Tiết 1', 3, 'Tô hình ảnh hai đường thẳng song song', 've', null, 'Tìm hai đường thẳng đi cạnh nhau, không bao giờ gặp nhau (đường ray, hai mép thước…).'],
+    [101, 'Tiết 1', 4, 'Hình có hai cặp cạnh song song', 'chon', null, 'Xem từng hình: cạnh trên với cạnh dưới, cạnh trái với cạnh phải có song song không.'],
+    [101, 'Tiết 2', 1, 'Đ, S? (hình vuông ABCD)', 've', [['a) AB song song DC', 'Đ', DS], ['b) AD song song AC', 'S', DS], ['c) AC vuông góc BD', 'Đ', DS]], 'a) Đ (cạnh đối diện của hình vuông)  b) S (AD và AC cắt nhau tại A)  c) Đ (hai đường chéo hình vuông vuông góc)'],
+    [101, 'Tiết 2', 2, 'Chữ cái xếp bằng que tính', 've', null, 'Que song song: hai que cùng hướng, không chạm nhau. Que vuông góc: hai que gặp nhau tạo góc vuông.'],
+    [102, 'Tiết 2', 3, 'Nhà của Nam', 've', null, 'Tìm con đường song song với đường có nhà Việt, nhà nằm trên đường đó là nhà Nam.'],
+    [102, 'Tiết 2', 4, 'Hình có cặp cạnh song song, vuông góc', 've', null, SS2 + ' ' + EKE],
+  ]);
+  A('T30', 'vbt', [
+    [103, 'Tiết 1', 1, 'Vẽ AB qua O, song song với CD', 've', null, VESS],
+    [103, 'Tiết 1', 2, 'Tam giác vuông ABC, vẽ BM ∥ AC, CN ∥ AB', 've', null, VESS + '\nb) ABDC là hình chữ nhật: AB và CD; AC và BD.'],
+    [103, 'Tiết 1', 3, 'Vẽ đường qua B song song AD', 've', null, VESS + '\nb) Góc đỉnh E là góc vuông (BE song song AD nên vuông góc với DC).'],
+    [104, 'Tiết 2', 1, 'Vẽ MN qua K, song song với PQ', 've', null, VESS],
+    [104, 'Tiết 2', 2, 'Vẽ đường tròn, OA ⊥ OB; đường qua B ∥ OA', 've', null, 'Vẽ đường tròn bằng com-pa; dùng ê ke vẽ OB vuông góc OA. ' + VESS],
+    [104, 'Tiết 2', 3, 'Vẽ BC song song AD', 've', null, 'Đếm ô vuông: BC đi theo cùng hướng và cùng số ô như AD.'],
+  ]);
+  A('T31', 'vbt', [
+    [105, 'Tiết 1', 1, 'Tìm các hình bình hành', 've', null, 'Hình bình hành có hai cặp cạnh đối diện song song và bằng nhau. Đếm ô để kiểm tra.'],
+    [105, 'Tiết 1', 2, 'Xác định điểm D, Q để có hình bình hành', 've', null, 'Từ A đi giống như từ B đến C (bao nhiêu ô ngang, bao nhiêu ô dọc) để được D. Làm tương tự với Q.'],
+    [106, 'Tiết 1', 3, 'Hình bình hành BMAN và ANHE', 've', null, 'Cạnh đối diện của hình bình hành bằng nhau: EH = AN = MB = 3 dm.\nCác đoạn song song với AN: MB và EH.'],
+    [106, 'Tiết 1', 4, 'Hình trên có mấy hình bình hành', 'chon', null, 'Đếm các hình nhỏ trước, rồi các hình ghép từ hai, ba hình nhỏ.'],
+    [107, 'Tiết 2', 1, 'Tìm các hình thoi', 've', null, 'Hình thoi có bốn cạnh bằng nhau và hai cặp cạnh đối diện song song.'],
+    [107, 'Tiết 2', 2, 'Dãy hình theo quy luật', 'chon', null, 'Tìm nhóm hình lặp lại, rồi đếm đến vị trí dấu ?.'],
+    [107, 'Tiết 2', 3, 'Xác định điểm D, I để có hình thoi', 've', null, 'Bốn cạnh phải bằng nhau: đếm ô từ đỉnh đối diện để tìm điểm còn thiếu.'],
+    [108, 'Tiết 2', 4, 'Hình trên có mấy hình thoi', 'chon', null, 'Đếm hình nhỏ trước, rồi hình ghép.'],
+    [108, 'Tiết 3', 1, 'Hai đường chéo của hình thoi', 'chon', [['a) Vuông góc?', 'A', ABCD], ['b) Cắt nhau tại trung điểm?', 'B', ABCD]], 'Hai đường chéo của hình thoi vuông góc với nhau và cắt nhau tại trung điểm mỗi đường.\na) A  b) B'],
+    [109, 'Tiết 3', 2, 'Chuỗi vòng Mai không thể xâu', 'chon', null, 'Mai chỉ có 3 hạt thoi và 3 hạt chữ nhật: đếm từng loại trong mỗi chuỗi, chuỗi nào cần nhiều hơn 3 hạt một loại là không xâu được.'],
+    [109, 'Tiết 3', 3, 'Tô màu các hình thoi', 've', null, 'Hình thoi: bốn cạnh bằng nhau.'],
+    [109, 'Tiết 3', 4, 'Vẽ và trang trí hình có hình thoi, hình bình hành', 've', null, 'Tự sáng tạo, dùng thước và lưới ô vuông.'],
+  ]);
+  A('T32', 'vbt', [
+    [110, 'Tiết 1', 1, 'Thứ tự lấy các hình', 've', null, 'Hình nằm trên cùng (không bị hình nào che) lấy trước, rồi lần lượt xuống dưới.'],
+    [110, 'Tiết 1', 2, 'Tô đoạn vuông góc, đoạn song song', 've', null, EKE + ' ' + SS2],
+    [111, 'Tiết 1', 3, 'Hình tròn tâm O, MN qua C ∥ AB', 've', null, VESS],
+    [111, 'Tiết 1', 4, 'Xếp nhiều nhất bao nhiêu hình thoi', 'chon', null, 'Vẽ thử các hình thoi vào hình, xếp sát nhau không chồng lên nhau rồi đếm.'],
+    [111, 'Tiết 2', 1, 'Hai đoạn song song có cùng độ dài không', 've', null, 'Dự đoán trước, rồi đo bằng thước, ghi số đo.'],
+    [112, 'Tiết 2', 2, 'Đ, S? (hình chữ nhật ABCD, điểm H)', 've', [['a) AD song song BC', 'Đ', DS], ['d) AH song song BC', 'S', DS]], 'a) Đ (cạnh đối diện hình chữ nhật)  d) S (AH nằm trên AB, vuông góc với BC). Câu b, c dùng ê ke kiểm tra.'],
+    [112, 'Tiết 2', 3, 'Vẽ MN ∥ AC; hình không ghép được', 've', null, VESS],
+    [113, 'Tiết 2', 4, 'Di chuyển 2 que tính được 3 hình thoi', 've', null, 'Thử bằng que tính thật trước rồi vẽ lại.'],
+    [113, 'Tiết 3', 1, 'Vẽ hình vào ô (mỗi hàng, mỗi cột một lần)', 've', null, 'Mỗi hàng, mỗi cột đủ các hình, không lặp. Điền ô nào chỉ còn thiếu một hình trước.'],
+    [113, 'Tiết 3', 2, 'Hai đường thẳng màu xanh', 've', null, EKE],
+  ]);
+  A('T35', 'vbt', [
+    [124, 'Tiết 1', 1, 'Số đo các góc của tứ giác ABCD', 've', null, 'Đặt tâm thước đo góc trùng đỉnh, một cạnh trùng vạch 0°, đọc số ở cạnh kia.\nGóc nhọn: bé hơn 90°; góc vuông: 90°; góc tù: lớn hơn 90°.'],
+    [124, 'Tiết 1', 2, 'Đo các góc đỉnh O', 've', null, 'Đọc số trên cùng một vòng số với vạch 0° mà cạnh thứ nhất đang trùng.'],
+    [124, 'Tiết 1', 3, 'Tên các góc nhọn, vuông, tù', 've', null, 'So từng góc với góc vuông của ê ke: nhỏ hơn → nhọn, vừa khít → vuông, lớn hơn → tù.'],
+    [125, 'Tiết 1', 4, 'Hai góc nhọn, hai góc tù bằng nhau', 've', null, 'Đo bằng thước đo góc. Hai góc nhọn bằng nhau, hai góc tù bằng nhau, góc nhọn + góc tù = 180°.'],
+    [125, 'Tiết 2', 1, 'Cặp cạnh vuông góc, cặp cạnh cắt nhau', 've', null, 'Góc đỉnh A, D, G vuông → hai cạnh tại mỗi đỉnh đó vuông góc. Các cặp còn lại cắt nhau nhưng không vuông góc.'],
+    [125, 'Tiết 2', 2, 'Hình vuông ABCD, MN ∥ AB', 've', null, VESS + '\nc) MN vuông góc với cạnh AD và cạnh BC.'],
+    [126, 'Tiết 2', 3, 'Hình xếp bằng que tính', 'chon', null, 'Đếm hình thoi nhỏ, rồi hình ghép. Que song song với que xanh: cùng hướng, không chạm nhau.'],
+    [126, 'Tiết 2', 4, 'Vẽ hình theo mẫu rồi tô màu', 've', null, 'Đếm ô vuông như mẫu.'],
+    [126, 'Tiết 3', 1, 'Tô hình thoi; tứ giác có cạnh song song và vuông góc', 've', null, 'a) Hình thoi: bốn cạnh bằng nhau. b) Tứ giác có một cặp cạnh song song và có góc vuông.'],
+    [127, 'Tiết 3', 2, 'Cạnh hình bình hành, hình thoi', 'so', [['CD (cm)', '4'], ['NP (cm)', '3'], ['MQ (cm)', '3']], 'Hình bình hành: cạnh đối diện bằng nhau → CD = AB = 4 cm, AD = BC.\nHình thoi: bốn cạnh bằng nhau → NP = MQ = MN = 3 cm.'],
+    [127, 'Tiết 3', 3, 'Vẽ thêm đoạn để có góc vuông, nhọn, tù', 've', null, 'Góc vuông: dùng ê ke. Góc nhọn: hẹp hơn góc vuông. Góc tù: rộng hơn góc vuông.'],
+    [128, 'Tiết 3', 4, 'Vẽ hình chữ nhật ABCD từ AB = 5 cm', 've', null, 'Dùng ê ke vẽ AD, BC vuông góc với AB, dài 3 cm, nối D với C.\nb) AD và BC là cặp cạnh song song. AB và DC song song, AB = DC = 5 cm.'],
+    [128, 'Tiết 3', 5, 'Đếm góc vuông, nhọn, tù, bẹt', 've', null, 'Đánh dấu từng góc bằng bút chì, so với ê ke rồi đếm. Góc bẹt: hai cạnh thẳng hàng (180°).'],
+  ]);
+  A('T37', 'vbt', [
+    [132, 'Tiết 1', 1, 'Viết số theo bảng các hàng', 'so', null, 'Đọc các chữ số từ hàng cao nhất đến hàng đơn vị; hàng nào trống viết 0.'],
+    [132, 'Tiết 1', 2, 'Chữ số 9 thuộc hàng nào, lớp nào; giá trị chữ số 8', 'so', [['9 trong 9 343 625: hàng', 'triệu'], ['9 trong 1 571 910: hàng', 'trăm'], ['9 trong 2 189 764: hàng', 'chục nghìn'], ['Giá trị 8 trong 12 831', '800'], ['Giá trị 8 trong 1 283 015', '80000'], ['Giá trị 8 trong 41 283', '80'], ['Giá trị 8 trong 6 314 508', '8']], 'a) 9 343 625: hàng triệu, lớp triệu; 1 571 910: hàng trăm, lớp đơn vị; 2 189 764: hàng chục nghìn, lớp nghìn.\nb) 800; 80 000; 80; 8.'],
+    [132, 'Tiết 1', 3, 'Sắp xếp các số', 'so', [['a) Bé đến lớn', '4105; 4501; 5140; 5410'], ['b) Lớn đến bé', '32136; 31263; 23619; 9999']], 'a) 4 105; 4 501; 5 140; 5 410.\nb) 32 136; 31 263; 23 619; 9 999.'],
+    [133, 'Tiết 1', 4, 'Đặt tính rồi tính', 'dattinh', [['7 641 − 2 815', '4826'], ['62 748 − 35 261', '27487']], 'Viết các chữ số thẳng cột, tính từ phải sang trái. 7 641 − 2 815 = 4 826; 62 748 − 35 261 = 27 487. Hai phép cộng làm tương tự rồi thử lại bằng phép trừ.'],
+    [133, 'Tiết 1', 5, 'Hàng rào vườn ươm rộng 25 m, dài gấp 3, cửa 8 m', 'giaitoan', [['Chiều dài (m)', '75'], ['Hàng rào dài (m)', '192']], 'Bài giải\nChiều dài khu vườn là:\n25 × 3 = 75 (m)\nChu vi khu vườn là:\n(75 + 25) × 2 = 200 (m)\nHàng rào khu vườn dài là:\n200 − 8 = 192 (m)\nĐáp số: 192 m.'],
+    [133, 'Tiết 2', 1, 'Đặt tính rồi tính (nhân, chia)', 'dattinh', [['12 043 × 5', '60215'], ['8 206 × 6', '49236'], ['67 015 : 3', '22338 dư 1'], ['9 024 : 4', '2256']], '60 215; 49 236; 22 338 (dư 1); 2 256.'],
+    [134, 'Tiết 2', 2, 'Hình diện tích bé nhất; ô tô chở nặng nhất', 'chon', null, 'Đổi tất cả về cùng một đơn vị (mm² hoặc kg) rồi so sánh. Ví dụ 270 yến = 2 700 kg; 25 tạ 7 yến = 2 570 kg.'],
+    [134, 'Tiết 2', 3, '250 kg gạo, 200 kg ngô chia đều 5 bao', 'giaitoan', [['Một bao gạo (kg)', '50'], ['Nhiều hơn (kg)', '10']], 'Bài giải\nMột bao tải gạo nặng là:\n250 : 5 = 50 (kg)\nMột bao tải ngô nặng là:\n200 : 5 = 40 (kg)\nMột bao tải gạo nhiều hơn một bao tải ngô là:\n50 − 40 = 10 (kg)\nĐáp số: 10 kg.'],
+    [135, 'Tiết 2', 4, 'Thống kê huy chương ASEAN Para Games 11', 'so', null, 'Cộng số huy chương vàng, bạc, đồng ở dòng tổng. So sánh cột HCV của từng môn để tìm môn nhiều nhất.'],
+    [135, 'Tiết 2', 5, '6 tấn 5 tạ muối, hai ô tô, hơn 500 kg', 'giaitoan', [['Ô tô thứ nhất (tạ)', '35'], ['Ô tô thứ hai (tạ)', '30']], 'Bài giải\nĐổi: 6 tấn 5 tạ = 65 tạ; 500 kg = 5 tạ\nÔ tô thứ nhất chở được là:\n(65 + 5) : 2 = 35 (tạ)\nÔ tô thứ hai chở được là:\n35 − 5 = 30 (tạ)\nĐáp số: Ô tô thứ nhất 35 tạ; ô tô thứ hai 30 tạ.'],
   ]);
 })(window.GV);
