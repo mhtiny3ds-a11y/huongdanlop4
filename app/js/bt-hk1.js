@@ -457,3 +457,73 @@
     [71, 'Tiết 3', 4, 'Thời gian gấp 8 chú ngựa và 6 chú vẹt', 'giaitoan', [['Tổng số giây', '1200']], '8 × 90 + 6 × 80 = 720 + 480 = 1 200 (giây).'],
   ]);
 })(window.GV);
+
+(function (GV) {
+  const A = GV.HK1_ADD;
+  A('T21', 'vbt', [
+    [72, 'Tiết 1', 1, 'Đổi đơn vị diện tích', 'so', [['6 m² = ? dm²', '600'], ['600 dm² = ? m²', '6'], ['4 cm² = ? mm²', '400'], ['7 m² 15 dm² = ? dm²', '715'], ['5 cm² 4 mm² = ? mm²', '504']], 'a) 600 dm²; 6 m²  b) 400 mm²; 4 cm²  c) 715 dm²; 504 mm²'],
+    [72, 'Tiết 1', 2, 'Đổi đơn vị khối lượng', 'so', [['8 yến 7 kg', '87'], ['5 yến 2 kg', '52'], ['1 tạ 30 kg', '130'], ['2 tạ 5 yến (yến)', '25'], ['9 tấn (tạ)', '90'], ['2 tấn 13 kg', '2013']], 'a) 87 kg; 52 kg  b) 130 kg; 25 yến  c) 90 tạ; 2 013 kg'],
+    [72, 'Tiết 1', 3, 'Vườn 5 000 m² chia năm phần; thu đậu nành', 'giaitoan', [['a) Mỗi phần (m²)', '1000'], ['b) Số yến đậu nành', '80']], 'a) 5 000 : 5 = 1 000 (m²).\nb) 5 phần, mỗi phần thu 160 kg: 160 × 5 = 800 (kg) = 80 yến.'],
+    [72, 'Tiết 1', 4, 'Lột vỏ 7 con tôm', 'giaitoan', [['Số giây', '42']], 'Bài giải\nChị Dung cần số giây để lột vỏ 7 con tôm là:\n6 × 7 = 42 (giây)\nĐáp số: 42 giây.'],
+    [73, 'Tiết 1', 5, 'Đo và tính diện tích nhãn vở', 've', null, 'Dùng thước đo chiều dài, chiều rộng (cm), diện tích = dài × rộng (cm²).'],
+    [73, 'Tiết 2', 1, 'Đổi thế kỉ – năm, phút – giây', 'so', [['9 thế kỉ = ? năm', '900'], ['3 phút = ? giây', '180'], ['900 năm = ? thế kỉ', '9'], ['67 giây: số phút', '1'], ['67 giây: số giây dư', '7']], 'a) 900 năm; 180 giây  b) 9 thế kỉ; 67 giây = 1 phút 7 giây'],
+    [73, 'Tiết 2', 2, 'Thóc còn lại và tiền bán vịt', 'giaitoan', [['Thóc còn lại (kg)', '90'], ['Tiền bán vịt (đồng)', '170000']], '2 tạ = 200 kg; 8 yến = 80 kg. Sau khi bán: 200 − 80 = 120 (kg).\n10 con vịt ăn hết: 3 × 10 = 30 (kg). Còn lại: 120 − 30 = 90 (kg thóc).\nTiền bán 2 con vịt: 85 000 × 2 = 170 000 (đồng).'],
+    [74, 'Tiết 2', 3, 'Diện tích chi tiết máy', 'giaitoan', null, 'Chia hình thành các hình chữ nhật, tính diện tích từng phần (mm²) rồi cộng (hoặc trừ phần bị khuyết).'],
+    [74, 'Tiết 2', 4, 'Nối diện tích với mỗi vật', 'so', null, 'Sổ tay → cm²; màn hình ti vi → dm²; mảnh đất → m².'],
+    [74, 'Tiết 2', 5, 'Kỉ niệm 500 năm bộ sách (1809)', 'giaitoan', [['Năm kỉ niệm', '2309']], '1809 + 500 = 2309 → thế kỉ XXIV.'],
+  ]);
+})(window.GV);
+
+/* ===================== BÀI 22–26 (SGK) ===================== */
+(function (GV) {
+  const A = GV.HK1_ADD, { ABCD, DS } = GV.HK1_C;
+  const TH = 'Số lớn = (Tổng + Hiệu) : 2; Số bé = (Tổng − Hiệu) : 2. Vẽ sơ đồ hai đoạn thẳng, đoạn dài hơn một khúc bằng hiệu.';
+  A('T22', 'sgk', [
+    [77, 'Hoạt động', 1, 'Xô nào chứa nhiều sữa nhất, ít nhất', 'so', null, 'Tính kết quả phép cộng trên từng chiếc xô, rồi so sánh các kết quả.'],
+    [77, 'Hoạt động', 2, 'Đặt tính rồi tính', 'dattinh', [['3 246 + 4 721', '7967'], ['47 282 + 2 514', '49796'], ['139 820 + 240 134', '379954'], ['482 824 + 420 546', '903370']], '3 246 + 4 721 = 7 967\n47 282 + 2 514 = 49 796\n139 820 + 240 134 = 379 954\n482 824 + 420 546 = 903 370'],
+    [77, 'Hoạt động', 3, 'Vệ tinh màu đỏ bay được bao nhiêu mét', 'giaitoan', [['201 km = ? m', '201000'], ['Vệ tinh đỏ (m)', '675000']], 'Bài giải\nĐổi: 201 km = 201 000 m.\nTrong 1 phút, vệ tinh màu đỏ bay được quãng đường dài là:\n474 000 + 201 000 = 675 000 (m)\nĐáp số: 675 000 m.'],
+    [78, 'Luyện tập', 1, 'Đặt tính rồi tính', 'dattinh', [['5 839 + 712', '6551'], ['548 393 + 28 110', '576503'], ['319 256 + 378 028', '697284']], '5 839 + 712 = 6 551\n548 393 + 28 110 = 576 503\n319 256 + 378 028 = 697 284'],
+    [78, 'Luyện tập', 2, 'Với 100 000 đồng mua cặp sách và đồ dùng nào', 'chon', [['Đáp án', 'B', ['A', 'B', 'C']]], 'Cặp 90 000 + vở 9 500 = 99 500 ≤ 100 000 ✓. Cặp + bút máy = 114 600; cặp + thước = 105 000 (quá). Chọn B.'],
+    [78, 'Luyện tập', 3, 'Tìm chữ số thích hợp (phép cộng đặt tính)', 'so', null, 'Đi từ hàng đơn vị sang trái, mỗi cột tìm chữ số còn thiếu, nhớ cộng "nhớ 1".'],
+    [78, 'Luyện tập', 4, 'Cào cào nhảy: tổng các số trên đốt tre', 'so', null, 'Mỗi bước nhảy qua hai đốt → đánh dấu các đốt cào cào dừng lại, cộng các số trên những đốt đó.'],
+  ]);
+  A('T23', 'sgk', [
+    [80, 'Hoạt động', 1, 'Đặt tính rồi tính (trừ)', 'dattinh', [['36 724 − 3 291', '33433'], ['637 891 − 412 520', '225371'], ['895 332 − 282 429', '612903']], '36 724 − 3 291 = 33 433\n637 891 − 412 520 = 225 371\n895 332 − 282 429 = 612 903'],
+    [80, 'Hoạt động', 2, 'Muỗi đập cánh nhiều hơn ong bao nhiêu lần', 'giaitoan', [['Số lần nhiều hơn', '120000']], 'Bài giải\nTrong 5 phút, muỗi đập cánh nhiều hơn ong số lần là:\n180 000 − 60 000 = 120 000 (lần)\nĐáp số: 120 000 lần.'],
+    [80, 'Hoạt động', 3, 'Máy bay nào chứa nhiều nhiên liệu hơn', 'giaitoan', [['Máy bay nhiều hơn', 'Màu xanh', ['Màu xanh', 'Màu hồng']], ['Nhiều hơn (lít)', '215023']], 'Bài giải\nVì 240 373 > 25 350 nên khoang của máy bay màu xanh chứa nhiều hơn và nhiều hơn:\n240 373 − 25 350 = 215 023 (l)\nĐáp số: Máy bay màu xanh; 215 023 l.'],
+    [81, 'Luyện tập', 1, 'Số? (số bị trừ, số trừ, hiệu)', 'so', [['Hiệu cột 1', '511221'], ['Hiệu cột 2', '327261'], ['Số trừ cột 3', '201000'], ['Số bị trừ cột 4', '679000']], 'Hiệu = số bị trừ − số trừ; số trừ = số bị trừ − hiệu; số bị trừ = hiệu + số trừ.\n538 239 − 27 018 = 511 221; 347 287 − 20 026 = 327 261; 432 000 − 231 000 = 201 000; 452 000 + 227 000 = 679 000.'],
+    [81, 'Luyện tập', 2, 'Tìm chữ số thích hợp (phép trừ đặt tính)', 'so', null, 'Đi từ hàng đơn vị sang trái; nhớ "mượn 10" và "trả 1" ở hàng kế bên.'],
+    [81, 'Luyện tập', 3, 'Tiền vé xem phim, trả lại Rô-bốt', 'giaitoan', [['Tiền vé cả năm bạn', '370000'], ['Tiền trả lại', '130000']], 'Bài giải\nTiền vé của cả năm bạn là:\n320 000 + 50 000 = 370 000 (đồng)\nNgười bán vé phải trả lại Rô-bốt số tiền là:\n500 000 − 370 000 = 130 000 (đồng)\nĐáp số: 130 000 đồng.'],
+    [81, 'Luyện tập', 4, 'Xóa một chữ số của 2 130 574', 'so', [['a) Số lớn nhất', '230574'], ['a) Số bé nhất', '130574'], ['b) Hiệu', '100000']], 'a) Xóa chữ số 1 → 230 574 (lớn nhất). Xóa chữ số 2 → 130 574 (bé nhất).\nb) 230 574 − 130 574 = 100 000.'],
+  ]);
+  A('T24', 'sgk', [
+    [83, 'Hoạt động', 1, 'Số? (đổi chỗ các số hạng)', 'so', [['279 + 450', '729'], ['462 + 7 142', '7604'], ['4 763 + 56', '4819']], 'Đổi chỗ các số hạng, tổng không đổi: 729; 7 604; 4 819.'],
+    [83, 'Hoạt động', 2, 'Những thanh nào dài bằng nhau', 'so', null, 'Thanh nào gồm cùng các đoạn a, b, c (dù xếp thứ tự khác) thì dài bằng nhau.'],
+    [83, 'Hoạt động', 3, 'Tính bằng cách thuận tiện (theo mẫu)', 'thuantien', [['a) 30 + 192 + 70', '292'], ['b) 50 + 794 + 50', '894'], ['c) 75 + 219 + 25', '319'], ['d) 425 + 199 + 175', '799']], 'a) 30 + 70 + 192 = 100 + 192 = 292\nb) 50 + 50 + 794 = 100 + 794 = 894\nc) 75 + 25 + 219 = 100 + 219 = 319\nd) 425 + 175 + 199 = 600 + 199 = 799'],
+    [85, 'Luyện tập', 1, 'Tính bằng cách thuận tiện', 'thuantien', [['a) 68 + 207 + 3', '278'], ['b) 25 + 159 + 75', '259'], ['c) 1 + 99 + 340', '440'], ['d) 372 + 290 + 10 + 28', '700']], 'a) 68 + (207 + 3) = 68 + 210 = 278\nb) (25 + 75) + 159 = 100 + 159 = 259\nc) (1 + 99) + 340 = 100 + 340 = 440\nd) (372 + 28) + (290 + 10) = 400 + 300 = 700'],
+    [85, 'Luyện tập', 2, '(a + b) + c với a = 1 975, b = 1 991, c = 2 025', 'bieuthuc', [['Giá trị', '5991']], 'Mẹo: (a + b) + c = a + (b + c) hoặc ghép 1 975 + 2 025 = 4 000.\n1 975 + 2 025 + 1 991 = 4 000 + 1 991 = 5 991.'],
+    [85, 'Luyện tập', 3, 'Tìm số hoặc chữ thích hợp', 'so', [['a)', '487'], ['b)', '1975'], ['c)', 'b'], ['d)', '74']], 'a) 746 + 487 = 487 + 746  b) 1 975 + 304 = 304 + 1 975\nc) a + b + 23 = a + (b + 23)  d) 26 + c + 74 = (26 + 74) + c'],
+    [85, 'Luyện tập', 4, 'Tính bằng cách thuận tiện', 'thuantien', [['a) 92 + 74 + 26', '192'], ['b) 12 + 14 + 16 + 18', '60'], ['c) 592 + 99 + 208', '899'], ['d) 60 + 187 + 40 + 13', '300']], 'a) 92 + (74 + 26) = 92 + 100 = 192\nb) (12 + 18) + (14 + 16) = 30 + 30 = 60\nc) (592 + 208) + 99 = 800 + 99 = 899\nd) (60 + 40) + (187 + 13) = 100 + 200 = 300'],
+    [85, 'Luyện tập', 5, 'Biểu thức với mỗi sơ đồ (a = 15, b = 7)', 'bieuthuc', [['a + b + 5', '27'], ['a + (b + 5)', '27']], 'a + b + 5 = 15 + 7 + 5 = 27; a + (b + 5) = 15 + 12 = 27. Hai biểu thức bằng nhau (tính chất kết hợp).'],
+    [85, 'Luyện tập', 6, 'Quãng đường từ nhà Việt đến nhà Nam', 'giaitoan', [['Quãng đường (m)', '475']], 'Bài giải\nQuãng đường Việt cần đi dài là:\n182 + 75 + 218 = 475 (m)\n(Mẹo: 182 + 218 = 400, rồi cộng 75.)\nĐáp số: 475 m.'],
+  ]);
+  A('T25', 'sgk', [
+    [87, 'Luyện tập', 1, 'Trứng gà, trứng vịt (tổng 80, hiệu 10)', 'giaitoan', [['Trứng gà', '45'], ['Trứng vịt', '35']], TH + '\nBài giải\nSố quả trứng gà là:\n(80 + 10) : 2 = 45 (quả)\nSố quả trứng vịt là:\n45 − 10 = 35 (quả)\nĐáp số: Trứng gà 45 quả; trứng vịt 35 quả.'],
+    [87, 'Luyện tập', 2, 'Tuổi Mai và em Mi (tổng 15, hơn 3)', 'giaitoan', [['Mai (tuổi)', '9'], ['Mi (tuổi)', '6']], 'Bài giải\nTuổi của Mai là:\n(15 + 3) : 2 = 9 (tuổi)\nTuổi của Mi là:\n9 − 3 = 6 (tuổi)\nĐáp số: Mai 9 tuổi; Mi 6 tuổi.'],
+    [87, 'Luyện tập', 3, 'Lớp học võ: bạn nữ, bạn nam', 'giaitoan', [['Bạn nữ', '15'], ['Bạn nam', '25']], 'Bài giải\nSố bạn nữ là:\n(40 − 10) : 2 = 15 (bạn)\nSố bạn nam là:\n15 + 10 = 25 (bạn)\nĐáp số: 15 bạn nữ; 25 bạn nam.'],
+    [87, 'Luyện tập', 4, 'Hai đợt tham quan làng nghề', 'giaitoan', [['Đợt thứ nhất', '95'], ['Đợt thứ hai', '80']], 'Bài giải\nSố học sinh đợt thứ nhất là:\n(175 + 15) : 2 = 95 (học sinh)\nSố học sinh đợt thứ hai là:\n95 − 15 = 80 (học sinh)\nĐáp số: Đợt 1: 95 học sinh; đợt 2: 80 học sinh.'],
+    [87, 'Luyện tập', 5, 'Hình chữ nhật chu vi 40 cm, dài hơn rộng 4 cm', 'giaitoan', [['Nửa chu vi (cm)', '20'], ['Chiều dài (cm)', '12'], ['Chiều rộng (cm)', '8']], 'Bài giải\nNửa chu vi (tổng chiều dài và chiều rộng) là:\n40 : 2 = 20 (cm)\nChiều dài hình chữ nhật là:\n(20 + 4) : 2 = 12 (cm)\nChiều rộng hình chữ nhật là:\n12 − 4 = 8 (cm)\nĐáp số: Chiều dài 12 cm; chiều rộng 8 cm.'],
+    [87, 'Luyện tập', 6, 'Hai số lẻ liên tiếp có tổng 20', 'giaitoan', [['Số bé', '9'], ['Số lớn', '11']], 'Hai số lẻ liên tiếp hơn kém nhau 2 (hiệu = 2).\nSố lớn: (20 + 2) : 2 = 11. Số bé: 11 − 2 = 9.'],
+  ]);
+  A('T26', 'sgk', [
+    [88, 'Luyện tập 1', 1, 'Tính nhẩm', 'tinhnham', [['1 000 000 + 600 000 − 200 000', '1400000'], ['200 000 + 400 000 − 30 000', '570000'], ['20 000 000 + (4 000 + 400 000)', '20404000'], ['1 000 000 + (90 000 − 70 000)', '1020000']], 'a) 1 400 000; 570 000  b) 20 404 000; 1 020 000'],
+    [88, 'Luyện tập 1', 2, 'Đ, S? (các phép tính đặt sẵn)', 'dattinh', [['a) 298 391 220 + 200 000 = 498 391 220', 'S', DS], ['b) 8 685 920 − 685 920 = 8 000 000', 'Đ', DS], ['c) 3 123 000 + 209 000 = 3 126 000', 'S', DS], ['d) 83 881 329 + 109 452 = 83 990 781', 'Đ', DS]], 'a) S — đặt tính lệch cột; đúng là 298 591 220.\nb) Đ.\nc) S — đúng là 3 332 000.\nd) Đ.\n(Con nhìn lại các số trong sách: nếu dấu phép tính khác, tính lại theo đúng dấu trong sách.)'],
+    [88, 'Luyện tập 1', 3, 'Giải ô số: năm sinh nhà toán học Lê Văn Thiêm', 'bieuthuc', null, 'Tính lần lượt từng biểu thức (trong ngoặc trước, cộng trừ từ trái sang). Mỗi kết quả cho một chữ số của năm sinh.'],
+    [88, 'Luyện tập 1', 4, 'Mai và Mi tiết kiệm (tổng 80 000, hiệu 10 000)', 'giaitoan', [['Mai (đồng)', '45000'], ['Mi (đồng)', '35000']], 'Bài giải\nSố tiền Mai tiết kiệm được là:\n(80 000 + 10 000) : 2 = 45 000 (đồng)\nSố tiền em Mi tiết kiệm được là:\n45 000 − 10 000 = 35 000 (đồng)\nĐáp số: Mai 45 000 đồng; Mi 35 000 đồng.'],
+    [89, 'Luyện tập 2', 1, 'Đặt tính rồi tính', 'dattinh', [['83 738 + 12 533', '96271'], ['137 736 + 902 138', '1039874'], ['96 271 − 83 738', '12533'], ['1 039 874 − 902 138', '137736']], '96 271; 1 039 874; 12 533; 137 736.\n(Để ý: phép trừ chính là "thử lại" của phép cộng ở trên!)'],
+    [89, 'Luyện tập 2', 2, 'Tính bằng cách thuận tiện', 'thuantien', [['a) 73 833 + 3 992 − 3 833', '73992'], ['b) 85 600 + 2 500 − 5 600', '82500'], ['c) 30 254 + 10 698 + 1 646', '42598']], 'a) (73 833 − 3 833) + 3 992 = 70 000 + 3 992 = 73 992\nb) (85 600 − 5 600) + 2 500 = 80 000 + 2 500 = 82 500\nc) (30 254 + 1 646) + 10 698 = 31 900 + 10 698 = 42 598'],
+    [89, 'Luyện tập 2', 3, 'Quỹ nhân ái nhận trong ba ngày', 'giaitoan', [['Tổng số tiền', '156000000']], 'Bài giải\nCả ba ngày quỹ nhận được số tiền là:\n28 500 000 + 47 250 000 + 80 250 000 = 156 000 000 (đồng)\nĐáp số: 156 000 000 đồng.'],
+    [89, 'Luyện tập 2', 4, 'Lập đề toán theo sơ đồ (30 kg, hơn 8 kg)', 'giaitoan', [['Số lớn (kg)', '19'], ['Số bé (kg)', '11']], 'Ví dụ đề: Hai bao gạo nặng tất cả 30 kg, bao thứ nhất nặng hơn bao thứ hai 8 kg. Hỏi mỗi bao nặng bao nhiêu ki-lô-gam?\nBao thứ nhất: (30 + 8) : 2 = 19 (kg). Bao thứ hai: 19 − 8 = 11 (kg).'],
+    [89, 'Luyện tập 2', 5, 'Đổi chỗ thẻ: từ 178 265 thành 268 157', 'so', [['Số lượt ít nhất', '3']], 'Lượt 1: đổi thẻ 1 và 2 → 278 165. Lượt 2: đổi thẻ 7 và 6 → 268 175. Lượt 3: đổi thẻ 7 và 5 → 268 157. Cần ít nhất 3 lượt.'],
+  ]);
+})(window.GV);
