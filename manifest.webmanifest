@@ -1,0 +1,16 @@
+{
+  "name": "Gốc Vững 4 · Toán & Tiếng Việt lớp 4",
+  "short_name": "Gốc Vững 4",
+  "description": "Hướng dẫn làm bài Toán, Tiếng Việt lớp 4 cho học sinh mất gốc, nhắc lại kiến thức lớp 1-2-3.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFF5E4",
+  "theme_color": "#1F9E78",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

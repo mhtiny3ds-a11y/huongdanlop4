@@ -93,13 +93,50 @@
         ['Câu nào có trạng ngữ chỉ THỜI GIAN?', ['Mùa xuân, cây cối đâm chồi.', 'Cây cối đâm chồi.', 'Ở quê, cây cối đâm chồi.', 'Nhờ mưa, cây cối đâm chồi.'], 'Hỏi: Khi nào?', '"Mùa xuân" chỉ thời gian.'],
         ['"Để có sức khỏe, em tập thể dục mỗi sáng." Trạng ngữ chỉ:', ['Mục đích', 'Nơi chốn', 'Thời gian', 'Phương tiện'], 'Hỏi: Để làm gì?', '"Để có sức khỏe" — mục đích.'],
         ['Sau trạng ngữ đứng ở đầu câu, ta thường đặt dấu gì?', ['Dấu phẩy', 'Dấu chấm', 'Dấu hai chấm', 'Dấu chấm hỏi'], 'Ngăn cách trạng ngữ với phần chính.', 'Dấu phẩy.']] },
-    ngoacdon: { ten: 'Dấu ngoặc đơn, dấu ngoặc kép', nen: ['v3_dauphay'],
+    ngoacdon: { ten: 'Dấu ngoặc đơn', nen: ['v3_dauphay'],
       y: ['DẤU NGOẶC ĐƠN ( ) dùng để đánh dấu phần GIẢI THÍCH, chú thích thêm.', 'DẤU NGOẶC KÉP " " dùng để đánh dấu LỜI NÓI trực tiếp, tên tác phẩm, hoặc từ dùng với nghĩa đặc biệt.'],
       b: ['Thấy phần giải thích thêm → đặt trong ( ).', 'Thấy lời ai đó nói, hay tên bài, tên sách → đặt trong " ".'],
       vd: 'Hà Nội (thủ đô của Việt Nam) có Hồ Gươm.\nEm thích bài thơ "Bầu trời mùa thu".',
       bank: [
         ['"Phố cổ Hội An (Quảng Nam) rất đẹp." Dấu ngoặc đơn dùng để:', ['Giải thích thêm', 'Đánh dấu lời nói', 'Liệt kê', 'Kết thúc câu'], 'Phần trong ngoặc nói thêm Hội An ở đâu.', 'Ngoặc đơn chứa phần chú thích.'],
         ['Tên bài thơ trong câu nên đặt trong dấu gì?', ['Dấu ngoặc kép', 'Dấu ngoặc đơn', 'Dấu gạch ngang', 'Dấu chấm phẩy'], 'Tên tác phẩm.', 'Tên tác phẩm đặt trong ngoặc kép.']] },
+    tenCQ: { ten: 'Quy tắc viết tên cơ quan, tổ chức', nen: ['v2_hoa'],
+      y: ['Tên cơ quan, tổ chức (trường học, công ty, đoàn thể…) được VIẾT HOA chữ cái đầu của mỗi BỘ PHẬN tạo thành tên đó.', 'Bộ phận là một cụm có nghĩa: Trường | Tiểu học | Kim Đồng → Trường Tiểu học Kim Đồng.', 'Không viết hoa tất cả các tiếng: viết "Tiểu học", không viết "Tiểu Học".'],
+      b: ['Tách tên thành các bộ phận (mỗi bộ phận trả lời: là gì? cấp gì? tên gì?).', 'Viết hoa chữ cái đầu của mỗi bộ phận.', 'Tên riêng người, địa danh bên trong thì viết hoa từng tiếng như cũ.'],
+      vd: 'Trường Tiểu học Nguyễn Trãi\nBộ Giáo dục và Đào tạo\nNhà xuất bản Giáo dục Việt Nam',
+      bank: [
+        ['Tên nào viết ĐÚNG quy tắc?', ['Trường Tiểu học Kim Đồng', 'trường tiểu học Kim Đồng', 'Trường Tiểu Học Kim Đồng', 'Trường tiểu học kim đồng'], 'Viết hoa chữ đầu mỗi bộ phận: Trường | Tiểu học | Kim Đồng.', '"Tiểu học" là một bộ phận → chỉ viết hoa chữ T.'],
+        ['Tên nào viết ĐÚNG?', ['Bộ Giáo dục và Đào tạo', 'Bộ giáo dục và đào tạo', 'Bộ Giáo Dục Và Đào Tạo', 'bộ Giáo dục và Đào tạo'], 'Bộ | Giáo dục | và | Đào tạo.', 'Viết hoa chữ đầu bộ phận Giáo dục, Đào tạo; "và" viết thường.'],
+        ['Tên nào viết ĐÚNG?', ['Đội Thiếu niên Tiền phong Hồ Chí Minh', 'Đội thiếu niên tiền phong Hồ Chí Minh', 'Đội Thiếu Niên Tiền Phong Hồ Chí Minh', 'đội Thiếu niên Tiền phong hồ chí minh'], 'Tên người Hồ Chí Minh viết hoa từng tiếng.', 'Mỗi bộ phận viết hoa chữ đầu; tên người viết hoa từng tiếng.']] },
+    tudien: { ten: 'Cách dùng và công dụng của từ điển', nen: ['v3_chinhta'],
+      y: ['TỪ ĐIỂN giúp tra nghĩa của từ, cách viết đúng chính tả và cách dùng từ.', 'Các từ trong từ điển được xếp theo thứ tự BẢNG CHỮ CÁI (a, ă, â, b, c, d, đ, e…).'],
+      b: ['Xem chữ cái ĐẦU của từ cần tra → mở đến phần của chữ cái đó.', 'Dò tiếp theo chữ cái thứ hai, thứ ba…', 'Đọc nghĩa và ví dụ, chọn nghĩa hợp với câu văn.'],
+      vd: 'Tra từ "chăm chỉ": mở phần chữ C → tìm "ch" → "chăm" → "chăm chỉ".',
+      bank: [
+        ['Các từ trong từ điển được sắp xếp theo:', ['Thứ tự bảng chữ cái', 'Độ dài của từ', 'Từ dễ đến khó', 'Ngẫu nhiên'], 'Giống thứ tự a, ă, â, b, c…', 'Từ điển xếp theo bảng chữ cái.'],
+        ['Muốn tra từ "nghỉ ngơi", con mở phần chữ cái nào?', ['N', 'G', 'Ơ', 'I'], 'Nhìn chữ cái đầu tiên.', 'Chữ cái đầu là N.'],
+        ['Từ điển KHÔNG giúp con việc nào?', ['Giải bài toán', 'Biết nghĩa của từ', 'Viết đúng chính tả', 'Biết cách dùng từ'], 'Từ điển tiếng Việt nói về từ ngữ.', 'Từ điển không dùng để giải toán.']] },
+    ngoackep: { ten: 'Dấu ngoặc kép', nen: ['v3_dauphay'],
+      y: ['DẤU NGOẶC KÉP " " dùng để đánh dấu: lời nói trực tiếp của nhân vật; tên tác phẩm, tên bài; từ ngữ dùng với nghĩa đặc biệt.'],
+      b: ['Gặp lời ai đó nói nguyên văn → đặt trong " ".', 'Gặp tên bài thơ, tên truyện, tên bài hát → đặt trong " ".', 'Từ được dùng với nghĩa khác thường (ví dụ "hiệp sĩ" diệt sâu) → đặt trong " ".'],
+      vd: 'Em rất thích bài thơ "Điều kì diệu".\nNhững chú ruồi trâu là "hiệp sĩ" diệt sâu róm.',
+      bank: [
+        ['Trong câu: Em thích truyện "Thi nhạc". Dấu ngoặc kép dùng để:', ['Đánh dấu tên tác phẩm', 'Đánh dấu lời nói', 'Giải thích thêm', 'Liệt kê'], 'Thi nhạc là gì?', 'Thi nhạc là tên một câu chuyện.'],
+        ['Những bác ong là "kĩ sư" xây tổ. Dấu ngoặc kép đánh dấu:', ['Từ dùng với nghĩa đặc biệt', 'Tên tác phẩm', 'Lời nói trực tiếp', 'Phần giải thích'], 'Ong có phải kĩ sư thật không?', '"kĩ sư" được dùng với nghĩa đặc biệt.']] },
+    luachon: { ten: 'Lựa chọn từ ngữ', nen: ['v3_nghiatu'],
+      y: ['Cùng một ý có nhiều từ để nói; cần CHỌN từ hợp nhất với câu văn.', 'Từ được chọn phải đúng nghĩa, hợp với sự vật được nói đến và làm câu văn hay, sinh động.'],
+      b: ['Đọc cả câu, hiểu câu muốn nói gì.', 'Thay lần lượt từng từ vào chỗ trống, đọc thầm.', 'Chọn từ đúng nghĩa và nghe hay nhất.'],
+      vd: 'Đàn voi … băng qua đồng cỏ. (đi / thong thả bước / chạy)\n→ "thong thả bước" gợi dáng voi chậm rãi, nặng nề.',
+      bank: [
+        ['Chọn từ hợp nhất: "Mặt hồ … như một tấm gương."', ['phẳng lặng', 'ồn ào', 'nhộn nhịp', 'vội vã'], 'Tấm gương thế nào?', 'Mặt hồ phẳng lặng như tấm gương.'],
+        ['Chọn từ hợp nhất: "Chú chim sâu … nhảy từ cành này sang cành khác."', ['nhanh nhẹn', 'chậm chạp', 'nặng nề', 'uể oải'], 'Chim sâu nhỏ bé, hoạt bát.', 'nhanh nhẹn hợp với chim sâu.']] },
+    daucau: { ten: 'Luyện tập về dấu câu', nen: ['v2_dauchamc', 'v3_dauphay'],
+      y: ['Dấu chấm (.), chấm hỏi (?), chấm than (!) đặt cuối câu.', 'Dấu phẩy (,) ngăn cách các từ cùng loại, ngăn trạng ngữ với chủ ngữ – vị ngữ.', 'Dấu hai chấm (:), gạch ngang (–), ngoặc kép (" "), ngoặc đơn ( ) — mỗi dấu một công dụng riêng.'],
+      b: ['Đọc to câu văn, chỗ nào ngắt hơi → có thể là dấu phẩy.', 'Xem câu kể, hỏi hay cảm để chọn dấu cuối câu.', 'Có lời nói, tên tác phẩm, phần giải thích → chọn đúng dấu.'],
+      vd: 'Sáng nay, lớp em đi tham quan. Ôi, đẹp quá! Bạn có thích không?',
+      bank: [
+        ['"Ngày mai bạn có đi lễ hội không…" cần dấu gì?', ['?', '.', '!', ':'], 'Câu hỏi.', 'Câu hỏi dùng dấu chấm hỏi.'],
+        ['Câu nào đặt dấu phẩy ĐÚNG?', ['Ở lễ hội, mọi người mặc áo đẹp.', 'Ở, lễ hội mọi người mặc áo đẹp.', 'Ở lễ hội mọi người, mặc áo đẹp.', 'Ở lễ hội mọi, người mặc áo đẹp.'], 'Trạng ngữ đầu câu.', 'Dấu phẩy sau trạng ngữ "Ở lễ hội".']] },
     onTV: { ten: 'Ôn tập: từ loại, câu, dấu câu, biện pháp tu từ', nen: ['v2_tuloai', 'v3_sosanh'],
       y: ['Từ loại: danh từ – động từ – tính từ.', 'Câu: chủ ngữ – vị ngữ – trạng ngữ.', 'Dấu câu: chấm, phẩy, hai chấm, gạch ngang, ngoặc đơn, ngoặc kép.', 'Biện pháp: so sánh (như), nhân hoá (tả vật như người).'],
       b: ['Đọc câu hỏi, xác định đang hỏi về "từ", "câu" hay "dấu".', 'Dùng đúng "chìa khóa" của phần đó.'],
@@ -153,10 +190,18 @@
       y: ['Tả HÌNH DÁNG (lông, đầu, mắt, tai, chân, đuôi) và HOẠT ĐỘNG, thói quen của con vật.', 'Dùng tính từ (mượt, tròn xoe) và động từ (vẫy, vồ, nhảy).'],
       dan: ['Mở: Giới thiệu con vật (con gì, của ai, từ khi nào).', 'Thân: Tả hình dáng → tả hoạt động, thói quen.', 'Kết: Tình cảm của em với con vật.'],
       mau: 'Nhà em có một chú chó tên là Vàng. Bộ lông của Vàng mượt như nhung. Đôi mắt tròn xoe, lúc nào cũng nhìn theo em. Mỗi chiều em đi học về, Vàng chạy ra vẫy đuôi mừng rối rít. Em rất yêu chú chó Vàng.' },
-    baocao: { ten: 'Viết báo cáo, giới thiệu', nen: ['v3_doanvan'],
-      y: ['Báo cáo/giới thiệu: trình bày ngắn gọn, đúng sự thật, theo từng mục.', 'Có thể dùng gạch đầu dòng để liệt kê.'],
-      dan: ['Tên báo cáo (BÁO CÁO KẾT QUẢ …).', 'Người báo cáo, thời gian.', 'Nội dung: các việc đã làm, kết quả (số liệu).', 'Đề xuất (nếu có).'],
-      mau: 'BÁO CÁO KẾT QUẢ THU GOM GIẤY VỤN\n– Thời gian: tuần 30\n– Kết quả: Tổ 1: 5 kg; Tổ 2: 7 kg\n– Đề xuất: tiếp tục thu gom vào tháng sau.' },
+    baocao: { ten: 'Báo cáo thảo luận nhóm', nen: ['v3_doanvan'],
+      y: ['Báo cáo thảo luận nhóm: ghi lại nhóm đã bàn về việc gì, kết quả ra sao, đề xuất gì.', 'Trình bày ngắn gọn, đúng sự thật, theo từng mục; có thể dùng gạch đầu dòng.'],
+      dan: ['Quốc hiệu, tiêu ngữ; tên báo cáo (BÁO CÁO THẢO LUẬN NHÓM).', 'Kính gửi (cô giáo/lớp); nhóm báo cáo, thời gian thảo luận.', 'Nội dung: vấn đề thảo luận; kết quả (các ý kiến thống nhất).', 'Đề xuất (nếu có); người viết báo cáo kí tên.'],
+      mau: 'BÁO CÁO THẢO LUẬN NHÓM\nKính gửi: Cô giáo lớp 4A.\nNhóm 2 xin báo cáo kết quả thảo luận về việc giữ gìn lớp học sạch đẹp:\n– Phân công trực nhật mỗi ngày 2 bạn.\n– Không xả rác, bỏ rác đúng nơi quy định.\nĐề xuất: cả lớp cùng trang trí góc học tập.\nNgười viết báo cáo: …' },
+    huongdan: { ten: 'Viết hướng dẫn (thực hiện công việc / sử dụng sản phẩm)', nen: ['v3_doanvan'],
+      y: ['Bài hướng dẫn giúp người đọc LÀM THEO được.', 'Viết từng bước theo đúng thứ tự, mỗi bước một câu ngắn, bắt đầu bằng động từ (Gấp…, Cắt…, Dán…).', 'Có thể dùng số thứ tự 1, 2, 3 hoặc gạch đầu dòng.'],
+      dan: ['Tên công việc/sản phẩm và những thứ cần chuẩn bị.', 'Các bước thực hiện (bước 1, bước 2, …).', 'Lưu ý khi làm/khi sử dụng.'],
+      mau: 'Cách gấp chiếc thuyền giấy\nChuẩn bị: một tờ giấy hình chữ nhật.\nBước 1: Gấp đôi tờ giấy theo chiều dài.\nBước 2: Gấp hai góc trên xuống thành hình tam giác.\nBước 3: Gấp hai mép dưới lên, rồi mở rộng ra thành thuyền.\nLưu ý: miết thật kĩ các nếp gấp.' },
+    giaymoi: { ten: 'Viết giấy mời', nen: ['v2_hoa'],
+      y: ['Giấy mời cần ghi rõ: MỜI AI, ĐẾN DỰ VIỆC GÌ, THỜI GIAN, ĐỊA ĐIỂM.', 'Lời lẽ lịch sự, trân trọng.'],
+      dan: ['Tiêu đề: GIẤY MỜI.', 'Kính gửi: (người được mời).', 'Nội dung: Mời đến dự … ; Thời gian: … ; Địa điểm: …', 'Lời mong được đón tiếp; ngày tháng, người mời kí tên.'],
+      mau: 'GIẤY MỜI\nKính gửi: Cô giáo chủ nhiệm lớp 4A.\nLớp 4A trân trọng kính mời cô đến dự buổi liên hoan cuối năm.\nThời gian: 8 giờ sáng thứ Bảy.\nĐịa điểm: Phòng học lớp 4A.\nChúng em rất mong cô đến dự.' },
   };
   const VIET_BANK = [
     ['Một đoạn văn thường có mấy phần?', ['3 phần: mở – thân – kết', '1 phần', '2 phần', '5 phần'], 'Nhớ lại lớp 3.', 'Mở đầu – thân đoạn – kết đoạn.'],
@@ -177,38 +222,84 @@
     { n: 8, tap: 2, ten: 'Vì một thế giới bình yên', icon: '🕊️', c: '#3B82C4', thong: 'Bảo vệ thiên nhiên, sống hòa bình, thân thiện.' },
   ];
 
-  /* ---------- 4. Danh sách bài ---------- */
-  // [số bài, tên bài đọc, trọng tâm LTVC, LTVC đã đối chiếu?, dạng viết]
+  /* ---------- 4. Danh sách bài (theo đúng MỤC LỤC SGK Tiếng Việt 4, Kết nối tri thức) ---------- */
+  // [bài, tên bài đọc, trang SGK, tên mục Luyện từ và câu (null nếu bài không có), khóa hướng dẫn LTVC, tên mục Viết, khóa dạng viết, Nói và nghe / Đọc mở rộng]
   const T1 = [
-    [1, 'Điều kì diệu', 'danhtu', 1, 'doanvan'], [2, 'Thi nhạc', 'danhtu', 0, 'doanvan'], [3, 'Anh em sinh đôi', 'dtchung', 1, 'doanvan'], [4, 'Công chúa và người dẫn chuyện', 'dtchung', 0, 'doanvan'],
-    [5, 'Thằn lằn xanh và tắc kè', 'danhtu', 1, 'ykien'], [6, 'Nghệ sĩ trống', 'danhtu', 0, 'ykien'], [7, 'Những bức chân dung', 'dtchung', 0, 'ykien'], [8, 'Đò ngang', 'danhtu', 0, 'ykien'],
-    [9, 'Bầu trời trong quả trứng', 'dongtu', 1, 'thuatlai'], [10, 'Tiếng nói của cỏ cây', 'dongtu', 0, 'thuatlai'], [11, 'Tập làm văn', 'dongtu', 0, 'thuatlai'], [12, 'Nhà phát minh 6 tuổi', 'dongtu', 0, 'kechuyen'],
-    [13, 'Con vẹt xanh', 'dongtu', 0, 'kechuyen'], [14, 'Chân trời cuối phố', 'dongtu', 0, 'kechuyen'], [15, 'Gặt chữ trên non', 'dongtu', 0, 'kechuyen'], [16, 'Trước ngày xa quê', 'dongtu', 0, 'kechuyen'],
-    [17, 'Vẽ màu', 'nhanhoa', 1, 'tuongtuong'], [18, 'Đồng cỏ nở hoa', 'nhanhoa', 0, 'tuongtuong'], [19, 'Thanh âm của núi', 'nhanhoa', 0, 'tuongtuong'], [20, 'Bầu trời mùa thu', 'nhanhoa', 0, 'tuongtuong'],
-    [21, 'Làm thỏ con bằng giấy', 'tinhtu', 0, 'tuongtuong'], [22, 'Bức tường có nhiều phép lạ', 'tinhtu', 0, 'tuongtuong'], [23, 'Bét-tô-ven và bản xô-nát Ánh trăng', 'tinhtu', 0, 'don'], [24, 'Người tìm đường lên các vì sao', 'tinhtu', 0, 'don'],
-    [25, 'Bay cùng ước mơ', 'tinhtu', 0, 'ykien'], [26, 'Con trai người làm vườn', 'tinhtu', 0, 'ykien'], [27, 'Nếu em có một khu vườn', 'gachngang', 1, 'ykien'], [28, 'Bốn mùa mơ ước', 'gachngang', 0, 'ykien'],
-    [29, 'Ở Vương quốc Tương Lai', 'gachngang', 1, 'tuongtuong'], [30, 'Cánh chim nhỏ', 'gachngang', 0, 'tuongtuong'], [31, 'Nếu chúng mình có phép lạ', 'tonghop', 1, 'thu'], [32, 'Anh Ba', 'tonghop', 0, 'thu'],
+    [1, 'Điều kì diệu', 8, 'Danh từ', 'danhtu', 'Tìm hiểu đoạn văn và câu chủ đề', 'doanvan', ''],
+    [2, 'Thi nhạc', 12, null, 'danhtu', 'Tìm hiểu cách viết đoạn văn nêu ý kiến', 'ykien', 'Nói và nghe: Tôi và bạn'],
+    [3, 'Anh em sinh đôi', 16, 'Danh từ chung, danh từ riêng', 'dtchung', 'Tìm ý cho đoạn văn nêu ý kiến', 'ykien', ''],
+    [4, 'Công chúa và người dẫn chuyện', 20, null, 'dtchung', 'Viết đoạn văn nêu ý kiến', 'ykien', 'Đọc mở rộng'],
+    [5, 'Thằn lằn xanh và tắc kè', 23, 'Luyện tập về danh từ', 'danhtu', 'Trả bài viết đoạn văn nêu ý kiến', 'ykien', ''],
+    [6, 'Nghệ sĩ trống', 26, null, 'danhtu', 'Tìm hiểu cách viết báo cáo thảo luận nhóm', 'baocao', 'Nói và nghe: Kể chuyện Bốn anh tài'],
+    [7, 'Những bức chân dung', 30, 'Quy tắc viết tên cơ quan, tổ chức', 'tenCQ', 'Lập dàn ý cho báo cáo thảo luận nhóm', 'baocao', ''],
+    [8, 'Đò ngang', 34, null, 'tenCQ', 'Viết báo cáo thảo luận nhóm', 'baocao', 'Đọc mở rộng'],
+    [9, 'Bầu trời trong quả trứng', 39, 'Động từ', 'dongtu', 'Tìm hiểu cách viết bài văn thuật lại một sự việc', 'thuatlai', ''],
+    [10, 'Tiếng nói của cỏ cây', 44, null, 'dongtu', 'Lập dàn ý cho bài văn thuật lại một sự việc', 'thuatlai', 'Nói và nghe: Trải nghiệm đáng nhớ'],
+    [11, 'Tập làm văn', 48, 'Luyện tập về động từ', 'dongtu', 'Viết bài văn thuật lại một sự việc', 'thuatlai', ''],
+    [12, 'Nhà phát minh 6 tuổi', 51, null, 'dongtu', 'Tìm hiểu cách viết bài văn kể lại một câu chuyện', 'kechuyen', 'Đọc mở rộng'],
+    [13, 'Con vẹt xanh', 55, 'Luyện tập về động từ', 'dongtu', 'Luyện viết mở bài, kết bài cho bài văn kể lại một câu chuyện', 'kechuyen', ''],
+    [14, 'Chân trời cuối phố', 59, null, 'dongtu', 'Lập dàn ý cho bài văn kể lại một câu chuyện', 'kechuyen', 'Nói và nghe: Việc làm có ích'],
+    [15, 'Gặt chữ trên non', 63, 'Cách dùng và công dụng của từ điển', 'tudien', 'Viết bài văn kể lại một câu chuyện', 'kechuyen', ''],
+    [16, 'Trước ngày xa quê', 66, null, 'tudien', 'Trả bài văn kể lại một câu chuyện', 'kechuyen', 'Đọc mở rộng'],
+    [17, 'Vẽ màu', 77, 'Biện pháp nhân hoá', 'nhanhoa', 'Tìm hiểu cách viết đoạn văn tưởng tượng', 'tuongtuong', ''],
+    [18, 'Đồng cỏ nở hoa', 81, null, 'nhanhoa', 'Tìm ý cho đoạn văn tưởng tượng', 'tuongtuong', 'Nói và nghe: Chúng em sáng tạo'],
+    [19, 'Thanh âm của núi', 85, 'Luyện tập về biện pháp nhân hoá', 'nhanhoa', 'Viết đoạn văn tưởng tượng', 'tuongtuong', ''],
+    [20, 'Bầu trời mùa thu', 89, null, 'nhanhoa', 'Trả bài viết đoạn văn tưởng tượng', 'tuongtuong', 'Đọc mở rộng'],
+    [21, 'Làm thỏ con bằng giấy', 93, 'Tính từ', 'tinhtu', 'Tìm hiểu cách viết hướng dẫn thực hiện một công việc', 'huongdan', ''],
+    [22, 'Bức tường có nhiều phép lạ', 97, null, 'tinhtu', 'Viết hướng dẫn thực hiện một công việc', 'huongdan', 'Nói và nghe: Kể chuyện Nhà phát minh và bà cụ'],
+    [23, 'Bét-tô-ven và bản xô-nát Ánh trăng', 101, 'Luyện tập về tính từ', 'tinhtu', 'Tìm hiểu cách viết đơn', 'don', ''],
+    [24, 'Người tìm đường lên các vì sao', 105, null, 'tinhtu', 'Viết đơn', 'don', 'Đọc mở rộng'],
+    [25, 'Bay cùng ước mơ', 109, 'Luyện tập về tính từ', 'tinhtu', 'Tìm hiểu cách viết bài văn miêu tả con vật', 'tacovat', ''],
+    [26, 'Con trai người làm vườn', 114, null, 'tinhtu', 'Quan sát con vật', 'tacovat', 'Nói và nghe: Ước mơ của em'],
+    [27, 'Nếu em có một khu vườn', 118, 'Dấu gạch ngang', 'gachngang', 'Luyện viết đoạn văn miêu tả con vật', 'tacovat', ''],
+    [28, 'Bốn mùa mơ ước', 122, null, 'gachngang', 'Lập dàn ý cho bài văn miêu tả con vật', 'tacovat', 'Đọc mở rộng'],
+    [29, 'Ở Vương quốc Tương Lai', 125, 'Luyện tập về dấu gạch ngang', 'gachngang', 'Viết bài văn miêu tả con vật', 'tacovat', ''],
+    [30, 'Cánh chim nhỏ', 129, null, 'gachngang', 'Trả bài văn miêu tả con vật', 'tacovat', 'Nói và nghe: Kể chuyện Đôi cánh của ngựa trắng'],
+    [31, 'Nếu chúng mình có phép lạ', 132, 'Luyện tập về danh từ, động từ, tính từ', 'tonghop', 'Tìm hiểu cách viết thư', 'thu', ''],
+    [32, 'Anh Ba', 135, null, 'tonghop', 'Viết thư', 'thu', 'Đọc mở rộng'],
   ];
   const T2 = [
-    [1, 'Hải Thượng Lãn Ông', 'cau', 0, 'camxuc'], [2, 'Vệt phấn trên mặt bàn', 'cau', 0, 'camxuc'], [3, 'Ông Bụt đã đến', 'cau', 0, 'camxuc'], [4, 'Quả ngọt cuối mùa', 'cau', 0, 'camxuc'],
-    [5, 'Tờ báo tường của tôi', 'cau', 1, 'camxuc'], [6, 'Tiếng ru', 'cau', 0, 'camxuc'], [7, 'Con muốn làm một cái cây', 'cau', 1, 'camxuc'], [8, 'Trên khóm tre đầu ngõ', 'cau', 0, 'camxuc'],
-    [9, 'Sự tích con Rồng cháu Tiên', 'trangngu', 0, 'tacaycoi'], [10, 'Cảm xúc Trường Sa', 'trangngu', 0, 'tacaycoi'], [11, 'Sáng tháng Năm', 'trangngu', 1, 'tacaycoi'], [12, 'Chàng trai làng Phù Ủng', 'trangngu', 0, 'tacaycoi'],
-    [13, 'Vườn của ông tôi', 'trangngu', 0, 'tacaycoi'], [14, 'Trong lời mẹ hát', 'trangngu', 0, 'tacaycoi'], [15, 'Người thầy đầu tiên của bố tôi', 'trangngu', 0, 'tacaycoi'], [16, 'Ngựa biên phòng', 'trangngu', 0, 'tacaycoi'],
-    [17, 'Cây đa quê hương', 'trangngu', 0, 'tacovat'], [18, 'Bước mùa xuân', 'trangngu', 0, 'tacovat'], [19, 'Đi hội chùa Hương', 'ngoacdon', 0, 'tacovat'], [20, 'Chiều ngoại ô', 'ngoacdon', 0, 'tacovat'],
-    [21, 'Những cánh buồm', 'ngoacdon', 0, 'tacovat'], [22, 'Cái cầu', 'ngoacdon', 0, 'tacovat'], [23, 'Đường đi Sa Pa', 'ngoacdon', 0, 'tacovat'], [24, 'Quê ngoại', 'ngoacdon', 0, 'tacovat'],
-    [25, 'Khu bảo tồn động vật hoang dã Ngô-rông-gô-rô', 'onTV', 0, 'tuongtuong'], [26, 'Ngôi nhà của yêu thương', 'onTV', 0, 'tuongtuong'], [27, 'Băng tan', 'onTV', 0, 'tuongtuong'], [28, 'Chuyến du lịch thú vị', 'onTV', 0, 'thu'],
-    [29, 'Lễ hội ở Nhật Bản', 'onTV', 0, 'baocao'], [30, 'Ngày hội', 'onTV', 0, 'baocao'], [31, '', 'onTV', 0, 'baocao'], [32, '', 'onTV', 0, 'baocao'],
+    [1, 'Hải Thượng Lãn Ông', 8, 'Câu', 'cau', 'Tìm hiểu cách viết đoạn văn nêu tình cảm, cảm xúc', 'camxuc', ''],
+    [2, 'Vệt phấn trên mặt bàn', 12, null, 'cau', 'Tìm ý cho đoạn văn nêu tình cảm, cảm xúc về một người gần gũi, thân thiết', 'camxuc', 'Nói và nghe: Giúp bạn'],
+    [3, 'Ông Bụt đã đến', 16, 'Hai thành phần chính của câu', 'cau', 'Viết đoạn văn nêu tình cảm, cảm xúc về một người gần gũi, thân thiết', 'camxuc', ''],
+    [4, 'Quả ngọt cuối mùa', 20, null, 'cau', 'Tìm ý cho đoạn văn nêu tình cảm, cảm xúc về một nhân vật trong văn học', 'camxuc', 'Đọc mở rộng'],
+    [5, 'Tờ báo tường của tôi', 24, 'Luyện tập về chủ ngữ', 'cau', 'Viết đoạn văn nêu tình cảm, cảm xúc về một nhân vật trong văn học', 'camxuc', ''],
+    [6, 'Tiếng ru', 28, null, 'cau', 'Trả bài viết đoạn văn nêu tình cảm, cảm xúc về một nhân vật trong văn học', 'camxuc', 'Nói và nghe: Kể chuyện Bài học quý'],
+    [7, 'Con muốn làm một cái cây', 31, 'Luyện tập về vị ngữ', 'cau', 'Tìm hiểu cách viết hướng dẫn sử dụng một sản phẩm', 'huongdan', ''],
+    [8, 'Trên khóm tre đầu ngõ', 35, null, 'cau', 'Viết hướng dẫn sử dụng một sản phẩm', 'huongdan', 'Đọc mở rộng'],
+    [9, 'Sự tích con Rồng cháu Tiên', 40, 'Luyện tập về hai thành phần chính của câu', 'cau', 'Lập dàn ý cho bài văn kể lại một câu chuyện', 'kechuyen', ''],
+    [10, 'Cảm xúc Trường Sa', 44, null, 'cau', 'Viết bài văn kể lại một câu chuyện', 'kechuyen', 'Nói và nghe: Những tấm gương sáng'],
+    [11, 'Sáng tháng Năm', 48, 'Trạng ngữ', 'trangngu', 'Trả bài văn kể lại một câu chuyện', 'kechuyen', ''],
+    [12, 'Chàng trai làng Phù Ủng', 51, null, 'trangngu', 'Viết đoạn văn nêu ý kiến', 'ykien', 'Đọc mở rộng'],
+    [13, 'Vườn của ông tôi', 55, 'Trạng ngữ chỉ thời gian, nơi chốn', 'trangngu', 'Trả bài viết đoạn văn nêu ý kiến', 'ykien', ''],
+    [14, 'Trong lời mẹ hát', 59, null, 'trangngu', 'Lập dàn ý cho bài văn thuật lại một sự việc', 'thuatlai', 'Nói và nghe: Truyền thống Uống nước nhớ nguồn'],
+    [15, 'Người thầy đầu tiên của bố tôi', 63, 'Trạng ngữ chỉ nguyên nhân, mục đích', 'trangngu', 'Viết bài văn thuật lại một sự việc', 'thuatlai', ''],
+    [16, 'Ngựa biên phòng', 67, null, 'trangngu', 'Trả bài văn thuật lại một sự việc', 'thuatlai', 'Đọc mở rộng'],
+    [17, 'Cây đa quê hương', 80, 'Trạng ngữ chỉ phương tiện', 'trangngu', 'Tìm hiểu cách viết bài văn miêu tả cây cối', 'tacaycoi', ''],
+    [18, 'Bước mùa xuân', 85, null, 'trangngu', 'Tìm hiểu cách viết bài văn miêu tả cây cối (tiếp theo)', 'tacaycoi', 'Nói và nghe: Những miền quê yêu dấu'],
+    [19, 'Đi hội chùa Hương', 89, 'Dấu ngoặc kép', 'ngoackep', 'Quan sát cây cối', 'tacaycoi', ''],
+    [20, 'Chiều ngoại ô', 93, null, 'ngoackep', 'Luyện viết đoạn văn miêu tả cây cối', 'tacaycoi', 'Đọc mở rộng'],
+    [21, 'Những cánh buồm', 98, 'Dấu ngoặc đơn', 'ngoacdon', 'Luyện viết mở bài, kết bài cho bài văn miêu tả cây cối', 'tacaycoi', ''],
+    [22, 'Cái cầu', 102, null, 'ngoacdon', 'Lập dàn ý cho bài văn miêu tả cây cối', 'tacaycoi', 'Nói và nghe: Kể chuyện Về quê ngoại'],
+    [23, 'Đường đi Sa Pa', 106, 'Luyện tập viết tên cơ quan, tổ chức', 'tenCQ', 'Viết bài văn miêu tả cây cối', 'tacaycoi', ''],
+    [24, 'Quê ngoại', null, null, 'tenCQ', 'Trả bài văn miêu tả cây cối', 'tacaycoi', 'Đọc mở rộng'],
+    [25, 'Khu bảo tồn động vật hoang dã Ngô-rông-gô-rô', 113, 'Lựa chọn từ ngữ', 'luachon', 'Viết đoạn văn tưởng tượng', 'tuongtuong', ''],
+    [26, 'Ngôi nhà của yêu thương', 117, null, 'luachon', 'Trả bài viết đoạn văn tưởng tượng', 'tuongtuong', 'Nói và nghe: Chung tay bảo vệ động vật'],
+    [27, 'Băng tan', 120, 'Luyện tập lựa chọn từ ngữ', 'luachon', 'Viết đoạn văn tưởng tượng', 'tuongtuong', ''],
+    [28, 'Chuyến du lịch thú vị', 123, null, 'luachon', 'Hướng dẫn cách viết thư', 'thu', 'Đọc mở rộng'],
+    [29, 'Lễ hội ở Nhật Bản', 127, 'Luyện tập về dấu câu', 'daucau', 'Viết thư', 'thu', ''],
+    [30, 'Ngày hội', 131, null, 'daucau', 'Viết giấy mời', 'giaymoi', 'Nói và nghe: Cuộc sống xanh'],
   ];
   const L = [];
   function push(tap, row) {
-    const [n, doc, kt, ok, viet] = row; const cd = tap === 1 ? Math.ceil(n / 8) : 4 + Math.ceil(n / 8);
-    L.push({ id: `V${tap}-${n}`, tap, n, cd, doc: doc || 'Bài đọc theo SGK', kt, ktOk: !!ok, viet, tuan: (tap === 1 ? 0 : 18) + Math.ceil(n / 2) + (n > 16 ? 1 : 0) });
+    const [n, doc, trang, ltvc, kt, vietTen, viet, them] = row; const half = tap === 1 ? 16 : 16; const cd = tap === 1 ? Math.ceil(n / 8) : 4 + (n <= 8 ? 1 : n <= 16 ? 2 : n <= 24 ? 3 : 4);
+    L.push({ id: `V${tap}-${n}`, tap, n, cd, doc, trang, ltvc, kt, vietTen, viet, them, tuan: (tap === 1 ? 0 : 18) + Math.ceil(n / 2) + (n > half ? 1 : 0) });
   }
-  function onTap(tap, kind, after, ten, kts) { L.push({ id: `V${tap}-${kind}`, tap, n: null, on: true, cd: tap === 1 ? (after <= 16 ? 2 : 4) : (after <= 16 ? 6 : 8), doc: ten, kts, viet: null, tuan: (tap === 1 ? 0 : 18) + (after <= 16 ? 9 : 18) }); }
-  T1.slice(0, 16).forEach(r => push(1, r)); onTap(1, 'GK', 16, 'Ôn tập và đánh giá giữa học kì I', ['danhtu', 'dtchung', 'dongtu']);
-  T1.slice(16).forEach(r => push(1, r)); onTap(1, 'CK', 32, 'Ôn tập và đánh giá cuối học kì I', ['nhanhoa', 'tinhtu', 'gachngang', 'tonghop']);
-  T2.slice(0, 16).forEach(r => push(2, r)); onTap(2, 'GK', 16, 'Ôn tập và đánh giá giữa học kì II', ['cau', 'trangngu']);
-  T2.slice(16).forEach(r => push(2, r)); onTap(2, 'CK', 32, 'Ôn tập và đánh giá cuối năm học', ['tonghop', 'cau', 'trangngu', 'ngoacdon', 'onTV']);
+  function onTap(tap, kind, tuan, ten, kts, cd) { L.push({ id: `V${tap}-${kind}`, tap, n: null, on: true, cd, doc: ten, kts, viet: null, tuan }); }
+  T1.slice(0, 16).forEach(r => push(1, r)); onTap(1, 'GK', 9, 'Ôn tập và đánh giá giữa học kì I', ['danhtu', 'dtchung', 'tenCQ', 'dongtu', 'tudien'], 2);
+  T1.slice(16).forEach(r => push(1, r)); onTap(1, 'CK', 18, 'Ôn tập và đánh giá cuối học kì I', ['nhanhoa', 'tinhtu', 'gachngang', 'tonghop'], 4);
+  T2.slice(0, 16).forEach(r => push(2, r)); onTap(2, 'GK', 27, 'Ôn tập và đánh giá giữa học kì II', ['cau', 'trangngu'], 6);
+  T2.slice(16).forEach(r => push(2, r)); onTap(2, 'CK', 35, 'Ôn tập và đánh giá cuối năm học', ['tonghop', 'cau', 'trangngu', 'ngoackep', 'ngoacdon', 'luachon', 'daucau'], 8);
 
   /* ---------- 5. Đọc hiểu: chiến lược dùng chung cho mọi bài đọc ---------- */
   const DOC = {
