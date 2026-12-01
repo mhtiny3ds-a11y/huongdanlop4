@@ -196,3 +196,64 @@
     [42, 'Tiết 3', 5, 'Xóa 2 chữ số trong dãy 8 5 7 2 5 3 1 7', 'so', [['Số cần tìm', '852317']], 'Các chữ số phải khác nhau → xóa một chữ số 5 và một chữ số 7.\nThử các cách: 852 317 thỏa mãn (7 ở hàng đơn vị, 5 ở hàng chục nghìn). Các cách khác đều sai điều kiện.\nSố đó là 852 317.'],
   ]);
 })(window.GV);
+
+/* ===================== BÀI 12–16 (SGK) ===================== */
+(function (GV) {
+  const A = GV.HK1_ADD, { ABCD, SS, DS } = GV.HK1_C;
+  const HANG = ['hàng đơn vị', 'hàng chục', 'hàng trăm', 'hàng nghìn', 'hàng chục nghìn', 'hàng trăm nghìn', 'hàng triệu', 'hàng chục triệu', 'hàng trăm triệu'];
+  const LT = 'Mỗi lớp có 3 hàng. Đếm từ phải sang: lớp đơn vị (đơn vị, chục, trăm) → lớp nghìn (nghìn, chục nghìn, trăm nghìn) → lớp triệu (triệu, chục triệu, trăm triệu).';
+  A('T12', 'sgk', [
+    [42, 'Hoạt động', 1, 'Đọc số dân các nước', 'so', null, '126 476 461: Một trăm hai mươi sáu triệu bốn trăm bảy mươi sáu nghìn bốn trăm sáu mươi mốt.\n97 338 579: Chín mươi bảy triệu ba trăm ba mươi tám nghìn năm trăm bảy mươi chín.\n273 523 615: Hai trăm bảy mươi ba triệu năm trăm hai mươi ba nghìn sáu trăm mười lăm.'],
+    [42, 'Hoạt động', 2, 'Viết số thành tổng (theo mẫu)', 'so', null, '109 140 903 = 100 000 000 + 9 000 000 + 100 000 + 40 000 + 900 + 3\n3 045 302 = 3 000 000 + 40 000 + 5 000 + 300 + 2'],
+    [42, 'Hoạt động', 3, 'Chữ số gạch chân thuộc hàng nào, lớp nào', 'so', null, LT],
+    [42, 'Hoạt động', 4, 'Đ, S? Số 14 021 983', 'so', [['a) Chữ số 4 thuộc lớp triệu', 'Đ', DS], ['b) Chữ số 0 ở hàng chục nghìn', 'S', DS], ['c) Chữ số 9 thuộc lớp đơn vị', 'Đ', DS], ['d) Chữ số 3 thuộc lớp nghìn', 'S', DS]], '14 | 021 | 983: chữ số 0 ở hàng trăm nghìn (không phải chục nghìn); chữ số 3 ở hàng đơn vị (lớp đơn vị).\na) Đ  b) S  c) Đ  d) S'],
+    [43, 'Luyện tập', 1, 'Số? (bảng lớp triệu – nghìn – đơn vị)', 'so', [['Dòng 1 — viết số', '200198261'], ['Dòng 4 — viết số', '714000106']], 'Dòng 1: 200 198 261. Dòng 2: 1 999 371 → điền từng chữ số vào hàng. Dòng 3: 28 111 031 → điền từng chữ số. Dòng 4: 714 000 106.'],
+    [43, 'Luyện tập', 2, 'Ghép mảnh giấy tìm hai số ban đầu', 'so', null, 'Ghép các mảnh sao cho mỗi số đủ các lớp (lớp triệu – nghìn – đơn vị), mỗi lớp 3 chữ số.'],
+    [43, 'Luyện tập', 3, 'Giải ô chữ', 'so', [['Ô chữ là', 'CỔ LOA', ['CỔ LOA', 'CÔ LAO', 'LOA CÔ']]], 'A = 968 000 000; C = 980 000 000; L = 2 152 000; O = 999 999 (liền trước 1 000 000); Ô = 1 000 000 000 (liền sau 999 999 999).\nĐặt chữ dưới các số theo thứ tự: 980 000 000 (C) – 1 000 000 000 (Ô) – 2 152 000 (L) – 999 999 (O) – 968 000 000 (A) → CỔ LOA.'],
+    [44, 'Luyện tập', 1, 'Số? (tách số theo lớp)', 'so', [['Lớp triệu của 372 100 425', '372'], ['Lớp nghìn', '100'], ['Lớp đơn vị', '425']], '372 100 425: lớp triệu 372, lớp nghìn 100, lớp đơn vị 425. Ngược lại, ghép ba lớp thành số.'],
+    [44, 'Luyện tập', 2, 'Chữ số gạch chân thuộc hàng nào, lớp nào', 'so', null, LT],
+    [44, 'Luyện tập', 3, 'Mật khẩu mở két sắt', 'chon', [['Đáp án', 'D', ABCD]], 'A: lớp triệu 190 có chữ số 0 → loại. B: có chữ số 0 ở lớp triệu → loại. C: hàng trăm nghìn là 3 → loại. Chọn D.'],
+    [44, 'Luyện tập', 4, 'Mảnh ghép nào ở lớp triệu, nghìn, đơn vị', 'so', null, 'Mảnh đứng đầu (không bắt đầu bằng 0) là lớp triệu. Ghép sao cho số có đủ 9 chữ số.'],
+  ]);
+  A('T13', 'sgk', [
+    [45, 'Hoạt động', 1, 'Làm tròn giá tiền đến hàng trăm nghìn', 'so', [['18 490 000', '18500000'], ['2 125 000', '2100000'], ['2 890 000', '2900000']], 'Nhìn chữ số hàng chục nghìn: < 5 làm tròn xuống, ≥ 5 làm tròn lên.\n18 490 000 → 18 500 000; 2 125 000 → 2 100 000; 2 890 000 → 2 900 000.'],
+    [46, 'Hoạt động', 2, 'Chữ số 5 thuộc hàng nào; làm tròn đến chục nghìn', 'so', [['a) 189 835 388', 'hàng nghìn', HANG], ['a) 5 122 381', 'hàng triệu', HANG], ['a) 531 278 000', 'hàng trăm triệu', HANG], ['b) 189 835 388 →', '189840000'], ['b) 5 122 381 →', '5120000'], ['b) 531 278 000 →', '531280000']], 'a) 189 835 388: hàng nghìn, lớp nghìn. 5 122 381: hàng triệu, lớp triệu. 531 278 000: hàng trăm triệu, lớp triệu.\nb) 189 840 000; 5 120 000; 531 280 000.'],
+    [46, 'Hoạt động', 3, 'Làm tròn số xe máy bán ra đến hàng trăm nghìn', 'so', [['3 121 023', '3100000'], ['3 272 353', '3300000'], ['3 386 097', '3400000'], ['3 254 964', '3300000']], '3 121 023 → 3 100 000; 3 272 353 → 3 300 000; 3 386 097 → 3 400 000; 3 254 964 → 3 300 000.'],
+    [46, 'Luyện tập', 1, 'Làm tròn số dân các tỉnh', 'so', [['Hải Dương 1 916 800', '1900000'], ['Bà Rịa – Vũng Tàu 1 167 900', '1200000'], ['Nghệ An 3 365 200', '3400000']], '1 916 800 → 1 900 000; 1 167 900 → 1 200 000; 3 365 200 → 3 400 000.'],
+    [46, 'Luyện tập', 2, 'Số làm tròn được hai trăm nghìn', 'chon', [['Đáp án', 'B', ABCD]], 'A → 100 000; B 190 001 → 200 000; C → 300 000; D → 300 000. Chọn B.'],
+  ]);
+  A('T14', 'sgk', [
+    [47, 'Hoạt động', 1, '>; <; = ? (số có nhiều chữ số)', 'sosanh', [['278 992 000 … 278 999 200', '<', SS], ['200 000 000 … 99 999 999', '>', SS], ['37 338 449 … 37 839 449', '<', SS], ['3 405 000 … 3 000 000 + 400 000 + 5 000', '=', SS], ['3 004 000 … 3 400 000', '<', SS], ['650 700 … 6 000 000 + 500 000 + 7 000', '<', SS]], '278 992 000 < 278 999 200; 200 000 000 > 99 999 999; 37 338 449 < 37 839 449;\n3 405 000 = 3 405 000; 3 004 000 < 3 400 000; 650 700 < 6 507 000.'],
+    [48, 'Hoạt động', 2, 'So sánh giá hai căn nhà', 'sosanh', [['Nhà đắt hơn', 'Nhà chú Sáu', ['Nhà bác Ba', 'Nhà chú Sáu']]], '950 000 000 có 9 chữ số, 1 000 000 000 có 10 chữ số → 950 000 000 < 1 000 000 000. Nhà chú Sáu đắt hơn.'],
+    [48, 'Hoạt động', 3, 'Việt nói sai ở đâu', 'sosanh', null, 'Việt so chữ số tận cùng là sai. Phải so từ TRÁI sang: hàng chục triệu 3 > 2 nên 37 003 847 > 23 938 399.'],
+    [48, 'Luyện tập', 1, 'Gia súc nuôi nhiều nhất, ít nhất', 'sosanh', [['a) Nhiều nhất', 'Lợn', ['Trâu', 'Bò', 'Lợn']], ['b) Ít nhất', 'Trâu', ['Trâu', 'Bò', 'Lợn']]], 'Lợn 22 027 900 (8 chữ số) nhiều nhất. Trâu 2 332 800 < Bò 6 230 500 → trâu ít nhất.'],
+    [49, 'Luyện tập', 2, 'Sắp xếp đoàn tàu từ lớn đến bé', 'chon', null, 'So số chữ số trước: 1 000 000 000 (10 chữ số) > 380 000 982 (9 chữ số) > 99 999 999 (8 chữ số). Chọn đoàn tàu xếp đúng thứ tự này.'],
+    [49, 'Luyện tập', 3, 'Thẻ số: lập số lớn nhất, bé nhất có chín chữ số', 'so', null, 'Lớn nhất: xếp chữ số từ lớn đến bé. Bé nhất: chữ số nhỏ nhất khác 0 đứng đầu, sau đó các chữ số 0, rồi xếp từ bé đến lớn.'],
+    [49, 'Luyện tập', 4, 'Xếp 12 chiếc vòng: lập số lớn nhất', 'so', null, 'Muốn số lớn nhất: dồn nhiều vòng nhất vào hàng cao nhất (hàng trăm triệu), mỗi cột tối đa 9 vòng.'],
+  ]);
+  A('T15', 'sgk', [
+    [50, 'Hoạt động', 1, 'Đ, S? về dãy số tự nhiên', 'so', [['a) 1 000 000 là số tự nhiên lớn nhất', 'S', DS], ['b) 1, 2, 3, 4, 5, … là dãy số tự nhiên', 'S', DS], ['c) Số đầu tiên của dãy là 0', 'Đ', DS], ['d) Liền trước bé hơn liền sau 2 đơn vị', 'Đ', DS]], 'a) S (không có số tự nhiên lớn nhất). b) S (thiếu số 0). c) Đ. d) Đ.'],
+    [51, 'Hoạt động', 2, 'Tìm số liền trước', 'so', null, 'Số liền trước = số đó − 1.'],
+    [51, 'Hoạt động', 3, 'Sắp xếp từ bé đến lớn', 'sosanh', null, 'So số chữ số trước, rồi so từng hàng từ trái sang.'],
+    [51, 'Luyện tập', 1, 'Tìm số liền sau', 'so', null, 'Số liền sau = số đó + 1.'],
+    [51, 'Luyện tập', 2, 'Ba số tự nhiên liên tiếp', 'so', [['a) 6, 7, ?', '8'], ['b) 98, ?, 100', '99'], ['c) số đầu', '99999'], ['c) số cuối', '100001']], 'a) 6, 7, 8  b) 98, 99, 100  c) 99 999, 100 000, 100 001'],
+    [51, 'Luyện tập', 3, 'Số? (dãy số theo quy luật)', 'so', [['a) ba số tiếp', ['1973,1974,1975']], ['b) ba số tiếp', ['10,12,14']], ['c) ba số tiếp', ['11,13,15']], ['d) ba số tiếp', ['30,35,40']]], 'a) thêm 1: 1 973; 1 974; 1 975\nb) số chẵn, thêm 2: 10; 12; 14\nc) số lẻ, thêm 2: 11; 13; 15\nd) thêm 5: 30; 35; 40'],
+    [51, 'Luyện tập', 4, '7 tấm thẻ số 1 951 890: lấy ra một thẻ', 'so', [['a) Số lớn nhất', '951890'], ['b) Số bé nhất', '151890']], 'a) Bỏ thẻ 1 đầu tiên → 951 890 (lớn nhất).\nb) Bỏ thẻ 9 → 151 890 (bé nhất).'],
+  ]);
+  A('T16', 'sgk', [
+    [52, 'Luyện tập', 1, 'Hoàn thành bảng (lớp triệu – nghìn – đơn vị)', 'so', null, 'Viết mỗi chữ số vào đúng hàng; ngược lại ghép các chữ số để viết số. 34 938 060 → 3 | 4 | 9 | 3 | 8 | 0 | 6 | 0 (từ hàng chục triệu).'],
+    [52, 'Luyện tập', 2, 'Chữ số gạch chân thuộc hàng nào, lớp nào', 'so', null, LT],
+    [52, 'Luyện tập', 3, 'Tìm chữ số thích hợp', 'sosanh', [['a) 92 881 992 < 92 ?51 000', '9'], ['b) 931 201 > 93? 300', '0']], 'a) Cần 92 ?51 000 > 92 881 992 → chữ số ? > 8 → 9.\nb) 930 300 < 931 201 (đúng); 931 300 > 931 201 (sai) → chữ số 0.'],
+    [52, 'Luyện tập', 4, 'Giá trị của chữ số 7', 'so', [['182 729 119', '700000'], ['74 810 331', '70000000'], ['3 037 933', '7000'], ['981 381 070', '70']], '182 729 119: 700 000. 74 810 331: 70 000 000. 3 037 933: 7 000. 981 381 070: 70.'],
+    [52, 'Luyện tập', 5, 'Di chuyển 2 que tính để có số chín chữ số', 'so', null, 'Thử bớt que ở chữ số có nhiều que để tạo thêm chữ số 1 (2 que). Đếm lại cho đủ 9 chữ số.'],
+    [53, 'Luyện tập', 1, '>; <; = ?', 'sosanh', [['73 882 919 … 39 113 031', '>', SS], ['2 500 300 … 2 000 000 + 500 000 + 300', '=', SS], ['22 222 222 … 1 000 000 000', '<', SS], ['4 300 000 … 3 000 000 + 400 000', '>', SS]], '73 882 919 > 39 113 031; 2 500 300 = 2 500 300; 22 222 222 < 1 000 000 000; 4 300 000 > 3 400 000.'],
+    [53, 'Luyện tập', 2, 'Số? (dãy số cách đều)', 'so', [['a) hai số tiếp', ['2700000,2800000']], ['b) số còn thiếu ở giữa', '10000000'], ['b) số cuối', '12000000'], ['c) hai số tiếp', ['900000000,1000000000']]], 'a) thêm 100 000: 2 700 000; 2 800 000\nb) thêm 1 000 000: 10 000 000; 12 000 000\nc) thêm 100 000 000: 900 000 000; 1 000 000 000'],
+    [53, 'Luyện tập', 3, 'Nêu số mỗi bạn lập được (bàn tính)', 'so', null, 'Đếm số hạt ở từng hàng, viết số theo lớp triệu – nghìn – đơn vị, rồi so sánh.'],
+    [54, 'Luyện tập', 4, 'Làm tròn số tiền đến hàng trăm nghìn', 'so', null, 'Nhìn chữ số hàng chục nghìn: < 5 làm tròn xuống, ≥ 5 làm tròn lên; các hàng sau thành 0.'],
+    [54, 'Luyện tập', 5, '7 tấm thẻ: lập số bảy chữ số', 'so', null, 'Lớp nghìn không có chữ số 0 và 2 → đặt 0 và 2 vào lớp đơn vị (hoặc hàng triệu nếu được). Thử rồi kiểm tra lại điều kiện.'],
+    [54, 'Luyện tập', 6, 'Hai chữ số ở lớp nghìn, ở lớp triệu', 'so', [['Hai chữ số ở lớp nghìn', '45000'], ['Hai chữ số ở lớp triệu', '99405207']], '45 000: lớp nghìn là 45 (hai chữ số). 99 405 207: lớp triệu là 99 (hai chữ số).'],
+    [55, 'Luyện tập', 7, 'Số học sinh tiểu học tăng dần', 'sosanh', [['2016 – 2017', '7801560'], ['2017 – 2018', '8041842'], ['2018 – 2019', '8541451'], ['2019 – 2020', '8741545']], 'Xếp bốn số từ bé đến lớn rồi điền lần lượt: 7 801 560; 8 041 842; 8 541 451; 8 741 545.'],
+    [55, 'Luyện tập', 8, 'Viên đá ghi 0, 2, 4 để được kết quả đúng', 'sosanh', null, 'So sánh từng hàng từ trái sang; thử đặt 0, 2, 4 vào ô "?" sao cho dấu so sánh đúng.'],
+    [55, 'Luyện tập', 9, 'Đếm số cọc từ hải âu đến vẹt biển', 'so', null, 'Đọc số trên cọc đầu và cọc cuối. Số cọc = số cuối − số đầu + 1 (nếu mỗi cọc hơn nhau 1).'],
+  ]);
+})(window.GV);
