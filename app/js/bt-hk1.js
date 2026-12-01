@@ -593,3 +593,107 @@
     [92, 'Tiết 3', 2, 'Hóa đơn nào tính sai giá tiền', 'chon', null, 'Cộng lại giá các món trong từng hóa đơn, so với tổng tiền ghi trên hóa đơn.'],
   ]);
 })(window.GV);
+
+/* ===================== BÀI 27–30 (SGK) ===================== */
+(function (GV) {
+  const A = GV.HK1_ADD, { DS } = GV.HK1_C;
+  const EK = 'Đặt góc vuông của ê-ke trùng với chỗ hai đường cắt nhau, một cạnh ê-ke trùng một đường. Nếu cạnh kia của ê-ke trùng đường còn lại → vuông góc.';
+  const VE_VG = 'Bước 1: đặt một cạnh góc vuông của ê-ke trùng đường thẳng AB, cạnh góc vuông thứ hai đi qua điểm H. Bước 2: kẻ theo cạnh góc vuông thứ hai.';
+  const VE_SS = 'Bước 1: vẽ đường MN qua H, vuông góc với AB. Bước 2: vẽ đường CD qua H, vuông góc với MN → CD song song với AB.';
+  A('T27', 'sgk', [
+    [91, 'Hoạt động', 1, 'Dùng ê-ke kiểm tra hai đường vuông góc', 've', [['a)', 'Không vuông góc', ['Vuông góc', 'Không vuông góc']], ['b)', 'Vuông góc', ['Vuông góc', 'Không vuông góc']]], EK + '\na) Không vuông góc. b) Vuông góc.'],
+    [92, 'Hoạt động', 2, 'Cặp đoạn thẳng vuông góc trong hình ABCDE', 've', null, EK + '\nGóc vuông ở đỉnh C và đỉnh D: BC ⊥ CD; CD ⊥ DE.'],
+    [92, 'Hoạt động', 3, 'Hình ảnh hai đường vuông góc trong tranh', 've', null, 'Ví dụ: cánh quạt gió bắt chéo nhau; thân tháp đứng và mặt đất.'],
+    [92, 'Luyện tập', 1, 'Hình ảnh hai đường vuông góc quanh em', 've', null, 'Ví dụ: hai mép của trang vở, khung cửa sổ, mép bàn.'],
+    [92, 'Luyện tập', 2, 'Tứ giác ABCD có góc A, D vuông', 've', null, 'a) AB ⊥ AD; AD ⊥ DC.\nb) Cắt nhau mà không vuông góc: AB và BC; BC và CD.'],
+    [93, 'Luyện tập', 3, 'Nối ống nước M ⊥ N, N ⊥ P', 've', [['Các phương án phù hợp', 'A và B', ['Chỉ A', 'A và B', 'B và C', 'Cả A, B, C']]], 'Phương án C: ống M và ống N nằm cùng hướng (không vuông góc) → loại. Chọn A và B.'],
+    [93, 'Luyện tập', 4, 'Không dùng ê-ke tìm đường vuông góc với AB', 've', null, 'Gấp tờ giấy sao cho đường AB chồng khít lên chính nó. Nếp gấp tạo ra là đường vuông góc với AB.'],
+    [93, 'Luyện tập', 5, 'Đu quay: ca-bin đặt gọt bút chì', 've', null, 'Tìm thanh nan hoa tạo với nan hoa của ca-bin vàng một góc vuông (dùng ê-ke ướm ở tâm). Có hai ca-bin như vậy: ca-bin 2 và ca-bin 6 (ở hai đầu của nan hoa vuông góc).'],
+  ]);
+  A('T28', 'sgk', [
+    [94, 'Hoạt động 1', 1, 'Vẽ CD qua H vuông góc với AB', 've', null, VE_VG + '\nCâu b) làm tương tự với đường CD và điểm M.'],
+    [95, 'Hoạt động 1', 2, 'Làm khung tranh từ que gỗ', 've', null, 'Đặt và dán các que gỗ vuông góc với nhau theo các bước trong sách, dùng ê-ke kiểm tra từng góc.'],
+    [96, 'Hoạt động 2', 1, 'Vẽ CD qua H vuông góc với AB', 've', null, VE_VG],
+    [96, 'Hoạt động 2', 2, 'Vẽ bản thiết kế con diều', 've', null, 'AB dài 20 cm, H là trung điểm (AH = HB = 10 cm). Vẽ CD qua H vuông góc với AB: HC = 6 cm, HD = 18 cm. Nối A–C, C–B, B–D, D–A.'],
+    [97, 'Hoạt động 2', 3, 'Làm diều', 've', null, 'Buộc hai thanh tre vuông góc, đặt lên giấy, vẽ – cắt – dán theo các bước trong sách. Làm cùng ba mẹ, cẩn thận khi dùng kéo.'],
+  ]);
+  A('T29', 'sgk', [
+    [99, 'Hoạt động', 1, 'Cặp cạnh song song trong hình chữ nhật, hình vuông', 've', null, 'a) AB // DC; AD // BC.\nb) MN // QP; MQ // NP.'],
+    [99, 'Hoạt động', 2, 'Cạnh MN song song với những cạnh nào', 've', null, 'MN song song với AD và BC.'],
+    [99, 'Hoạt động', 3, 'Hình ảnh hai đường song song trong tranh', 've', null, 'Ví dụ: hai cạnh đối diện của cửa sổ tên lửa, hai mép thân tên lửa.'],
+    [99, 'Luyện tập', 1, 'Hình ảnh hai đường song song quanh em', 've', null, 'Ví dụ: hai mép đối diện của bảng, hai thanh ray tàu, các dòng kẻ trong vở.'],
+    [99, 'Luyện tập', 2, 'Đ, S? (hình ngôi nhà ABCDE)', 've', [['a) CD và AE song song', 'Đ', DS], ['b) AB và CD song song', 'S', DS], ['c) AE và ED vuông góc', 'Đ', DS]], 'AE và CD đều thẳng đứng → song song (Đ). AB nghiêng, CD thẳng đứng → không song song (S). AE thẳng đứng, ED nằm ngang → vuông góc (Đ).'],
+    [100, 'Luyện tập', 3, 'Chữ cái vừa có song song vừa có vuông góc', 've', [['Chữ cái', 'E', ['V', 'I', 'E', 'T']]], 'Chữ E: ba que nằm ngang song song nhau, và vuông góc với que đứng. (Chữ T chỉ có vuông góc.)'],
+    [100, 'Luyện tập', 4, 'Nhà của Mai trên bản đồ', 've', null, 'Tìm con đường nhà Rô-bốt (nhà vàng) nằm trên; tìm con đường song song với nó (không bao giờ cắt nhau); ngôi nhà trên đường đó là nhà Mai.'],
+    [100, 'Luyện tập', 5, 'Hình có cặp cạnh song song, vuông góc', 've', null, 'a) Có cặp cạnh song song: hình 1, 2, 5, 6.\nb) Có cặp cạnh vuông góc: hình 1, 4, 6.\nCon dùng ê-ke kiểm tra lại từng hình.'],
+  ]);
+  A('T30', 'sgk', [
+    [101, 'Hoạt động 1', 1, 'Vẽ CD qua H song song với AB', 've', null, VE_SS],
+    [102, 'Hoạt động 1', 2, 'Làm bộ đồ chơi ghép hình từ hình vuông', 've', null, 'Vẽ hình vuông trên giấy ô vuông, xác định các trung điểm, vẽ các đoạn thẳng (PQ song song với AM) rồi cắt theo các bước trong sách.'],
+    [103, 'Hoạt động 1', 3, 'Ghép đồ vật, con vật từ bộ đồ chơi', 've', null, 'Ghép thử mèo, máy bay, lạc đà, cá như hình trong sách, rồi tự sáng tạo hình mới.'],
+    [103, 'Hoạt động 2', 1, 'Vẽ CD qua H song song với AB', 've', null, VE_SS],
+    [103, 'Hoạt động 2', 2, 'Thiết kế đường chạy', 've', null, 'MN dài 2 cm, H là trung điểm. MP ⊥ MN, MP = 10 cm. Vẽ HK, NQ song song với MP, dài 10 cm. Nối P với Q làm vạch đích.'],
+    [105, 'Hoạt động 2', 3, 'Vẽ đường chạy ngoài sân', 've', null, 'Làm cùng thầy cô, các bạn: dùng thước dây, phấn; kiểm tra các vạch song song, vuông góc.'],
+  ]);
+})(window.GV);
+
+(function (GV) {
+  const A = GV.HK1_ADD;
+  const BH = 'Hình bình hành: hai cặp cạnh đối diện song song và bằng nhau. Hình thoi: hai cặp cạnh đối diện song song và bốn cạnh bằng nhau.';
+  A('T31', 'sgk', [
+    [106, 'Hoạt động', 1, 'Những hình nào là hình bình hành', 've', null, BH + '\nTrên giấy ô vuông: đếm số ô để kiểm tra hai cạnh đối diện có bằng nhau và cùng hướng (song song) không.'],
+    [106, 'Hoạt động', 2, 'Đỉnh C bị con vật nào che', 've', null, 'Từ A, B, D: đi từ D theo đúng hướng và số ô như từ A đến B (DC song song và bằng AB) → tìm được C.'],
+    [106, 'Hoạt động', 3, 'Hai hình bình hành ABCD và CDEG (AB = 3 dm)', 've', [['a) Cạnh EG (dm)', '3']], 'a) Trong hình bình hành, cạnh đối diện bằng nhau: CD = AB = 3 dm; EG = CD = 3 dm.\nb) Các cạnh song song với CD: AB và EG.'],
+    [107, 'Hoạt động', 1, 'Những hình nào là hình thoi', 've', null, BH + '\nĐếm ô để kiểm tra bốn cạnh có bằng nhau không.'],
+    [108, 'Hoạt động', 2, 'Dãy hình theo quy luật: hình thoi hay hình bình hành', 've', null, 'Tìm quy luật lặp lại của dãy hình, rồi suy ra hình ở vị trí dấu "?".'],
+    [108, 'Hoạt động', 3, 'Nối bốn điểm để được hình thoi', 'chon', null, 'Thử nối từng bộ bốn điểm, kiểm tra bốn cạnh có bằng nhau (đếm ô) và hai cặp cạnh đối song song.'],
+    [108, 'Luyện tập', 1, 'Hai đường chéo hình thoi có vuông góc không', 've', [['Hai đường chéo AC và BD', 'Vuông góc', ['Vuông góc', 'Không vuông góc']]], 'Dùng ê-ke ướm ở điểm O: hai đường chéo của hình thoi vuông góc với nhau.'],
+    [108, 'Luyện tập', 2, 'Ghép miếng ghép thành hình', 've', null, 'Cắt giấy thành các miếng giống trong sách, xếp thử từng hình.'],
+    [109, 'Luyện tập', 3, 'Hình ảnh thực tế có dạng hình thoi', 've', null, 'Ví dụ: diều hình thoi, kim la bàn, hoa văn trên gạch, mắt lưới hàng rào.'],
+    [109, 'Luyện tập', 4, 'Gấp giấy và cắt tạo hình thoi', 've', null, 'Gấp đôi tờ giấy hai lần theo nét đứt, cắt chéo ở góc gấp, mở ra được hình thoi.'],
+  ]);
+})(window.GV);
+
+/* ===================== BÀI 32–34 (SGK) ===================== */
+(function (GV) {
+  const A = GV.HK1_ADD, { ABCD, SS, DS } = GV.HK1_C;
+  A('T32', 'sgk', [
+    [110, 'Luyện tập 1', 1, 'Sản phẩm dán hình của Việt', 'chon', null, 'Thứ tự dán: hình vuông → hình bình hành → hình tam giác. Hình dán sau nằm đè lên hình dán trước — tìm sản phẩm có thứ tự chồng như vậy.'],
+    [110, 'Luyện tập 1', 2, 'Chỉ ra đoạn thẳng song song, vuông góc', 've', null, 'Dùng ê-ke để tìm cặp vuông góc; tìm hai đoạn cùng hướng, không bao giờ cắt nhau để được cặp song song.'],
+    [111, 'Luyện tập 1', 3, 'Vẽ đường vuông góc, song song qua H', 've', null, 'b) Ê-ke: một cạnh góc vuông trùng AB, cạnh kia qua H → kẻ CD.\nc) Vẽ EG qua H vuông góc với CD → EG song song với AB.'],
+    [111, 'Luyện tập 1', 4, 'Di chuyển 2 que tính được 2 hình thoi', 've', null, 'Xếp que tính thật, thử di chuyển để có hai hình 4 cạnh bằng nhau, cạnh đối song song.'],
+    [111, 'Luyện tập 1', 5, 'Đ, S? (song song, vuông góc trên hình)', 've', null, 'Dùng ê-ke kiểm tra từng cặp đoạn thẳng; song song là hai đoạn cùng hướng, cách đều nhau.'],
+    [112, 'Luyện tập 2', 1, 'Hai đoạn thẳng song song có cùng độ dài không', 've', null, 'Đoán trước, rồi dùng thước đo để kiểm tra.'],
+    [112, 'Luyện tập 2', 2, 'Cắt hình bình hành ghép thành hình chữ nhật', 've', null, 'Kẻ một đường vuông góc với cạnh đáy từ một đỉnh, cắt tam giác ra rồi ghép sang phía bên kia.'],
+    [112, 'Luyện tập 2', 3, 'Di chuyển 3 que tính được 3 hình thoi', 've', null, 'Xếp que tính thật để thử.'],
+    [112, 'Luyện tập 3', 1, 'Giờ khác mà kim giờ, kim phút vuông góc', 've', null, 'Ví dụ: 9 giờ (kim giờ chỉ số 9, kim phút chỉ số 12).'],
+    [113, 'Luyện tập 3', 2, 'Hai đường màu đỏ có song song không', 've', null, 'Dùng thước đo khoảng cách giữa hai đường ở nhiều chỗ: luôn bằng nhau thì song song (mắt có thể bị "lừa"!).'],
+    [113, 'Luyện tập 3', 3, 'Tìm hình thích hợp đặt vào ô "?"', 'chon', null, 'Quan sát quy luật theo hàng, theo cột rồi chọn hình phù hợp.'],
+    [113, 'Luyện tập 3', 4, 'Cắt hình vuông theo đường chéo, ghép hình', 've', null, 'Cắt theo AC được hai hình tam giác bằng nhau; ghép lại thành hình bình hành hoặc hình tam giác lớn.'],
+  ]);
+  A('T33', 'sgk', [
+    [114, 'Luyện tập', 1, 'Đọc số dân các tỉnh, thành phố', 'so', null, 'Tách số theo lớp rồi đọc. Ví dụ: 14 002 598: Mười bốn triệu không trăm linh hai nghìn năm trăm chín mươi tám. 6 807 529: Sáu triệu tám trăm linh bảy nghìn năm trăm hai mươi chín.'],
+    [115, 'Luyện tập', 2, 'Số 517 906 384: các lớp, đọc số', 'so', [['a) Lớp triệu', '517'], ['b) Lớp nghìn', '906'], ['c) Lớp đơn vị', '384']], 'a) 5; 1; 7  b) 9; 0; 6  c) 3; 8; 4\nd) Năm trăm mười bảy triệu chín trăm linh sáu nghìn ba trăm tám mươi tư.'],
+    [115, 'Luyện tập', 3, 'Viết số thành tổng; số?', 'so', null, '608 292 = 600 000 + 8 000 + 200 + 90 + 2\n815 036 = 800 000 + 10 000 + 5 000 + 30 + 6\n5 240 601 = 5 000 000 + 200 000 + 40 000 + 600 + 1\nb) So từng hàng giữa tổng và số để tìm số còn thiếu.'],
+    [115, 'Luyện tập', 4, 'Giá trị của chữ số 4', 'so', [['9 724', '4'], ['46 875', '40000'], ['703 410', '400'], ['4 297 603', '4000000']], '4; 40 000; 400; 4 000 000.'],
+    [115, 'Luyện tập', 5, 'Đố em: viết thêm chữ số 2 trước số có ba chữ số', 'so', [['Số mới lớn hơn', '2000']], 'Viết 2 vào trước số có ba chữ số là thêm 2 nghìn → số mới lớn hơn số cũ 2 000 đơn vị. (Ví dụ: 345 → 2 345.)'],
+    [115, 'Luyện tập', 6, '>; <; = ?', 'sosanh', [['98 979 … 701 352', '<', SS], ['651 410 … 639 837', '>', SS], ['4 785 696 … 5 460 315', '<', SS], ['37 020 … 30 000 + 7 000 + 20', '=', SS], ['200 895 … 200 000 + 900 + 5', '<', SS], ['8 100 300 … 7 000 000 + 900 000', '>', SS]], 'a) <; >; <  b) =; < (200 905); > (7 900 000)'],
+    [116, 'Luyện tập', 7, 'Khách du lịch các nước đến Việt Nam', 'sosanh', null, 'So sánh các số trong bảng (số chữ số trước, rồi từng hàng từ trái sang).'],
+    [116, 'Luyện tập', 8, 'Làm tròn số học sinh 8 891 344', 'so', [['a) Bạn nói đúng', 'Việt', ['Nam', 'Việt']]], 'a) Làm tròn đến hàng trăm: nhìn hàng chục là 4 < 5 → 8 891 300. Việt đúng.\nb) 8 900 000: làm tròn đến hàng trăm nghìn. 8 891 000: làm tròn đến hàng nghìn.'],
+    [117, 'Luyện tập', 9, 'Xác định đúng giá bốn máy tính', 'sosanh', [['Máy A', '18700000'], ['Máy B', '21900000'], ['Máy C', '17800000'], ['Máy D', '22300000']], 'Xếp giá từ thấp đến cao: 17 800 000 < 18 700 000 < 21 900 000 < 22 300 000.\nC thấp nhất; A < B < D → A = 18 700 000; B = 21 900 000; D = 22 300 000.'],
+  ]);
+  A('T34', 'sgk', [
+    [118, 'Luyện tập 1', 1, 'Tính nhẩm', 'tinhnham', [['70 000 + 60 000', '130000'], ['160 000 − 90 000', '70000'], ['500 000 + 700 000', '1200000'], ['90 000 + 50 000 − 80 000', '60000'], ['150 000 − 70 000 + 40 000', '120000'], ['800 000 + 700 000 − 900 000', '600000']], 'a) 130 000; 70 000; 1 200 000  b) 60 000; 120 000; 600 000'],
+    [118, 'Luyện tập 1', 2, 'Đặt tính rồi tính', 'dattinh', [['9 658 + 6 290', '15948'], ['56 204 + 74 539', '130743'], ['14 709 − 5 234', '9475'], ['159 570 − 81 625', '77945']], '15 948; 130 743; 9 475; 77 945.'],
+    [118, 'Luyện tập 1', 3, 'Biểu thức có giá trị lớn nhất, bé nhất', 'bieuthuc', [['90 000 + 30 000 + 5 473', '125473'], ['387 568 − (200 000 − 40 000)', '227568'], ['456 250 + 200 000 − 500 000', '156250'], ['210 000 − 90 000 + 4 975', '124975']], 'Lớn nhất: 387 568 − (200 000 − 40 000) = 227 568.\nBé nhất: 210 000 − 90 000 + 4 975 = 124 975.'],
+    [118, 'Luyện tập 1', 4, 'Giá quần áo, giày, tất', 'giaitoan', [['Đôi tất', '8000'], ['Đôi giày', '115000'], ['Bộ quần áo', '191000']], 'Bài giải\nGiá tiền đôi tất là:\n314 000 − 306 000 = 8 000 (đồng)\nGiá tiền đôi giày là:\n8 000 + 107 000 = 115 000 (đồng)\nGiá tiền bộ quần áo đồng phục là:\n306 000 − 115 000 = 191 000 (đồng)\nĐáp số: Quần áo 191 000 đồng; giày 115 000 đồng; tất 8 000 đồng.'],
+    [119, 'Luyện tập 2', 1, 'Tính nhẩm (triệu)', 'tinhnham', [['8 000 000 + 4 000 000', '12000000'], ['15 000 000 − 9 000 000', '6000000'], ['60 000 000 + 50 000 000', '110000000'], ['140 000 000 − 80 000 000', '60000000'], ['6 000 000 + 9 000 000 − 7 000 000', '8000000'], ['130 000 000 − 60 000 000 + 50 000 000', '120000000']], 'a) 12 000 000; 6 000 000; 110 000 000; 60 000 000  b) 8 000 000; 120 000 000'],
+    [119, 'Luyện tập 2', 2, 'Đặt tính rồi tính', 'dattinh', [['370 528 + 85 706', '456234'], ['435 290 + 208 651', '643941'], ['251 749 − 6 052', '245697'], ['694 851 − 365 470', '329381']], '456 234; 643 941; 245 697; 329 381.'],
+    [119, 'Luyện tập 2', 3, 'Mua đồ, tiền trả lại; mua ba món', 'giaitoan', null, 'a) Cộng giá đôi dép và hộp đồ chơi xếp hình, lấy 200 000 trừ đi.\nb) Cộng giá từng bộ ba món, chọn bộ có tổng không quá 200 000 đồng.'],
+    [119, 'Luyện tập 2', 4, 'Tính bằng cách thuận tiện', 'thuantien', [['Kết quả', '29000']], '(16 370 + 2 530) + (6 090 + 4 010) = 18 900 + 10 100 = 29 000.'],
+    [120, 'Luyện tập 3', 1, 'Đặt tính rồi tính', 'dattinh', [['245 489 + 32 601', '278090'], ['760 802 + 239 059', '999861'], ['566 345 − 7 123', '559222'], ['800 693 − 750 148', '50545']], '278 090; 999 861; 559 222; 50 545.'],
+    [120, 'Luyện tập 3', 2, 'Đ, S? (tính nhẩm)', 'tinhnham', [['a) 80 000 + 40 000 = 100 000', 'S', DS], ['b) 175 000 − 25 000 = 50 000', 'S', DS], ['c) 9 000 000 + 3 000 000 − 2 000 000 = 10 000 000', 'Đ', DS]], 'a) S (đúng là 120 000)  b) S (đúng là 150 000)  c) Đ'],
+    [120, 'Luyện tập 3', 3, 'Đường sắt Hà Nội – Đồng Hới – Đà Nẵng', 'giaitoan', [['Hà Nội – Đồng Hới (km)', '522'], ['Đồng Hới – Đà Nẵng (km)', '269']], 'Bài giải\nTuyến Hà Nội – Đồng Hới dài là:\n(791 + 253) : 2 = 522 (km)\nTuyến Đồng Hới – Đà Nẵng dài là:\n522 − 253 = 269 (km)\nĐáp số: 522 km; 269 km.'],
+    [120, 'Luyện tập 3', 4, '>; <; = ? (biểu thức)', 'sosanh', [['a)', '<', SS], ['b)', '>', SS]], 'a) 135 900 − 120 850 = 15 050 và 26 000 − 4 500 + 14 000 = 35 500 → <.\nb) 34 785 + 20 300 − 2 785 = 52 300 và 20 350 + 18 127 + 8 450 = 46 927 → >.'],
+  ]);
+})(window.GV);
