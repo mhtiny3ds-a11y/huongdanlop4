@@ -7,8 +7,8 @@
   const ABCD = ['A', 'B', 'C', 'D'], SS = ['>', '<', '='], DS = ['Đ', 'S'];
   function add(lid, src, rows) {
     H[lid] = H[lid] || {}; H[lid][src] = H[lid][src] || [];
-    rows.forEach(r => { const [trang, phan, so, cue, k, kt, mau] = r;
-      H[lid][src].push({ id: `${lid}|${src}|${trang}|${phan}|${so}`, trang, phan, so, cue, k, kt: kt && kt.length ? kt.map(x => ({ h: x[0], a: x[1], opts: x[2] })) : undefined, mau }); });
+    rows.forEach(r => { const [trang, phan, so, cue, k, kt, mau, goi] = r;
+      H[lid][src].push({ id: `${lid}|${src}|${trang}|${phan}|${so}`, trang, phan, so, cue, k, goi, kt: kt && kt.length ? kt.map(x => ({ h: x[0], a: x[1], opts: x[2] })) : undefined, mau }); });
   }
   W.GV = Object.assign(W.GV || {}, { BT_HK1: H, HK1_ADD: add, HK1_C: { ABCD, SS, DS } });
 })(window);

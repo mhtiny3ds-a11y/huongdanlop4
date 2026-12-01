@@ -75,12 +75,27 @@
   // Bài soạn tay dạng gọn (bt-hk1.js): chỉ có k, kt, mau → bổ sung gợi ý từ mẫu theo dạng bài
   function fillManual(l, e) {
     if (e.buoc && e.nhac) return e;
+    if (l.id[0] === 'V') return fillTV(l, e);
     const tpl = TOAN_TPL[e.k] || { dang: 'Bài tập trong bài "' + l.t + '"', nhac: l.y.slice(0, 2), buoc: l.b };
     e.dang = e.dang || tpl.dang; e.nhac = e.nhac || tpl.nhac; e.buoc = e.buoc || tpl.buoc;
     e.nen = e.nen || [...new Set((tpl.nen || []).concat(l.nen || []))].slice(0, 3);
     e.sinh = e.sinh || (l.g || [])[0];
     if (!e.kt) { e.mauFree = 1; e.mauLabel = 'Gợi ý cách làm'; }
     if (!e.kt && !e.soat) e.soat = tpl.soat || ['Con đã làm xong bài vào vở.', 'Con đã đọc lại đề và kiểm tra bài làm.', 'Con đã so với cách trình bày mẫu.'];
+    return e;
+  }
+  // Tiếng Việt soạn tay dạng gọn: k = doc | mc | ltvc | viet | noi | vandung; goi = gợi ý riêng của câu (chỗ cần đọc lại…)
+  function fillTV(l, e) {
+    let t;
+    if (e.k === 'ltvc') { const kk = l.kt || (l.kts || [])[0], k = GV.TV.KT[kk]; t = { dang: 'Luyện từ và câu' + (l.ltvc || !l.on ? ': ' + (l.ltvc || k.ten) : ''), nen: k.nen, nhac: k.y, buoc: k.b, sinh: kk, soat: ['Con đã làm đủ các ý của bài.', 'Con đã kiểm tra bằng "chìa khóa" trong phần nhắc bài.', 'Viết hoa đầu câu, có dấu câu.'] }; }
+    else if (e.k === 'viet') { const v = GV.TV.VIET[l.viet] || GV.TV.VIET.doanvan; t = { dang: 'Viết' + (l.vietTen ? ': ' + l.vietTen : ''), nen: v.nen, nhac: v.y, buoc: v.dan, soat: ['Bài có đủ mở đầu – phần chính – kết thúc.', 'Mỗi câu nói một ý, viết hoa đầu câu, có dấu chấm.', 'Con đã đọc to lại bài 1 lần và sửa lỗi chính tả.'] }; }
+    else if (e.k === 'vandung') t = { dang: 'Vận dụng', nhac: ['Làm cùng người thân, không cần viết dài.'], buoc: ['Đọc yêu cầu.', 'Chuẩn bị 2–3 ý.', 'Trao đổi hoặc thực hiện cùng người thân.'], soat: ['Con đã làm cùng người thân.'] };
+    else t = TV_TPL[e.k] || TV_TPL.doc;
+    e.dang = e.dang || t.dang; e.nhac = (e.goi ? [].concat(e.goi) : []).concat(e.nhac || t.nhac || []); e.buoc = e.buoc || t.buoc;
+    e.nen = e.nen || (t.nen || ['v3_doc']).slice(0, 3); e.sinh = e.sinh || t.sinh || l.kt || (l.kts || [])[0];
+    if (!e.kt && !e.soat) e.soat = t.soat || TV_TPL.doc.soat;
+    if (e.k === 'noi' || e.k === 'vandung') { e.mauFree = 1; e.mauLabel = 'Gợi ý tham khảo (con viết bằng lời của mình, không chép)'; }
+    else if (!e.kt) e.mauLabel = 'Gợi ý trả lời';
     return e;
   }
   const EX = (l, src) => { const m = (BT[l.id] || {})[src]; return m && m.length ? m.map(e => fillManual(l, e)) : buildAuto(l, src); };
