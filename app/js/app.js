@@ -20,6 +20,58 @@
   const TL = GV.TOAN.L, VL = GV.TV.L;
   const LIST = { toan: TL, tv: VL };
   const BT = Object.assign({}, GV.BT_TOAN || {}, GV.BT_TV || {});
+  /* ---------- Hướng dẫn tự lập cho mọi bài tập SGK/VBT (từ chỉ mục bt-auto.js) ---------- */
+  const AUTO = GV.BT_AUTO || {};
+  const B_GIAI = ['Đọc đề 2 lần. Gạch chân cái đề cho, khoanh câu hỏi.', 'Tóm tắt (vẽ sơ đồ đoạn thẳng nếu được).', 'Hỏi: muốn tìm cái cần tìm thì phải biết gì trước? Tính cái đó trước.', 'Viết vào vở: "Bài giải" → câu lời giải → phép tính (ghi đơn vị trong ngoặc) → "Đáp số".'];
+  const TOAN_TPL = {
+    dattinh: { dang: 'Đặt tính rồi tính', nhac: ['Đặt tính: các số thẳng cột, hàng đơn vị thẳng hàng đơn vị.', 'Cộng, trừ, nhân: tính từ PHẢI sang TRÁI. Chia: từ TRÁI sang PHẢI (chia → nhân → trừ → hạ).'], buoc: ['Chép từng phép tính vào vở, đặt tính thật thẳng cột.', 'Tính từng cột, ghi "nhớ 1" nhỏ phía trên.', 'Thử lại: phép trừ lấy hiệu + số trừ; phép chia lấy thương × số chia (+ số dư).'] },
+    tinhnham: { dang: 'Tính nhẩm', nhac: ['Số tròn nghìn, tròn trăm: đọc theo "nghìn", "trăm" (8 000 = 8 nghìn) rồi tính với số nhỏ.'], buoc: ['Bỏ bớt các chữ số 0 giống nhau, tính với số nhỏ.', 'Thêm lại các chữ số 0 vào kết quả.', 'Có 3 số: tính lần lượt từ trái sang phải.'] },
+    bieuthuc: { dang: 'Tính giá trị của biểu thức', nen: ['t3_bieuthuc'], nhac: ['Có ngoặc: tính trong ngoặc trước.', 'Không ngoặc: nhân, chia trước; cộng, trừ sau.', 'Chỉ có cộng, trừ (hoặc chỉ nhân, chia): tính từ trái sang phải.'], buoc: ['Gạch chân phép tính phải làm trước.', 'Viết từng bước xuống dòng, mỗi dòng bắt đầu bằng dấu "=".', 'Kiểm tra lại từng phép tính nhỏ.'] },
+    thuantien: { dang: 'Tính bằng cách thuận tiện', nhac: ['Tìm các số "bạn" ghép với nhau ra số tròn: 25 + 75 = 100; 2 × 5 = 10; 4 × 25 = 100.', 'Dùng tính chất giao hoán, kết hợp, hoặc lấy thừa số chung ra ngoài: a × b + a × c = a × (b + c).'], buoc: ['Nhìn các số, tìm cặp "bạn tròn".', 'Đổi chỗ, đặt cặp đó vào trong ngoặc.', 'Tính trong ngoặc trước (ra số tròn), rồi tính tiếp.'] },
+    sosanh: { dang: 'So sánh (>, <, =)', nen: ['t3_sosanh'], nhac: ['Có phép tính thì tính ra kết quả trước, rồi mới so sánh.', 'Số nào nhiều chữ số hơn thì lớn hơn; bằng nhau thì so từng hàng từ trái sang.'], buoc: ['Tính (hoặc đổi cùng đơn vị) ở cả hai vế.', 'So sánh hai kết quả.', 'Điền dấu: miệng dấu (>, <) há về phía số lớn.'] },
+    chon: { dang: 'Trắc nghiệm', nhac: ['Làm ra nháp trước, rồi mới nhìn các đáp án A, B, C, D.', 'Loại dần những đáp án chắc chắn sai.'], buoc: ['Đọc kĩ câu hỏi, gạch chân điều cần tìm.', 'Tính ra nháp.', 'Khoanh đáp án trùng kết quả. Nếu không trùng, làm lại phép tính.'] },
+    giaitoan: { dang: 'Bài toán có lời văn', nen: ['t3_giaitoan'], nhac: ['Từ khóa: "nhiều hơn, thêm" → cộng; "ít hơn, bớt, còn lại" → trừ; "gấp, mỗi … có …" → nhân; "chia đều, giảm … lần" → chia.'], buoc: B_GIAI, soat: ['Có dòng "Bài giải".', 'Mỗi phép tính có một câu lời giải đứng trên.', 'Kết quả có ghi đơn vị trong ngoặc ( ).', 'Có dòng "Đáp số" ghi cả đơn vị.', 'Con đã thử lại: kết quả có hợp lí không.'] },
+    so: { dang: 'Điền số', nen: ['t3_timx'], nhac: ['Ô "?" (hoặc chỗ chấm) cần một số. Xem quy luật hoặc phép tính quanh ô đó.'], buoc: ['Đọc kĩ các số đã cho xung quanh ô trống.', 'Tìm quy luật (thêm mấy, gấp mấy) hoặc dùng quy tắc tìm thành phần chưa biết.', 'Điền số, rồi thử lại.'] },
+    ve: { dang: 'Thực hành đo, vẽ', nhac: ['Chuẩn bị thước kẻ, ê-ke (hoặc thước đo góc), bút chì.'], buoc: ['Đọc yêu cầu: vẽ/đo cái gì, qua điểm nào.', 'Đặt dụng cụ đúng cách như trong phần "Học hiểu bài".', 'Vẽ nhẹ tay bằng bút chì, kiểm tra lại rồi mới tô đậm.'], soat: ['Con dùng đúng dụng cụ.', 'Hình vẽ đúng yêu cầu, có ghi tên điểm.', 'Ba mẹ đã xem hình vẽ.'] },
+  };
+  const TV_TPL = {
+    doc: { dang: 'Đọc hiểu', nen: ['v3_doc'], nhac: ['Câu trả lời nằm trong bài đọc.'], buoc: ['Đọc câu hỏi, gạch chân từ để hỏi (Ai? Cái gì? Vì sao? Như thế nào?).', 'Tìm đoạn có chứa câu trả lời, gạch chân bằng bút chì.', 'Trả lời thành câu đầy đủ, dùng lại từ ngữ trong câu hỏi.'], soat: ['Con đã tìm được đoạn có câu trả lời.', 'Câu trả lời viết thành câu đầy đủ.', 'Viết hoa đầu câu, có dấu chấm cuối câu.'] },
+    mc: { dang: 'Chọn câu trả lời đúng', nen: ['v3_doc'], nhac: ['Đọc từng phương án A, B, C, D, đối chiếu với bài đọc.'], buoc: ['Đọc lại đoạn văn liên quan.', 'Loại các phương án không đúng với bài.', 'Chọn phương án đúng nhất, giải thích vì sao cho ba mẹ nghe.'], soat: ['Con đã loại được ít nhất 2 phương án sai.', 'Con giải thích được vì sao chọn.'] },
+    noi: { dang: 'Nói và nghe', nhac: ['Nói to, rõ ràng, nhìn vào người nghe.'], buoc: ['Ghi ra giấy 3 ý chính con định nói.', 'Nói thử với ba mẹ.', 'Nghe ba mẹ góp ý, nói lại lần nữa cho hay hơn.'], soat: ['Con nói đủ 3 ý.', 'Con nói thành câu, không ngập ngừng quá nhiều.', 'Con đã nghe góp ý và nói lại.'] },
+  };
+  const autoCache = {};
+  function buildAuto(l, src) {
+    const key = l.id + src; if (autoCache[key]) return autoCache[key];
+    const rows = ((AUTO[l.id] || {})[src]) || []; const isT = l.id[0] === 'T'; const seen = {};
+    const arr = rows.map((r, i) => {
+      const [so, trang, phan, cue, k, kt, mc] = r;
+      let tpl;
+      if (isT) tpl = TOAN_TPL[k] || { dang: 'Bài tập trong bài "' + l.t + '"', nhac: l.y.slice(0, 2), buoc: l.b };
+      else if (k === 'ltvc') { const t = GV.TV.KT[l.kt]; tpl = { dang: 'Luyện từ và câu: ' + (l.ltvc || t.ten), nen: t.nen, nhac: t.y, buoc: t.b, soat: ['Con đã làm đủ các ý của bài.', 'Con đã kiểm tra bằng "chìa khóa" trong phần nhắc bài.', 'Viết hoa đầu câu, có dấu câu.'], ex: t.vd, sinh: l.kt }; }
+      else if (k === 'viet') { const v = GV.TV.VIET[l.viet]; tpl = { dang: 'Viết: ' + (l.vietTen || v.ten), nen: v.nen, nhac: v.y, buoc: v.dan, soat: ['Bài có đủ mở đầu – phần chính – kết thúc.', 'Mỗi câu nói một ý, viết hoa đầu câu, có dấu chấm.', 'Con đã đọc to lại bài 1 lần và sửa lỗi chính tả.'], ex: v.mau, exLabel: 'Đoạn mẫu do Rùa viết (tham khảo, không chép)' }; }
+      else tpl = TV_TPL[k] || TV_TPL.doc;
+      const nen = [...new Set((tpl.nen || []).concat(isT ? l.nen : []))].slice(0, 3);
+      let id = `${l.id}|${src}|${trang}|${phan}|${so}`; if (seen[id]) id += '|' + i; seen[id] = 1;
+      const e = { id, so, trang, phan, cue: cue || 'Bài ' + so, dang: tpl.dang, nhac: tpl.nhac, nen, buoc: tpl.buoc, auto: 1, sinh: tpl.sinh || (isT ? (l.g || [])[0] : l.kt) };
+      const ktItems = [];
+      (kt || []).forEach(([ex, q, rm]) => { if (rm) { ktItems.push({ h: ex + ' — thương', a: String(q) }, { h: ex + ' — số dư', a: String(rm) }); } else ktItems.push({ h: ex, a: String(q) }); });
+      (mc || []).forEach(([t, L]) => ktItems.push({ h: 'Câu hỏi tìm ' + ({ tong: 'TỔNG', hieu: 'HIỆU', tich: 'TÍCH' }[t] || t), a: L, opts: ['A', 'B', 'C', 'D'] }));
+      if (ktItems.length) {
+        e.kt = ktItems;
+        e.mau = (kt || []).map(([ex, q, rm]) => `${ex} = ${GV.LIB.fmt(q)}${rm ? ' (dư ' + rm + ')' : ''}`).concat((mc || []).map(([t, L]) => `Câu hỏi tìm ${({ tong: 'tổng', hieu: 'hiệu', tich: 'tích' }[t] || t)}: chọn ${L}`)).join('\n')
+          + '\n\nKết quả do Gốc Vững tự tính từ đề trong sách. Nếu số trong sách của con khác với số ở đây, con báo ba mẹ nhé.';
+        if (ktItems.length < (k === 'chon' ? 1 : 2) || k === 'chon') e.soatPlus = 1;
+      } else {
+        e.soat = tpl.soat || ['Con đã làm xong bài vào vở.', 'Con đã đọc lại đề và kiểm tra bài làm.', 'Con đã nhờ ba mẹ xem bài.'];
+        e.mauFree = 1;
+        e.mau = tpl.ex ? tpl.ex : (k === 'giaitoan' ? 'Cách trình bày mẫu:\nBài giải\n[Câu lời giải bước 1]:\n[phép tính] = … (đơn vị)\n[Câu lời giải bước 2]:\n[phép tính] = … (đơn vị)\nĐáp số: … (đơn vị).\n\nRùa chưa có đáp số cho bài này — ba mẹ cùng con kiểm tra theo các bước ở trên.' : 'Rùa chưa có đáp số cho bài này. Ba mẹ cùng con kiểm tra lại theo các bước gợi ý ở trên.');
+        e.mauLabel = tpl.exLabel || (tpl.ex ? 'Ví dụ tham khảo' : 'Cách trình bày');
+      }
+      return e;
+    });
+    return autoCache[key] = arr;
+  }
+  const EX = (l, src) => { const m = (BT[l.id] || {})[src]; return m && m.length ? m : buildAuto(l, src); };
   const lessonById = id => TL.find(l => l.id === id) || VL.find(l => l.id === id);
   const subjOf = l => l.id[0] === 'T' ? 'toan' : 'tv';
   const idxOf = l => LIST[subjOf(l)].indexOf(l);
@@ -216,7 +268,7 @@
 
   /* ---------- Bảng chi tiết bài ---------- */
   function openLessonSheet(l) {
-    const s = subjOf(l); const c = cdOf(l); const u = isUnlocked(l); const bt = BT[l.id] || {};
+    const s = subjOf(l); const c = cdOf(l); const u = isUnlocked(l); const bt = { sgk: EX(l, 'sgk'), vbt: EX(l, 'vbt'), trang: (BT[l.id] || {}).trang };
     const nenIds = s === 'toan' ? l.nen : (l.kts || [l.kt]).flatMap(k => GV.TV.KT[k] ? GV.TV.KT[k].nen : []).concat(l.viet ? GV.TV.VIET[l.viet].nen : []);
     const nenNames = [...new Set(nenIds)].map(id => GV.NEN_BY[id]).filter(Boolean);
     const exCount = arr => (arr || []).length; const exDone = arr => (arr || []).filter(e => S.ex[e.id] && S.ex[e.id].ok).length;
@@ -232,7 +284,7 @@
         <button class="lessonrow" data-go="hoc" ${u ? '' : 'disabled'}><span class="ic">🎒</span><span class="tx"><b>Học hiểu bài (khoảng 10 phút)</b><span class="tiny muted">Nhớ gốc → hiểu bài → dạng bài → thử sức</span></span><span>›</span></button>
         ${sec('sgk', '📘', 'Làm bài tập SGK cùng Rùa', bt.sgk)}
         ${sec('vbt', '📒', 'Làm Vở bài tập cùng Rùa', bt.vbt)}
-        ${!bt.sgk && !bt.vbt ? '<p class="tiny muted">📌 Hướng dẫn từng bài tập SGK, VBT của bài này đang được soạn, sẽ có trong bản cập nhật tới.</p>' : ''}
+        ${!bt.sgk.length && !bt.vbt.length ? '<p class="tiny muted">📌 Bài này là bài ôn tập — con làm theo SGK, Rùa nhắc lại kiến thức trong phần Học hiểu bài.</p>' : ''}
       </div>`, sc => {
       sc.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => {
         const g = b.dataset.go; closeSheet(); if (g === 'hoc') startLesson(l); else openExList(l, g);
@@ -376,7 +428,7 @@
 
   /* ================= BÀI TẬP SGK / VBT — THANG GỢI Ý 4 BẬC ================= */
   function openExList(l, src) {
-    const arr = (BT[l.id] || {})[src] || []; view = { tab: subjOf(l), ex: true }; hideTabbar(); $app.className = '';
+    const arr = EX(l, src); view = { tab: subjOf(l), ex: true }; hideTabbar(); $app.className = '';
     const groups = []; arr.forEach(e => { const g = `Trang ${e.trang}${e.phan ? ' · ' + e.phan : ''}`; let G = groups.find(x => x.g === g); if (!G) groups.push(G = { g, items: [] }); G.items.push(e); });
     $app.innerHTML = `<div class="ptop"><button class="x" id="bk">←</button><div style="flex:1"><span class="mini">${src === 'sgk' ? 'Sách giáo khoa' : 'Vở bài tập'} · ${subjOf(l) === 'toan' ? 'Toán 4' : 'Tiếng Việt 4'} tập ${l.tap}</span><b class="h3" style="display:block">${esc(lessonName(l))}</b></div></div>
       <div class="say"><div class="mascot-ic">🐢</div><div class="bubble">Con mở ${src === 'sgk' ? 'SGK' : 'VBT'} ra, làm vào vở trước nhé. Bí chỗ nào thì bấm vào bài đó, Rùa gợi ý từng bậc.</div></div>
@@ -415,7 +467,7 @@
     // Bậc 3
     if (e.kt && e.kt.length) {
       html += `<div class="card stack"><div class="row between"><b class="h3">🔍 Bậc 3 · Tự kiểm tra</b>${r.ok ? '<span class="pill jade">Đúng hết ✓</span>' : `<span class="pill">Lần thử ${r.tries}/3</span>`}</div>
-        <p class="muted tiny">Nhập kết quả con đã làm trong vở. Rùa chỉ báo đúng hay chưa đúng, không nói đáp số.</p>
+        <p class="muted tiny">Nhập kết quả con đã làm trong vở. Rùa chỉ báo đúng hay chưa đúng, không nói đáp số.${e.auto ? ' Rùa kiểm tra được những phép tính dưới đây; các câu còn lại con nhờ ba mẹ xem.' : ''}</p>
         ${e.kt.map((k, i) => `<div class="field"><label>${esc(k.h)}</label>${k.opts ? `<select class="sel" data-kt="${i}"><option value="">— chọn —</option>${k.opts.map(o => `<option ${((r.vals || [])[i] === o) ? 'selected' : ''}>${esc(o)}</option>`).join('')}</select>` : `<input class="input" data-kt="${i}" inputmode="${k.txt ? 'text' : 'decimal'}" autocomplete="off" value="${esc((r.vals || [])[i] || '')}">`}<span class="tiny" id="kr${i}"></span></div>`).join('')}
         ${r.ok ? '' : `<button class="btn block jade" id="chk">Kiểm tra</button>`}</div>`;
     } else if (e.soat) {
@@ -423,8 +475,9 @@
     }
     // Bậc 4
     const needPin = ansLocked();
-    html += `<div class="card stack"><div class="row between"><b class="h3">🔐 Bậc 4 · Đáp số & cách trình bày</b>${r.seen ? '<span class="pill gold">Đã xem</span>' : ''}</div>`;
-    if (r.seen || r.ok && r.showMau) html += `<div class="ex text">${esc(e.mau)}</div>${r.seen && !r.twinOk && e.sinh ? `<button class="btn block gold" id="tw">Làm bài sinh đôi 👯</button>` : ''}`;
+    html += `<div class="card stack"><div class="row between"><b class="h3">${e.mauFree ? '📝 Bậc 4 · Cách trình bày' : '🔐 Bậc 4 · Đáp số & cách trình bày'}</b>${r.seen ? '<span class="pill gold">Đã xem</span>' : ''}</div>`;
+    if (e.mauFree) html += `<p class="muted tiny">${esc(e.mauLabel || 'Cách trình bày')} (không cần PIN)</p><div class="ex text">${esc(e.mau)}</div>`;
+    else if (r.seen || r.ok && r.showMau) html += `<div class="ex text">${esc(e.mau)}</div>${r.seen && !r.twinOk && e.sinh ? `<button class="btn block gold" id="tw">Làm bài sinh đôi 👯</button>` : ''}`;
     else if (r.ok) html += `<p class="muted" style="font-weight:700">Con đã tự làm đúng! 🎉 Muốn so cách trình bày với Rùa không?</p><button class="btn block ghost" id="l4">Xem cách trình bày mẫu</button>`;
     else if (!canAns && S.set.lock !== 'chat') html += `<p class="muted tiny">Đi hết các bước và tự kiểm tra 3 lần thì mới mở được nhé.</p>`;
     else html += `<p class="muted tiny">${needPin ? '🔒 Cần ba mẹ nhập mã PIN để mở.' : S.set.lock === 'gio' ? 'Đã đến giờ ba mẹ cho phép xem.' : ''}</p><button class="btn block ghost" id="l4">${needPin ? '👪 Ba mẹ mở đáp số' : 'Mở đáp số'}</button>`;
@@ -458,11 +511,11 @@
     return (Array.isArray(a) ? a : [a]).some(x => n(x) === n(v));
   }
   function markEx(l, src) {
-    const all = ['sgk', 'vbt'].flatMap(k => (BT[l.id] || {})[k] || []); const okN = all.filter(e => S.ex[e.id] && S.ex[e.id].ok).length;
+    const all = ['sgk', 'vbt'].flatMap(k => EX(l, k)); const okN = all.filter(e => S.ex[e.id] && S.ex[e.id].ok).length;
     if (okN === all.length && all.length) { const d = S.done[l.id] || { stars: 0 }; S.done[l.id] = { stars: Math.max(d.stars, 2), at: today() }; }
     logDay(2); save();
   }
-  const exById = id => { for (const k in BT) for (const s of ['sgk', 'vbt']) { const f = (BT[k][s] || []).find(e => e.id === id); if (f) return f; } return null; };
+  const exById = id => { const l = lessonById(id.split('|')[0]); if (!l) return null; for (const s of ['sgk', 'vbt']) { const f = EX(l, s).find(e => e.id === id); if (f) return f; } return null; };
   function twinQ(e) { const g = GV.TOAN.G[e.sinh]; if (g) return g(); if (GV.NEN_BY[e.sinh]) return GV.askNen(e.sinh); const kt = GV.TV.KT[e.sinh]; if (kt) return GV.LIB.fromBank(pick(kt.bank)); return null; }
   function startTwin(ids) {
     const steps = []; ids.forEach(id => { const e = exById(id); if (!e) return; const q = twinQ(e); if (q) steps.push(Object.assign(q, { k: 'q', stage: '👯 Bài sinh đôi của bài ' + e.so + ' (trang ' + e.trang + ')', exid: id })); });
@@ -508,7 +561,7 @@
         ${[['chat', 'Chặt (khuyên dùng)', 'Chỉ mở khi ba mẹ nhập PIN.'], ['vua', 'Vừa', 'Tự mở khi con đã đi hết các bước và tự kiểm tra 3 lần.'], ['gio', 'Theo giờ', 'Tự mở sau giờ ba mẹ chọn, để ba mẹ có mặt cùng con.']].map(m => `<button class="check ${S.set.lock === m[0] ? 'on' : ''}" data-lk="${m[0]}"><span class="bx">${S.set.lock === m[0] ? '✓' : ''}</span><span><b>${m[1]}</b><br><span class="tiny muted">${m[2]}</span></span></button>`).join('')}
         ${S.set.lock === 'gio' ? `<div class="row"><span style="font-weight:800">Mở sau</span><select class="sel" id="hr">${[16, 17, 18, 19, 20, 21].map(h => `<option ${S.set.hour === h ? 'selected' : ''} value="${h}">${h} giờ</option>`).join('')}</select></div>` : ''}
         <div class="row between"><span style="font-weight:800">Thời gian chờ trước bậc 2</span><select class="sel" id="wt" style="flex:none;width:130px">${[0, 30, 60, 120].map(w => `<option value="${w}" ${S.set.wait === w ? 'selected' : ''}>${w ? w + ' giây' : 'Không chờ'}</option>`).join('')}</select></div></div>
-        <div class="card"><b class="h3">📋 Đáp án để ba mẹ chấm vở</b><p class="muted tiny">Chọn bài để xem toàn bộ đáp số và cách trình bày.</p><div class="row" style="margin-top:8px"><select class="sel" id="da">${Object.keys(BT).map(id => `<option value="${id}">${esc(lessonName(lessonById(id)))}</option>`).join('')}</select><button class="btn sm jade" id="dv">Xem</button></div><div id="dout"></div></div>`;
+        <div class="card"><b class="h3">📋 Đáp án để ba mẹ chấm vở</b><p class="muted tiny">Chọn bài để xem toàn bộ đáp số và cách trình bày.</p><div class="row" style="margin-top:8px"><select class="sel" id="da">${TL.concat(VL).filter(l => EX(l, 'sgk').concat(EX(l, 'vbt')).some(e => !e.mauFree)).map(l => `<option value="${l.id}">${esc((subjOf(l) === 'toan' ? 'Toán · ' : 'TV · ') + lessonName(l))}</option>`).join('')}</select><button class="btn sm jade" id="dv">Xem</button></div><div id="dout"></div></div>`;
     if (ptab === 'cai') body = `<div class="card stack"><b class="h3">Cài đặt</b>
         <div class="row between"><span style="font-weight:800">Đọc to câu hỏi</span><button class="switch ${S.set.tts ? 'on' : ''}" id="tts"></button></div>
         <div class="row between"><span style="font-weight:800">Số câu "Thử sức" mỗi bài</span><select class="sel" id="qn" style="flex:none;width:110px">${[3, 5, 8].map(n => `<option ${S.set.qn === n ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
@@ -535,7 +588,7 @@
     on('[data-lk]', 'click', (e, b) => { S.set.lock = b.dataset.lk; save(); renderParent(); });
     on('#hr', 'change', (e, el) => { S.set.hour = +el.value; save(); });
     on('#wt', 'change', (e, el) => { S.set.wait = +el.value; save(); });
-    on('#dv', 'click', () => { const id = document.getElementById('da').value; const bt = BT[id] || {}; document.getElementById('dout').innerHTML = ['sgk', 'vbt'].map(s => (bt[s] || []).length ? `<div class="eyebrow" style="margin-top:12px">${s.toUpperCase()}</div>` + bt[s].map(e => `<div class="wrongitem"><b>Trang ${e.trang} · Bài ${e.so}</b> — ${esc(e.cue)}<div class="ex text" style="margin-top:6px">${esc(e.mau)}</div></div>`).join('') : '').join(''); });
+    on('#dv', 'click', () => { const id = document.getElementById('da').value; const L_ = lessonById(id); const bt = { sgk: EX(L_, 'sgk').filter(e => !e.mauFree), vbt: EX(L_, 'vbt').filter(e => !e.mauFree) }; document.getElementById('dout').innerHTML = ['sgk', 'vbt'].map(s => (bt[s] || []).length ? `<div class="eyebrow" style="margin-top:12px">${s.toUpperCase()}</div>` + bt[s].map(e => `<div class="wrongitem"><b>Trang ${e.trang} · Bài ${e.so}</b> — ${esc(e.cue)}<div class="ex text" style="margin-top:6px">${esc(e.mau)}</div></div>`).join('') : '').join(''); });
     on('#tts', 'click', () => { S.set.tts = !S.set.tts; save(); renderParent(); });
     on('#qn', 'change', (e, el) => { S.set.qn = +el.value; save(); });
     on('#nm', 'change', (e, el) => { S.name = el.value.trim() || S.name; save(); });
