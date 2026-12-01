@@ -257,3 +257,68 @@
     [55, 'Luyện tập', 9, 'Đếm số cọc từ hải âu đến vẹt biển', 'so', null, 'Đọc số trên cọc đầu và cọc cuối. Số cọc = số cuối − số đầu + 1 (nếu mỗi cọc hơn nhau 1).'],
   ]);
 })(window.GV);
+
+/* ===================== VBT BÀI 12–16 ===================== */
+(function (GV) {
+  const A = GV.HK1_ADD, { ABCD, SS, DS } = GV.HK1_C;
+  const LT = 'Mỗi lớp có 3 hàng. Đếm từ phải sang: lớp đơn vị (đơn vị, chục, trăm) → lớp nghìn → lớp triệu.';
+  A('T12', 'vbt', [
+    [43, 'Tiết 1', 1, 'Vòng quay: các sự kiện có thể xảy ra', 'so', null, 'Viết theo mẫu: "Nam quay vào vùng ghi số …" cho từng số trên vòng quay.'],
+    [43, 'Tiết 1', 2, 'Viết số thành tổng (theo mẫu)', 'so', null, 'Mỗi chữ số kèm đủ chữ số 0 theo hàng; chữ số 0 thì bỏ qua.'],
+    [43, 'Tiết 1', 3, 'Chữ số gạch chân thuộc hàng nào, lớp nào', 'so', null, LT],
+    [44, 'Tiết 1', 4, 'Giá trị chữ số được gạch chân', 'so', null, 'Giá trị = chữ số × giá trị của hàng.'],
+    [44, 'Tiết 2', 1, 'Đ, S? Số 39 064 178', 'so', [['a) Chữ số 3 thuộc lớp triệu', 'Đ', DS], ['b) Chữ số 1 thuộc lớp đơn vị', 'Đ', DS], ['c) Chữ số 6 ở hàng nghìn', 'S', DS], ['d) Chữ số 9 ở hàng triệu', 'Đ', DS]], '39 | 064 | 178: chữ số 6 ở hàng chục nghìn (không phải hàng nghìn).\na) Đ  b) Đ  c) S  d) Đ'],
+    [44, 'Tiết 2', 2, 'Số? (bảng các hàng)', 'so', null, 'Viết từng chữ số vào đúng hàng, hoặc ghép các chữ số để viết số.'],
+    [44, 'Tiết 2', 3, 'Số? (dãy so sánh)', 'so', null, 'Các số giảm dần theo dấu ">", con tìm số tròn trăm triệu phù hợp.'],
+    [45, 'Tiết 2', 4, 'Số thỏa mãn đồng thời ba điều kiện', 'chon', [['Đáp án', 'D', ABCD]], 'A: lớp nghìn 038 có chữ số 3 → loại. B, C: lớp triệu không có chữ số 8 → loại. D: 8 000 000 thỏa mãn cả ba điều kiện.'],
+    [45, 'Tiết 2', 5, 'Số lớn nhất, số liền sau, số bé nhất', 'so', [['a) Số lớn nhất có sáu chữ số', '999999'], ['b) Liền sau 999 999 999', '1000000000'], ['c) Số bé nhất có chín chữ số', '100000000']], 'a) 999 999  b) 1 000 000 000  c) 100 000 000'],
+    [45, 'Tiết 3', 1, 'Viết số vào chỗ trống (theo lớp)', 'so', null, 'Tách số thành 3 lớp, mỗi lớp 3 chữ số (lớp đầu có thể ít hơn).'],
+    [46, 'Tiết 3', 2, 'Chữ số gạch chân thuộc hàng nào, lớp nào', 'so', null, LT],
+    [46, 'Tiết 3', 3, 'Số thỏa mãn các điều kiện (chữ số khác nhau…)', 'chon', null, 'Kiểm tra lần lượt từng số với cả ba điều kiện; số nào sai một điều kiện thì loại. Ba mẹ cùng con kiểm tra lại đáp án.'],
+    [46, 'Tiết 3', 4, 'Ghép mảnh bìa thành số có chín chữ số', 'so', null, 'Mảnh đứng đầu không được bắt đầu bằng 0; ghép đủ 9 chữ số.'],
+  ]);
+  A('T13', 'vbt', [
+    [47, 'Tiết 1', 1, 'Hàng của chữ số gạch chân; làm tròn', 'so', null, 'a) ' + LT + '\nb) Làm tròn đến hàng đó: nhìn chữ số ngay bên phải, < 5 giữ nguyên, ≥ 5 cộng thêm 1.'],
+    [47, 'Tiết 1', 2, '3 873 918 làm tròn đến trăm nghìn; nối', 'chon', [['a)', 'C', ABCD]], 'a) Hàng chục nghìn là 7 ≥ 5 → 3 900 000. Khoanh C.\nb) Nhìn chữ số hàng chục nghìn của từng số để nối.'],
+    [48, 'Tiết 1', 3, 'Số tiền bác Ba có thể đã tiêu (khoảng 700 000)', 'chon', [['Đáp án', 'D', ABCD]], '740 000 làm tròn đến hàng trăm nghìn được 700 000. Các số khác làm tròn ra 1 000 000; 600 000; 800 000. Khoanh D.'],
+    [48, 'Tiết 1', 4, 'Đánh dấu vị trí số trên tia số', 'so', null, 'Số càng gần đầu nào thì đánh dấu gần đầu đó; nhìn chữ số hàng trăm nghìn để ước lượng.'],
+    [48, 'Tiết 1', 5, 'Làm tròn số dân các huyện', 'so', null, 'Nhìn chữ số hàng chục nghìn của mỗi số: < 5 làm tròn xuống, ≥ 5 làm tròn lên.'],
+  ]);
+  A('T14', 'vbt', [
+    [49, 'Tiết 1', 1, 'Đ, S? So sánh số', 'sosanh', [['b) 17 000 000 = 10 000 000 + 7 000 000', 'Đ', DS], ['c) 187 281 399 < 200 000 000', 'Đ', DS], ['d) 1 007 000 > 7 001 000', 'S', DS]], 'b) Đ  c) Đ  d) S (1 007 000 < 7 001 000). Câu a: so từng hàng từ trái sang.'],
+    [49, 'Tiết 1', 2, '>; <; = ?', 'sosanh', [['17 837 881 … 17 937 881', '<', SS], ['410 039 339 … 399 999 999', '>', SS], ['40 200 000 … 40 + 200 000', '>', SS], ['780 000 000 … 700 000 000 + 80 000 000', '=', SS]], '17 837 881 < 17 937 881; 410 039 339 > 399 999 999; 40 200 000 > 200 040; 780 000 000 = 780 000 000.'],
+    [49, 'Tiết 1', 3, 'Khoanh số lớn hơn trong mỗi cặp', 'sosanh', [['10 000 000 và 99 999 999', '99 999 999', ['10 000 000', '99 999 999']], ['81 716 771 và 81 761 771', '81 761 771', ['81 716 771', '81 761 771']], ['376 727 119 và 187 177 918', '376 727 119', ['376 727 119', '187 177 918']]], 'Số nhiều chữ số hơn thì lớn hơn; bằng nhau thì so từ trái sang.'],
+    [49, 'Tiết 1', 4, 'Giá du lịch công ty nào rẻ hơn', 'giaitoan', [['Công ty rẻ hơn', 'Công ty B', ['Công ty A', 'Công ty B']], ['Rẻ hơn (đồng)', '2501000']], 'Bài giải\nVì 15 999 000 < 18 500 000 nên giá dịch vụ của công ty B rẻ hơn.\nCông ty B rẻ hơn số tiền là:\n18 500 000 − 15 999 000 = 2 501 000 (đồng)\nĐáp số: Công ty B; 2 501 000 đồng.'],
+    [50, 'Tiết 2', 1, 'Sắp xếp các số', 'sosanh', [['a) Số lớn nhất', '198837881'], ['a) Số bé nhất', '983918']], 'a) 198 837 881; 80 000 281; 8 000 281; 983 918.\nb) 983 918; 8 000 281; 80 000 281; 198 837 881.'],
+    [50, 'Tiết 2', 2, 'Sản phẩm bán nhiều nhất, ít nhất', 'sosanh', null, 'So các số trong bảng: số chữ số trước, rồi từng hàng từ trái sang.'],
+    [50, 'Tiết 2', 3, 'Ghép ba tấm thẻ: số chín chữ số lớn nhất', 'so', null, 'Thử đặt thẻ có chữ số đầu lớn nhất lên trước, rồi so các cách ghép.'],
+    [50, 'Tiết 2', 4, 'Cắt, ghép tờ giấy: số chín chữ số bé nhất', 'so', null, 'Cố gắng để mảnh bắt đầu bằng chữ số nhỏ nhất (khác 0) đứng đầu. Thử vài cách cắt rồi so sánh.'],
+  ]);
+  A('T15', 'vbt', [
+    [51, 'Tiết 1', 1, 'Dãy số tự nhiên (điền chỗ chấm)', 'so', [['b) Số tự nhiên bé nhất', '0'], ['c) Hơn kém nhau mấy đơn vị', '1']], 'a) từ bé đến lớn  b) 0  c) 1'],
+    [51, 'Tiết 1', 2, 'Số thích hợp vào chỗ chấm (dãy liên tiếp)', 'so', [['a) hai số', ['1981,1985']], ['b) hai số', ['2023,2026']]], 'a) 1 981; 1 982; 1 983; 1 984; 1 985; 1 986\nb) 2 021; 2 022; 2 023; 2 024; 2 025; 2 026'],
+    [51, 'Tiết 1', 3, 'Viết từ lớn đến bé', 'sosanh', [['Số lớn nhất', '818000'], ['Số bé nhất', '10873']], '818 000; 193 039; 19 381; 10 873.'],
+    [51, 'Tiết 1', 4, 'Dãy 2, 12, 22, …: hơn mấy đơn vị; số thứ 10', 'so', [['a) Hơn số trước', '10'], ['b) Số thứ 10', '92']], 'a) 10 đơn vị.\nb) 62 (thứ 7), 72 (thứ 8), 82 (thứ 9), 92 (thứ 10).'],
+    [52, 'Tiết 2', 1, 'Viết số liền sau', 'so', null, 'Số liền sau = số đó + 1.'],
+    [52, 'Tiết 2', 2, 'Số thích hợp (theo quy luật)', 'so', [['a) hai số tiếp', ['14,16']], ['c) hai số tiếp', ['56,67']]], 'a) thêm 2: 14; 16.  c) thêm 11: 56; 67.  b) con tìm quy luật rồi viết tiếp.'],
+    [52, 'Tiết 2', 3, 'Xóa 2 chữ số của 8 192 022', 'so', [['a) Số lớn nhất', '92022'], ['b) Số bé nhất', '12022']], 'a) Xóa 8 và 1 → 92 022 (lớn nhất).\nb) Xóa 8 và 9 → 12 022 (bé nhất).'],
+    [52, 'Tiết 2', 4, 'Hai số trên bảng', 'so', [['Số bé', '999'], ['Số lớn', '1001']], 'Thêm 1 000 vào giữa thì được ba số liên tiếp: 999; 1 000; 1 001. Hai số trên bảng là 999 và 1 001.'],
+  ]);
+  A('T16', 'vbt', [
+    [53, 'Tiết 1', 1, 'Số? (bảng các hàng)', 'so', null, 'Viết từng chữ số vào đúng hàng, hoặc ghép các chữ số để viết số.'],
+    [53, 'Tiết 1', 2, 'Giá trị chữ số được gạch chân', 'so', null, 'Giá trị = chữ số × giá trị của hàng.'],
+    [53, 'Tiết 1', 3, 'Chữ số thích hợp (so sánh)', 'sosanh', [['a) 85 178 663 < 85 17… 662', '9'], ['b) chỗ chấm thứ nhất', '9'], ['b) chỗ chấm thứ hai', '9']], 'a) 85 179 662 > 85 178 663 → chữ số 9.\nb) 1 829 831 < 1 829 908 < 1 922 000 → cả hai chỗ đều là 9.'],
+    [53, 'Tiết 1', 4, 'Ghép ba tấm thẻ thành số chín chữ số', 'so', null, 'Thẻ đứng đầu không bắt đầu bằng 0; ghép đủ 9 chữ số.'],
+    [53, 'Tiết 1', 5, 'Di chuyển một que tính: số lớn nhất', 'so', null, 'Thử chuyển que để chữ số hàng cao nhất to lên (ví dụ 1 → 7). Xếp que thật để thử.'],
+    [54, 'Tiết 2', 1, '>; <; = ?', 'sosanh', [['73 817 199 … 83 716 190', '<', SS], ['1 800 003 … 1 000 000 + 800 000 + 3', '=', SS], ['9 068 817 … 9 100 000', '<', SS], ['5 000 009 … 9 000 000 + 5', '<', SS]], '73 817 199 < 83 716 190; 1 800 003 = 1 800 003; 9 068 817 < 9 100 000; 5 000 009 < 9 000 005.'],
+    [54, 'Tiết 2', 2, 'Số thích hợp (dãy cách đều)', 'so', [['a) số thứ hai', '1500000'], ['a) số thứ năm', '3000000'], ['b) số thứ ba', '2999998'], ['b) số thứ năm', '3000000']], 'a) thêm 500 000: 1 000 000; 1 500 000; 2 000 000; 2 500 000; 3 000 000; 3 500 000.\nb) thêm 1: …; 2 999 998; 2 999 999; 3 000 000; 3 000 001.'],
+    [54, 'Tiết 2', 3, 'Bác Ba làm tròn tiền công đến hàng nào', 'chon', [['Đáp án', 'D', ABCD]], '485 000 làm tròn đến hàng trăm nghìn được 500 000 (đến hàng chục nghìn chỉ được 490 000). Khoanh D.'],
+    [54, 'Tiết 2', 4, 'Ghép 8 mảnh giấy thành 4 số', 'so', null, 'Ghép sao cho mỗi số có đủ các lớp, mảnh đầu không bắt đầu bằng 0.'],
+    [55, 'Tiết 2', 5, 'Hai số tự nhiên liên tiếp viết cạnh nhau thành số bảy chữ số', 'so', [['Số thứ nhất', '999'], ['Số thứ hai', '1000']], '999 và 1 000 viết cạnh nhau được 9 991 000 (bảy chữ số).'],
+    [55, 'Tiết 3', 1, 'Một chữ số ở lớp triệu; hai chữ số ở lớp nghìn', 'so', [['Một chữ số ở lớp triệu', '1372695'], ['Hai chữ số ở lớp nghìn', '17695']], '1 372 695: lớp triệu là 1. 17 695: lớp nghìn là 17.'],
+    [55, 'Tiết 3', 2, 'Sắp xếp số lít nước máy bay chở', 'sosanh', null, 'Đọc số trên từng máy bay, xếp từ bé đến lớn.'],
+    [56, 'Tiết 3', 3, 'Chữ số thích hợp vào chỗ chấm', 'sosanh', [['2 345 …01 = 23… 5 701: chỗ thứ nhất', '7'], ['chỗ thứ hai', '4'], ['456 218 > 456 2…8', '0'], ['1 000 000 < 1 000 00… < 1 000 002', '1']], '2 345 701 = 2 345 701; 456 218 > 456 208; 1 000 000 < 1 000 001 < 1 000 002.'],
+    [56, 'Tiết 3', 4, 'Số bị lấp trên cột cây số', 'so', null, 'Các cột cách đều nhau: tìm khoảng cách giữa hai cột đã biết rồi suy ra số ở giữa.'],
+    [56, 'Tiết 3', 5, 'Ghép chữ số theo vòng đời chuồn chuồn', 'so', null, 'Sắp xếp theo thứ tự thời gian, chữ số 3 đứng ngay trước 7, chữ số 5 đứng cuối.'],
+  ]);
+})(window.GV);
