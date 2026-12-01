@@ -45,8 +45,8 @@ Xem đáp số xong, con làm một **bài sinh đôi** (cùng dạng, khác s�
 | "Học hiểu bài" và câu luyện tập tự sinh cho mọi bài | ✅ Đủ |
 | **Chỉ mục từng bài tập** SGK, VBT Toán và Tiếng Việt (trang, số bài, phần, dạng bài, gợi ý bậc 1–2–3) | ✅ Khoảng 2 000 bài tập, lập tự động từ trang sách |
 | Đáp số tự tính cho phép tính (đặt tính, tính nhẩm, biểu thức, tính thuận tiện) | ✅ Khoảng 220 phép tính, chỉ lấy khi hai lần nhận dạng ở hai độ phân giải cho cùng kết quả |
-| Hướng dẫn soạn tay, có đáp số và cách trình bày cho cả bài toán có lời văn | ✅ **Toán học kì 1 (Bài 1–37): SGK và VBT**; SGK Tiếng Việt Bài 1–2. Bài hình học (vẽ, đo góc, đường thẳng) chỉ có cách làm, không có ô tự kiểm tra |
-| Đáp số bài toán có lời văn, đáp án gợi ý Tiếng Việt ở các bài còn lại | ⏳ Đang có "cách trình bày mẫu" và bảng tự soát; đáp số soạn dần |
+| Hướng dẫn soạn tay, có đáp số và cách trình bày cho cả bài toán có lời văn | ✅ **Toán học kì 1 (Bài 1–37): SGK và VBT**; **Tiếng Việt học kì 1 (Bài 1–32, ôn tập giữa kì và cuối kì): SGK và VBT**. Bài hình học (vẽ, đo góc, đường thẳng) chỉ có cách làm, không có ô tự kiểm tra |
+| Học kì 2 (Toán Bài 38–73, Tiếng Việt tập 2) | ⏳ Đang có chỉ mục tự động, "cách trình bày mẫu" và bảng tự soát; soạn tay dần |
 
 Lưu ý: chỉ mục được lập tự động bằng nhận dạng chữ, nên đôi chỗ số bài hoặc vài chữ gợi nhớ có thể lệch so với sách. Con luôn đối chiếu với trang sách giấy. Ứng dụng có ghi chú: nếu số trong sách khác số Rùa đưa ra thì con báo ba mẹ.
 
@@ -67,6 +67,7 @@ app/js/tv.js            Tiếng Việt 4: danh sách bài theo mục lục, Luy�
 app/js/bt-toan.js       hướng dẫn từng bài tập SGK/VBT Toán (thang 4 bậc)
 app/js/bt-tv.js         hướng dẫn từng câu SGK Tiếng Việt
 app/js/bt-hk1.js        hướng dẫn soạn tay Toán HK1 (Bài 7–37 SGK, Bài 3–37 VBT)
+app/js/bt-tvhk1.js      hướng dẫn soạn tay Tiếng Việt HK1 (SGK + VBT, gợi ý trả lời có khoá PIN)
 app/js/bt-auto.js       chỉ mục tự động mọi bài tập SGK/VBT (trang, số bài, dạng, phép tính tự kiểm tra)
 app/js/app.js           màn hình, trình học, thang gợi ý, ôn ngắt quãng, khu vực ba mẹ
 app/sw.js, manifest chạy khi mất mạng, cài lên màn hình chính

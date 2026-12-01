@@ -87,7 +87,8 @@
   // Tiếng Việt soạn tay dạng gọn: k = doc | mc | ltvc | viet | noi | vandung; goi = gợi ý riêng của câu (chỗ cần đọc lại…)
   function fillTV(l, e) {
     let t;
-    if (e.k === 'ltvc') { const kk = l.kt || (l.kts || [])[0], k = GV.TV.KT[kk]; t = { dang: 'Luyện từ và câu' + (l.ltvc || !l.on ? ': ' + (l.ltvc || k.ten) : ''), nen: k.nen, nhac: k.y, buoc: k.b, sinh: kk, soat: ['Con đã làm đủ các ý của bài.', 'Con đã kiểm tra bằng "chìa khóa" trong phần nhắc bài.', 'Viết hoa đầu câu, có dấu câu.'] }; }
+    if (e.k === 'ltvc' && !l.ltvc) t = { dang: 'Luyện từ và câu', nen: ['v2_tuloai', 'v3_nghiatu'], nhac: ['Đọc kĩ yêu cầu, gạch chân từ khoá: tìm, xếp, nối, đặt câu, thay thế…', 'Từ nào chưa hiểu nghĩa thì tra từ điển hoặc hỏi ba mẹ.'], buoc: ['Đọc yêu cầu và ví dụ mẫu (nếu có).', 'Làm từng ý ra nháp bằng bút chì.', 'Đọc lại cả câu xem đã hợp nghĩa chưa, rồi chép vào vở.'], sinh: l.kt || (l.kts || [])[0], soat: ['Con đã làm đủ các ý của bài.', 'Câu con đặt có nghĩa, viết hoa đầu câu, có dấu câu.'] };
+    else if (e.k === 'ltvc') { const kk = l.kt || (l.kts || [])[0], k = GV.TV.KT[kk]; t = { dang: 'Luyện từ và câu' + (l.ltvc || !l.on ? ': ' + (l.ltvc || k.ten) : ''), nen: k.nen, nhac: k.y, buoc: k.b, sinh: kk, soat: ['Con đã làm đủ các ý của bài.', 'Con đã kiểm tra bằng "chìa khóa" trong phần nhắc bài.', 'Viết hoa đầu câu, có dấu câu.'] }; }
     else if (e.k === 'viet') { const v = GV.TV.VIET[l.viet] || GV.TV.VIET.doanvan; t = { dang: 'Viết' + (l.vietTen ? ': ' + l.vietTen : ''), nen: v.nen, nhac: v.y, buoc: v.dan, soat: ['Bài có đủ mở đầu – phần chính – kết thúc.', 'Mỗi câu nói một ý, viết hoa đầu câu, có dấu chấm.', 'Con đã đọc to lại bài 1 lần và sửa lỗi chính tả.'] }; }
     else if (e.k === 'vandung') t = { dang: 'Vận dụng', nhac: ['Làm cùng người thân, không cần viết dài.'], buoc: ['Đọc yêu cầu.', 'Chuẩn bị 2–3 ý.', 'Trao đổi hoặc thực hiện cùng người thân.'], soat: ['Con đã làm cùng người thân.'] };
     else t = TV_TPL[e.k] || TV_TPL.doc;
