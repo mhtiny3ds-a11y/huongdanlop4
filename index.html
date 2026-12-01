@@ -3,22 +3,309 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Gốc Vững 4 · Toán & Tiếng Việt lớp 4</title>
-<meta name="description" content="Hướng dẫn làm bài Toán và Tiếng Việt lớp 4 (Kết nối tri thức) cho học sinh mất gốc: nhắc lại kiến thức lớp 1-2-3, gợi ý từng bước, ba mẹ mở khóa đáp số.">
+<title>Gốc Vững 4 · Học lại từ gốc Toán & Tiếng Việt lớp 4</title>
+<meta name="description" content="Gốc Vững 4: hướng dẫn làm bài Toán, Tiếng Việt lớp 4 (Kết nối tri thức) cho học sinh mất gốc. Mỗi bài nhắc lại kiến thức lớp 1-2-3, gợi ý từng bước, ba mẹ giữ chìa khóa đáp số. Miễn phí.">
 <meta name="theme-color" content="#1F9E78">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta property="og:title" content="Gốc Vững 4 · Học lại từ gốc Toán & Tiếng Việt lớp 4">
+<meta property="og:description" content="Bám sát SGK, VBT Kết nối tri thức · nhắc lại kiến thức lớp 1-2-3 · gợi ý 4 bậc, ba mẹ mở đáp số · 10 phút mỗi ngày.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="icon-512.png">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="stylesheet" href="css/app.css?v=1">
+<style>
+/* Font Baloo 2 & Nunito — SIL Open Font License 1.1 (xem OFL-fonts.txt) */
+@font-face{font-family:'Baloo 2';font-weight:600 800;font-display:swap;src:url(app/fonts/baloo2-normal-600-800-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Baloo 2';font-weight:600 800;font-display:swap;src:url(app/fonts/baloo2-normal-600-800-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Nunito';font-weight:500 800;font-display:swap;src:url(app/fonts/nunito-normal-500-800-vietnamese.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:'Nunito';font-weight:500 800;font-display:swap;src:url(app/fonts/nunito-normal-500-800-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{
+  --bg:#FFF5E4; --bg-2:#FCE9CC; --surface:#FFFFFF; --surface-2:#FFF1DA; --line:#EBD8BC;
+  --ink:#2B1D14; --ink-2:#6E5848; --ink-3:#A08B79;
+  --jade:#1F9E78; --jade-d:#167A5C; --jade-soft:#D7F1E7; --red:#D7263D; --gold:#F5A524; --gold-soft:#FFE7B3;
+  --sky:#3B82C4; --sky-soft:#DCEBF8; --plum:#7C5CC4; --plum-soft:#ECE5FA; --wrong:#E04F3A;
+  --dark:#0F3B2E;
+  --shadow:0 2px 0 rgba(84,52,20,.08),0 18px 40px -22px rgba(84,52,20,.45);
+  --fd:'Baloo 2','Nunito',system-ui,sans-serif; --fb:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#1B1310; --bg-2:#241A15; --surface:#2A1F19; --surface-2:#33261E; --line:#4A3829; --ink:#FBEFDF; --ink-2:#D3BFAB; --ink-3:#9C8573;
+  --jade:#3CC79A; --jade-d:#2EA37E; --jade-soft:#173B30; --red:#FF5468; --gold:#FFC24D; --gold-soft:#4A3716; --sky:#6AA8E6; --sky-soft:#1C2D3E; --plum:#A88CF0; --plum-soft:#2B2340;
+  --dark:#0A1F18; --shadow:0 2px 0 rgba(0,0,0,.35),0 18px 40px -22px rgba(0,0,0,.8); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1B1310; --bg-2:#241A15; --surface:#2A1F19; --surface-2:#33261E; --line:#4A3829; --ink:#FBEFDF; --ink-2:#D3BFAB; --ink-3:#9C8573;
+  --jade:#3CC79A; --jade-d:#2EA37E; --jade-soft:#173B30; --red:#FF5468; --gold:#FFC24D; --gold-soft:#4A3716; --sky:#6AA8E6; --sky-soft:#1C2D3E; --plum:#A88CF0; --plum-soft:#2B2340;
+  --dark:#0A1F18; --shadow:0 2px 0 rgba(0,0,0,.35),0 18px 40px -22px rgba(0,0,0,.8); color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--fd);line-height:1.12;text-wrap:balance}
+p{margin:0}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.wrap{max-width:1140px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left))}
+.hl{color:var(--jade)}
+.eyebrow{display:inline-block;background:var(--jade-soft);color:var(--jade-d);font-family:var(--fd);font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:4px 12px;border-radius:999px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 24px;border-radius:16px;font-family:var(--fd);font-weight:800;font-size:18px;text-decoration:none;background:var(--jade);color:#fff;box-shadow:0 4px 0 var(--jade-d);transition:transform .08s,filter .15s;white-space:nowrap}
+.btn:hover{filter:brightness(1.06)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--jade-d)}
+.btn.ghost{background:var(--surface);color:var(--ink);border:2px solid var(--line);box-shadow:0 3px 0 var(--line)}
+.btn.sm{min-height:42px;font-size:15px;padding:0 16px;border-radius:12px}
+/* nav */
+nav.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:2px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:20px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--fd);font-weight:800;font-size:22px;white-space:nowrap}
+.logo img{width:38px;height:38px;border-radius:11px}
+.logo b{color:var(--jade)}
+.links{display:flex;gap:22px;margin-left:auto;font-weight:700;font-size:15px}
+.links a{text-decoration:none;color:var(--ink-2)}
+.links a:hover{color:var(--jade)}
+@media (max-width:860px){.links{display:none}nav.top .btn{margin-left:auto}}
+/* hero */
+.hero{padding:56px 0 40px;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(34px,5.2vw,58px);font-weight:800;letter-spacing:-.01em;margin:14px 0 16px}
+.hero .lead{font-size:clamp(17px,2vw,20px);color:var(--ink-2);max-width:560px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-weight:700;font-size:14px;color:var(--ink-2)}
+.trust span{display:inline-flex;gap:6px;align-items:center}
+@media (max-width:860px){.hero{padding-top:30px}.hero .wrap{grid-template-columns:1fr}}
+/* phone mockup */
+.phone{justify-self:center;width:min(330px,100%);background:var(--surface);border:2px solid var(--line);border-radius:38px;padding:14px;box-shadow:var(--shadow);position:relative}
+.phone::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:84px;height:6px;border-radius:6px;background:var(--line)}
+.screen{background:var(--bg);border-radius:28px;padding:22px 14px 16px;display:flex;flex-direction:column;gap:10px;font-size:13.5px}
+.screen .mini{font-size:11px;font-weight:800;color:var(--ink-3);letter-spacing:.04em}
+.screen .tt{font-family:var(--fd);font-weight:800;font-size:16px;line-height:1.2}
+.screen .hint{background:var(--gold-soft);border-radius:12px;padding:8px 10px;font-weight:700;font-size:12.5px}
+.rung{background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:9px 11px;display:flex;align-items:center;gap:9px;font-weight:800}
+.rung i{font-style:normal;font-size:18px}
+.rung small{display:block;font-weight:600;color:var(--ink-2);font-size:11.5px}
+.rung .pill{margin-left:auto;font-size:11px;padding:2px 8px;border-radius:999px;background:var(--jade-soft);color:var(--jade-d);white-space:nowrap}
+.rung.lock{opacity:.85;border-style:dashed}
+.rung.lock .pill{background:var(--gold-soft);color:color-mix(in srgb,var(--gold) 40%,var(--ink))}
+.turtle{position:absolute;left:-28px;bottom:36px;width:76px;height:76px;border-radius:50%;background:var(--jade-soft);border:2px solid var(--line);display:grid;place-items:center;font-size:44px;animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (max-width:420px){.turtle{left:-6px;bottom:-20px;width:60px;height:60px;font-size:34px}}
+/* sections */
+section{padding:64px 0}
+.sh{max-width:720px;margin-bottom:32px}
+.sh h2{font-size:clamp(28px,3.8vw,42px);font-weight:800;margin:12px 0 10px}
+.sh p{color:var(--ink-2);font-size:18px}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:900px){.grid3,.grid4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.grid2,.grid3,.grid4{grid-template-columns:1fr}}
+.box{background:var(--surface);border:2px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow)}
+.box .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:28px;background:var(--surface-2);margin-bottom:12px}
+.box h3{font-size:20px;margin-bottom:6px}
+.box p{color:var(--ink-2)}
+.signs .box{display:flex;gap:14px;align-items:flex-start;padding:18px}
+.signs .box .ic{margin:0;flex:none;width:46px;height:46px;font-size:24px}
+.signs .box b{font-family:var(--fd);font-size:17px;display:block;line-height:1.25}
+.band{background:var(--dark);color:#EAF7F1;border-radius:28px;padding:34px;display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:center}
+.band h2{font-size:clamp(26px,3.4vw,38px);color:#fff}
+.band p{color:#BFE3D5}
+@media (max-width:800px){.band{grid-template-columns:1fr;padding:24px}}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:f}
+.flow div{background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14);border-radius:18px;padding:14px;position:relative}
+.flow div::before{counter-increment:f;content:counter(f);position:absolute;top:-12px;left:12px;width:26px;height:26px;border-radius:50%;background:var(--gold);color:#2B1D14;font-weight:800;display:grid;place-items:center;font-size:14px}
+.flow b{display:block;font-family:var(--fd);font-size:17px;color:#fff;margin-top:6px}
+.flow small{color:#BFE3D5;font-size:14px;line-height:1.4;display:block}
+@media (max-width:800px){.flow{grid-template-columns:repeat(2,1fr);row-gap:22px}}
+.spaced{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.spaced span{background:rgba(255,255,255,.1);border-radius:999px;padding:4px 12px;font-weight:800;font-size:14px;color:#fff}
+/* ladder */
+.ladder{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:end}
+.step{background:var(--surface);border:2px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow);position:relative}
+.step:nth-child(1){margin-bottom:0}.step:nth-child(2){margin-bottom:22px}.step:nth-child(3){margin-bottom:44px}.step:nth-child(4){margin-bottom:66px}
+.step .n{font-family:var(--fd);font-weight:800;font-size:13px;color:var(--ink-3);letter-spacing:.08em;text-transform:uppercase}
+.step h3{font-size:20px;margin:4px 0 6px}
+.step p{color:var(--ink-2);font-size:15.5px}
+.step.k{border-color:var(--gold);background:color-mix(in srgb,var(--gold-soft) 55%,var(--surface))}
+@media (max-width:900px){.ladder{grid-template-columns:1fr 1fr}.step:nth-child(n){margin-bottom:0}}
+@media (max-width:560px){.ladder{grid-template-columns:1fr}}
+.note{margin-top:22px;background:var(--surface);border:2px dashed var(--line);border-radius:18px;padding:16px 18px;color:var(--ink-2);font-weight:600}
+.note b{color:var(--ink)}
+/* stats + books */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:26px}
+.stat{background:var(--surface);border:2px solid var(--line);border-radius:20px;padding:18px;text-align:center}
+.stat b{display:block;font-family:var(--fd);font-size:40px;line-height:1;color:var(--jade)}
+.stat span{font-weight:700;color:var(--ink-2);font-size:14.5px}
+@media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+.book h3{display:flex;align-items:center;gap:10px;font-size:22px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--surface-2);border:2px solid var(--line);border-radius:12px;padding:4px 10px;font-weight:700;font-size:14px}
+.chips span b{color:var(--jade)}
+.lessondemo{margin-top:14px;display:grid;gap:8px}
+.lessondemo div{display:flex;gap:10px;align-items:baseline;font-weight:700;font-size:15px}
+.lessondemo div span{flex:none;width:96px;color:var(--ink-3);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+/* parents */
+.par .box{display:flex;gap:14px}
+.par .box .ic{flex:none;margin:0}
+.tips{counter-reset:t;display:grid;gap:12px}
+.tips li{list-style:none;background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:14px 16px 14px 58px;position:relative;font-weight:600;color:var(--ink-2)}
+.tips li b{color:var(--ink)}
+.tips li::before{counter-increment:t;content:counter(t);position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--jade);color:#fff;font-weight:800;display:grid;place-items:center}
+/* faq */
+details{background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:4px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-family:var(--fd);font-weight:800;font-size:18px;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--jade);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--ink-2);padding-bottom:14px}
+/* final */
+.final{background:linear-gradient(135deg,var(--jade),#0E7C5E);color:#fff;border-radius:30px;padding:44px 28px;text-align:center}
+.final h2{font-size:clamp(28px,4vw,44px);color:#fff;margin-bottom:10px}
+.final p{color:#DDF5EA;font-size:18px;max-width:620px;margin:0 auto}
+.final .btn{background:#fff;color:#0E6B51;box-shadow:0 4px 0 #0A4F3B;margin-top:22px}
+footer{padding:36px 0 50px;color:var(--ink-3);font-size:14px}
+footer .wrap{display:flex;flex-direction:column;gap:8px}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-<div id="app"></div>
-<noscript>Gốc Vững 4 cần bật JavaScript.</noscript>
-<script src="js/nen.js?v=1"></script>
-<script src="js/toan.js?v=1"></script>
-<script src="js/tv.js?v=1"></script>
-<script src="js/bt-toan.js?v=1"></script>
-<script src="js/bt-tv.js?v=1"></script>
-<script src="js/app.js?v=1"></script>
+
+<nav class="top"><div class="wrap">
+  <a class="logo" href="#"><img src="icon.svg" alt=""><span>Gốc <b>Vững</b> 4</span></a>
+  <div class="links"><a href="#vi-sao">Vì sao</a><a href="#cach-hoc">Cách học</a><a href="#goi-y">Gợi ý 4 bậc</a><a href="#dung-sach">Đúng sách</a><a href="#ba-me">Ba mẹ</a><a href="#hoi-dap">Hỏi đáp</a></div>
+  <a class="btn sm" href="app/">Mở app</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Toán & Tiếng Việt lớp 4 · Miễn phí</span>
+    <h1>Con mất gốc? <span class="hl">Học lại từ gốc</span>, chậm mà chắc.</h1>
+    <p class="lead">Gốc Vững 4 hướng dẫn con làm từng bài trong <b>SGK và Vở bài tập</b> Toán 4, Tiếng Việt 4 bộ <b>Kết nối tri thức</b>. Bài nào cũng bắt đầu bằng kiến thức lớp 1, 2, 3 có liên quan, rồi nhắc lại suốt cả năm học. Đáp số do <b>ba mẹ giữ chìa khóa</b>.</p>
+    <div class="cta"><a class="btn" href="app/">Bắt đầu học ngay →</a><a class="btn ghost" href="#cach-hoc">Xem cách học</a></div>
+    <div class="trust"><span>✅ Bám sát mục lục SGK</span><span>⏱️ 10 phút mỗi ngày</span><span>🔒 Không quảng cáo, không đăng kí</span></div>
+  </div>
+  <div class="phone" aria-hidden="true">
+    <div class="screen">
+      <span class="mini">SGK TRANG 9 · LUYỆN TẬP 1</span>
+      <div class="tt">Bài 4: Hộp bút và ba lô — mẹ trả bao nhiêu tiền?</div>
+      <div class="hint">📗 Mở SGK Toán 4 tập 1, trang 9, tìm bài 4. Làm vào vở trước nhé!</div>
+      <div class="rung"><i>💡</i><span>Bậc 1 · Nhắc bài<small>"nhiều hơn" → phép cộng</small></span><span class="pill">Đã mở</span></div>
+      <div class="rung"><i>🪜</i><span>Bậc 2 · Từng bước<small>Bước 1: tìm giá ba lô trước…</small></span><span class="pill">1/4</span></div>
+      <div class="rung"><i>🔍</i><span>Bậc 3 · Tự kiểm tra<small>Con nhập kết quả — Rùa báo đúng/sai</small></span><span class="pill">✓ Đúng</span></div>
+      <div class="rung lock"><i>🔐</i><span>Bậc 4 · Đáp số<small>Cần ba mẹ nhập mã PIN</small></span><span class="pill">PIN</span></div>
+    </div>
+    <div class="turtle">🐢</div>
+  </div>
+</div></header>
+
+<section id="vi-sao"><div class="wrap">
+  <div class="sh reveal"><span class="eyebrow">Có phải con đang như thế này?</span><h2>Mất gốc không phải vì con lười</h2><p>Phần lớn là do một vài viên gạch từ lớp 1, 2, 3 bị hổng. Lên lớp 4, mọi thứ chồng lên đó nên con càng học càng thấy khó.</p></div>
+  <div class="grid2 signs">
+    <div class="box reveal"><span class="ic">🧮</span><span><b>Tính sai nhiều, quên "nhớ 1"</b><span style="color:var(--ink-2)">Cộng trừ có nhớ, bảng cửu chương chưa chắc nên phép tính dài nào cũng sai.</span></span></div>
+    <div class="box reveal"><span class="ic">😵‍💫</span><span><b>Đọc đề không biết bắt đầu từ đâu</b><span style="color:var(--ink-2)">Bài toán có lời văn 2–3 bước, con không biết phải tìm cái gì trước.</span></span></div>
+    <div class="box reveal"><span class="ic">⏳</span><span><b>Ngồi học một lúc là mất tập trung</b><span style="color:var(--ink-2)">Bài dài, nhiều chữ, con nản ngay từ đầu.</span></span></div>
+    <div class="box reveal"><span class="ic">✍️</span><span><b>Không phân biệt được danh từ, động từ</b><span style="color:var(--ink-2)">Vì lớp 2, 3 chưa nắm chắc "từ chỉ sự vật, hoạt động, đặc điểm".</span></span></div>
+  </div>
+</div></section>
+
+<section id="cach-hoc" style="padding-top:20px"><div class="wrap">
+  <div class="band reveal">
+    <div><span class="eyebrow" style="background:rgba(255,255,255,.14);color:#fff">Mưa dầm thấm lâu</span><h2 style="margin:12px 0 10px">Mỗi bài học đều đi ngược về gốc trước</h2><p>Một bài "Học hiểu bài" chỉ khoảng 10 phút, mỗi màn hình một việc, có nút 🔊 đọc to câu hỏi. Sai không bị trừ điểm: sai lần đầu được gợi ý, sai lần hai được xem cách làm.</p>
+      <div class="spaced"><span>Ôn lại sau 1 ngày</span><span>3 ngày</span><span>7 ngày</span><span>15 ngày</span><span>30 ngày</span></div></div>
+    <div class="flow">
+      <div><b>🌱 Nhớ lại gốc</b><small>Kiến thức lớp 1–3 mà bài này cần, kèm 1–2 câu hỏi nhanh.</small></div>
+      <div><b>💡 Hiểu bài</b><small>Ý chính và cách làm từng bước, có ví dụ đặt tính sẵn.</small></div>
+      <div><b>📘 Dạng bài SGK</b><small>Những dạng con sẽ gặp trong sách và vở bài tập.</small></div>
+      <div><b>🎯 Thử sức</b><small>5 câu ngắn, có nghỉ giải lao giữa chừng.</small></div>
+    </div>
+  </div>
+  <div class="grid3" style="margin-top:22px">
+    <div class="box reveal"><span class="ic">🔁</span><h3>Ôn gốc 3 phút mỗi ngày</h3><p>Ứng dụng tự chọn 5 câu kiến thức lớp 1–3 đến hạn ôn. Bảng cửu chương, cộng trừ có nhớ, chính tả c/k, g/gh luôn được nhắc lại.</p></div>
+    <div class="box reveal"><span class="ic">🌱</span><h3>Kho "Gốc" lớp 1, 2, 3</h3><p>38 mục kiến thức nền (25 Toán, 13 Tiếng Việt). Mỗi mục có lời nhắc ngắn, ví dụ và bài luyện tự sinh, ôn lúc nào cũng được.</p></div>
+    <div class="box reveal"><span class="ic">🌳</span><h3>Cây tri thức lớn dần</h3><p>Mỗi ⭐ con nhận được làm cây lớn thêm: hạt giống → mầm xanh → cây ra quả. Không bảng xếp hạng, không so sánh với bạn khác.</p></div>
+  </div>
+</div></section>
+
+<section id="goi-y"><div class="wrap">
+  <div class="sh reveal"><span class="eyebrow">Làm bài SGK, VBT cùng bạn Rùa</span><h2>Thang gợi ý 4 bậc — không đưa đáp số ngay</h2><p>Con mở sách giấy, làm ra vở trước. Bí chỗ nào thì leo dần từng bậc, không nhảy cóc.</p></div>
+  <div class="ladder">
+    <div class="step reveal"><span class="n">Bậc 1</span><h3>💡 Nhắc bài</h3><p>Bài thuộc dạng nào, cần nhớ kiến thức gốc nào. Bấm vào để ôn lại ngay.</p></div>
+    <div class="step reveal"><span class="n">Bậc 2</span><h3>🪜 Từng bước</h3><p>Mở sau khoảng 1 phút suy nghĩ. Mỗi lần chỉ hiện <b>một bước</b>, con làm xong mới hiện bước sau.</p></div>
+    <div class="step reveal"><span class="n">Bậc 3</span><h3>🔍 Tự kiểm tra</h3><p>Con nhập kết quả trong vở. Rùa chỉ báo đúng hay chưa đúng, có thể chỉ chỗ sai, nhưng không lộ đáp số.</p></div>
+    <div class="step k reveal"><span class="n">Bậc 4 · Ba mẹ giữ</span><h3>🔐 Đáp số & trình bày</h3><p>Trình bày đúng mẫu vở: <i>Bài giải → lời giải → phép tính → Đáp số</i>. Mặc định cần mã PIN của ba mẹ.</p></div>
+  </div>
+  <div class="note reveal">👯 <b>Xem đáp số rồi?</b> Con làm thêm một <b>bài sinh đôi</b> (cùng dạng, khác số). Bài đó vào "Sổ cần ôn" để nhắc lại những ngày sau. Tự làm đúng ngay, không cần gợi ý, thì được thêm ⭐ vàng.</div>
+</div></section>
+
+<section id="dung-sach" style="background:var(--bg-2)"><div class="wrap">
+  <div class="sh reveal"><span class="eyebrow">Đúng sách con đang học</span><h2>Bám sát SGK và Vở bài tập Kết nối tri thức</h2><p>Bài, chủ đề, chủ điểm xếp đúng theo mục lục sách. Mỗi bài tập ghi rõ <b>trang</b> và <b>số bài</b>, con lật sách là thấy ngay.</p></div>
+  <div class="stats">
+    <div class="stat reveal"><b>73</b><span>bài Toán 4 · 13 chủ đề</span></div>
+    <div class="stat reveal"><b>62</b><span>bài Tiếng Việt 4 · 8 chủ điểm</span></div>
+    <div class="stat reveal"><b>38</b><span>mục kiến thức gốc lớp 1–3</span></div>
+    <div class="stat reveal"><b>4</b><span>bậc gợi ý cho mỗi bài tập</span></div>
+  </div>
+  <div class="grid2">
+    <div class="box book reveal"><h3>🔢 Toán 4</h3>
+      <div class="chips"><span><b>1</b> Ôn tập và bổ sung</span><span><b>2</b> Góc, đơn vị đo góc</span><span><b>3</b> Số có nhiều chữ số</span><span><b>4</b> Đơn vị đo đại lượng</span><span><b>5</b> Phép cộng, phép trừ</span><span><b>6</b> Vuông góc, song song</span><span><b>7</b> Ôn tập học kì 1</span><span><b>8</b> Phép nhân, phép chia</span><span><b>9</b> Thống kê, xác suất</span><span><b>10</b> Phân số</span><span><b>11</b> Cộng, trừ phân số</span><span><b>12</b> Nhân, chia phân số</span><span><b>13</b> Ôn tập cuối năm</span></div>
+    </div>
+    <div class="box book reveal"><h3>📖 Tiếng Việt 4</h3>
+      <div class="chips"><span>🌈 Mỗi người một vẻ</span><span>🔭 Trải nghiệm và khám phá</span><span>🎨 Niềm vui sáng tạo</span><span>🪁 Chắp cánh ước mơ</span><span>💗 Sống để yêu thương</span><span>🏯 Uống nước nhớ nguồn</span><span>🌾 Quê hương trong tôi</span><span>🕊️ Vì một thế giới bình yên</span></div>
+      <div class="lessondemo"><div><span>Bài 1</span>Đọc: Điều kì diệu · Luyện từ và câu: Danh từ · Viết: Đoạn văn và câu chủ đề</div><div><span>Mỗi bài</span>Cách đọc hiểu 3 lần, 3 câu hỏi vàng, dàn ý bài viết, bảng tự soát</div></div>
+    </div>
+  </div>
+  <div class="note reveal">📚 <b>Học kèm sách giấy.</b> Gốc Vững 4 không chép nội dung SGK, VBT (sách thuộc bản quyền NXB Giáo dục Việt Nam). Ứng dụng chỉ ghi trang, số bài, gợi ý và đáp số do Gốc Vững tự giải. Con đọc đề trong sách và viết vào vở như trên lớp.</div>
+</div></section>
+
+<section id="ba-me"><div class="wrap">
+  <div class="sh reveal"><span class="eyebrow">Dành cho ba mẹ</span><h2>Ba mẹ dễ theo dõi, dễ mở khóa</h2><p>Khu vực ba mẹ có mã PIN 4 số. Tự khóa lại sau 10 phút không dùng.</p></div>
+  <div class="grid2 par">
+    <div class="box reveal"><span class="ic">🔓</span><div><h3>Mở bài theo lớp</h3><p>Lần đầu, ba mẹ chọn bài con đang học trên lớp. Bài khóa thì bấm "Ba mẹ mở bài này" và nhập PIN là xong.</p></div></div>
+    <div class="box reveal"><span class="ic">🔐</span><div><h3>Chọn mức khóa đáp số</h3><p><b>Chặt</b>: chỉ mở bằng PIN. <b>Vừa</b>: con đi hết các bước và tự kiểm tra 3 lần thì tự mở. <b>Theo giờ</b>: mở sau giờ ba mẹ chọn.</p></div></div>
+    <div class="box reveal"><span class="ic">📊</span><div><h3>Biết con hổng ở đâu</h3><p>Mục "Gốc con còn yếu" chỉ ra kiến thức lớp dưới con hay sai. Kèm câu con hay sai gần đây và số phút học trong 7 ngày.</p></div></div>
+    <div class="box reveal"><span class="ic">📋</span><div><h3>Đáp án để chấm vở</h3><p>Xem nhanh đáp số và cách trình bày của cả bài SGK, VBT để kiểm tra vở con.</p></div></div>
+  </div>
+  <div class="grid2" style="margin-top:30px;align-items:start">
+    <div class="reveal"><h3 style="font-size:24px;margin-bottom:12px">💛 Đồng hành cùng con mất gốc</h3>
+      <ol class="tips" style="padding:0;margin:0">
+        <li><b>Ngắn mà đều:</b> 10–15 phút mỗi ngày tốt hơn 2 tiếng dồn vào cuối tuần.</li>
+        <li><b>Về gốc trước:</b> con vẫn sai thì cho ôn mục đó trong tab 🌱 Gốc vài ngày.</li>
+        <li><b>Khen nỗ lực:</b> "Con đã kiên nhẫn làm lại, giỏi quá!"</li>
+      </ol></div>
+    <div class="reveal" style="padding-top:4px"><ol class="tips" start="4" style="padding:0;margin:0;counter-reset:t 3">
+        <li><b>Hỏi trước, mở sau:</b> "Đề cho gì? Hỏi gì?" rồi mới mở gợi ý.</li>
+        <li><b>Mở đáp số cùng con:</b> xem lại bước sai, rồi để con làm bài sinh đôi.</li>
+        <li><b>Không so sánh:</b> mỗi con một tốc độ. Cây tri thức chỉ cần lớn từng chút.</li>
+      </ol></div>
+  </div>
+</div></section>
+
+<section id="hoi-dap" style="padding-top:20px"><div class="wrap" style="max-width:820px">
+  <div class="sh center reveal" style="text-align:center"><span class="eyebrow">Hỏi đáp</span><h2>Ba mẹ hay hỏi</h2></div>
+  <details class="reveal"><summary>Gốc Vững 4 có mất phí không?</summary><p>Hoàn toàn miễn phí: không quảng cáo, không cần đăng kí tài khoản.</p></details>
+  <details class="reveal"><summary>Ứng dụng theo bộ sách nào?</summary><p>Toán 4 và Tiếng Việt 4, bộ <b>Kết nối tri thức với cuộc sống</b> (NXB Giáo dục Việt Nam), gồm cả sách giáo khoa và vở bài tập. Gốc Vững 4 là ứng dụng độc lập, không phải sản phẩm của NXB.</p></details>
+  <details class="reveal"><summary>Có cần sách giấy không?</summary><p>Có. Con đọc đề trong SGK, VBT và làm vào vở như trên lớp. Ứng dụng là "người nhắc bài" bên cạnh: chỉ trang, số bài, gợi ý từng bước và kiểm tra đáp số.</p></details>
+  <details class="reveal"><summary>Đã soạn hướng dẫn cho tất cả bài tập chưa?</summary><p>Mọi bài đã có phần "Học hiểu bài" và câu luyện tập. Hướng dẫn từng bài tập SGK, VBT đang soạn dần theo tiến độ năm học: hiện có SGK Toán Bài 1–6, VBT Toán Bài 1–2 và SGK Tiếng Việt Bài 1–2. Các bài tiếp theo sẽ được cập nhật thường xuyên.</p></details>
+  <details class="reveal"><summary>Dữ liệu học của con lưu ở đâu?</summary><p>Ngay trong trình duyệt của máy, không gửi lên máy chủ nào. Ba mẹ nên vào <b>Ba mẹ → Cài đặt → Tải file sao lưu</b> định kỳ, và dùng file đó để chuyển sang máy khác.</p></details>
+  <details class="reveal"><summary>Có cài lên điện thoại được không?</summary><p>Được. Mở app, chọn <b>Thêm vào màn hình chính</b> (Safari trên iPhone: nút Chia sẻ; Chrome trên Android: menu ⋮). Sau đó app chạy được cả khi không có mạng.</p></details>
+</div></section>
+
+<section style="padding-top:10px"><div class="wrap">
+  <div class="final reveal"><h2>Mỗi ngày 10 phút, gốc sẽ vững</h2><p>Bắt đầu từ bài con đang học trên lớp. Bạn Rùa sẽ nhắc lại phần gốc con còn quên.</p><a class="btn" href="app/">Mở Gốc Vững 4 →</a></div>
+</div></section>
+
+<footer><div class="wrap">
+  <span><b>Gốc Vững 4</b> · Hướng dẫn làm bài Toán, Tiếng Việt lớp 4 cho học sinh mất gốc.</span>
+  <span>Ứng dụng độc lập, không phải sản phẩm của NXB Giáo dục Việt Nam và không liên kết với NXB. Tên sách, tên bài chỉ dùng để chỉ dẫn trang cho học sinh.</span>
+  <span>Font Baloo 2 & Nunito · SIL Open Font License 1.1.</span>
+</div></footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>

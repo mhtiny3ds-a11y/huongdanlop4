@@ -2,7 +2,8 @@
 
 Web app miễn phí giúp **học sinh lớp 4 bị mất gốc** làm bài theo đúng sách **Toán 4** và **Tiếng Việt 4, bộ Kết nối tri thức với cuộc sống**. Ứng dụng học "mưa dầm thấm lâu": bài nào cũng bắt đầu từ kiến thức lớp 1, 2, 3 có liên quan, và những kiến thức đó được nhắc lại suốt cả năm.
 
-- Mở app: <https://mhtiny3ds-a11y.github.io/huongdanlop4/>
+- Trang giới thiệu: <https://mhtiny3ds-a11y.github.io/huongdanlop4/>
+- Web app: <https://mhtiny3ds-a11y.github.io/huongdanlop4/app/>
 - Giao diện kế thừa **Lumi English**: một cột kiểu điện thoại, bản đồ lộ trình, thanh tab dưới, mã PIN ba mẹ.
 
 > Đây là ứng dụng độc lập, **không phải sản phẩm của NXB Giáo dục Việt Nam**. Ứng dụng **không chép nội dung SGK, VBT**: con mở sách và vở bài tập giấy để đọc đề và làm bài. Ứng dụng chỉ ghi trang, số bài, gợi ý từng bước và đáp số do Gốc Vững tự giải.
@@ -55,17 +56,18 @@ Xem đáp số xong, con làm một **bài sinh đôi** (cùng dạng, khác s�
 ## Cấu trúc
 
 ```
-index.html          trang ứng dụng
-css/app.css         giao diện (kế thừa Lumi English)
-js/nen.js           kho kiến thức gốc lớp 1-3 và bộ sinh câu hỏi
-js/toan.js          73 bài Toán 4: ý chính, cách làm, ví dụ, dạng bài, câu luyện tập
-js/tv.js            Tiếng Việt 4: danh sách bài theo mục lục, Luyện từ và câu, các dạng bài viết
-js/bt-toan.js       hướng dẫn từng bài tập SGK/VBT Toán (thang 4 bậc)
-js/bt-tv.js         hướng dẫn từng câu SGK Tiếng Việt
-js/app.js           màn hình, trình học, thang gợi ý, ôn ngắt quãng, khu vực ba mẹ
-sw.js, manifest     chạy khi mất mạng, cài lên màn hình chính
+index.html          trang giới thiệu (landing page)
+app/index.html      web app
+app/css/app.css         giao diện (kế thừa Lumi English)
+app/js/nen.js           kho kiến thức gốc lớp 1-3 và bộ sinh câu hỏi
+app/js/toan.js          73 bài Toán 4: ý chính, cách làm, ví dụ, dạng bài, câu luyện tập
+app/js/tv.js            Tiếng Việt 4: danh sách bài theo mục lục, Luyện từ và câu, các dạng bài viết
+app/js/bt-toan.js       hướng dẫn từng bài tập SGK/VBT Toán (thang 4 bậc)
+app/js/bt-tv.js         hướng dẫn từng câu SGK Tiếng Việt
+app/js/app.js           màn hình, trình học, thang gợi ý, ôn ngắt quãng, khu vực ba mẹ
+app/sw.js, manifest chạy khi mất mạng, cài lên màn hình chính
 ```
 
-Thêm hướng dẫn cho một bài tập: mở `js/bt-toan.js` (hoặc `bt-tv.js`), gọi `add('T7', 'sgk', 23, 'Luyện tập', [ … ])` theo mẫu có sẵn.
+Thêm hướng dẫn cho một bài tập: mở `app/js/bt-toan.js` (hoặc `app/js/bt-tv.js`), gọi `add('T7', 'sgk', 23, 'Luyện tập', [ … ])` theo mẫu có sẵn.
 
 Font Baloo 2 và Nunito dùng giấy phép SIL Open Font License 1.1 (`OFL-fonts.txt`).
