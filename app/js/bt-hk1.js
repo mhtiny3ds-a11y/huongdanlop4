@@ -576,3 +576,20 @@
     [88, 'Tiết 2', 4, 'Hai số chẵn liên tiếp có tổng 46', 'giaitoan', [['Số lớn', '24'], ['Số bé', '22']], 'Hai số chẵn liên tiếp hơn kém nhau 2.\nSố lớn: (46 + 2) : 2 = 24. Số bé: 24 − 2 = 22.'],
   ]);
 })(window.GV);
+
+(function (GV) {
+  const A = GV.HK1_ADD, { DS } = GV.HK1_C;
+  A('T26', 'vbt', [
+    [89, 'Tiết 1', 1, 'Tính nhẩm', 'tinhnham', [['a) 20 000 000 + 500 000 − 6 000 000', '14500000'], ['b) 7 000 000 + (3 000 000 − 500 000)', '9500000'], ['c) 300 000 − 50 000 + 700 000', '950000'], ['d) 5 000 000 − (40 000 − 30 000)', '4990000']], 'a) 14 500 000  b) 9 500 000  c) 950 000  d) 4 990 000'],
+    [89, 'Tiết 1', 2, 'Đ, S? (phép tính đặt sẵn)', 'dattinh', [['a) 9 841 000 − 5 000 = 4 841 000', 'S', DS], ['c) 4 281 004 + 1 205 019 = 5 486 023', 'Đ', DS]], 'a) S — đặt tính lệch cột (đúng: 9 836 000).\nb) Con tự tính lại theo dấu trong sách và so với kết quả.\nc) Đ.'],
+    [89, 'Tiết 1', 3, 'Tính rồi tô màu ô số (hình bí ẩn)', 'dattinh', [['81 − 58', '23'], ['16 183 + 39 141', '55324'], ['1 000 000 − 999 905', '95'], ['100 000 000 − 99 999 992', '8'], ['8 279 476 − 7 565 942', '713534']], '81 − 58 = 23; 16 183 + 39 141 = 55 324; 1 000 000 − 999 905 = 95; 100 000 000 − 99 999 992 = 8; 8 279 476 − 7 565 942 = 713 534.\nCác phép tính khác con tính tương tự rồi tô màu.'],
+    [90, 'Tiết 1', 4, 'Mai mua hai cuốn sách được giảm giá', 'giaitoan', [['Giá hai cuốn chưa giảm', '250000'], ['Mai phải trả', '220000']], 'Bài giải\nGiá hai cuốn sách khi chưa giảm là:\n125 000 × 2 = 250 000 (đồng)\nMai cần phải trả cửa hàng số tiền là:\n250 000 − 30 000 = 220 000 (đồng)\nĐáp số: 220 000 đồng.'],
+    [90, 'Tiết 2', 1, 'Đặt tính rồi tính', 'dattinh', [['87 172 + 18 383', '105555'], ['183 991 + 283 807', '467798'], ['1 824 449 − 482 729', '1341720'], ['48 182 183 − 17 529 092', '30653091']], '105 555; 467 798; 1 341 720; 30 653 091.'],
+    [90, 'Tiết 2', 2, 'Tính bằng cách thuận tiện', 'thuantien', [['a)', '959498118'], ['b) 78 000 + 18 298 + 2 000', '98298']], 'a) (981 827 110 − 81 827 110) + 59 498 118 = 900 000 000 + 59 498 118 = 959 498 118\nb) (78 000 + 2 000) + 18 298 = 80 000 + 18 298 = 98 298'],
+    [91, 'Tiết 2', 3, 'Lập đề toán theo sơ đồ (tổng 42 tuổi, anh hơn em 12)', 'giaitoan', [['Tuổi anh', '27'], ['Tuổi em', '15']], 'Ví dụ đề: Tổng số tuổi của hai anh em là 42 tuổi, anh hơn em 12 tuổi. Hỏi mỗi người bao nhiêu tuổi?\nTuổi anh: (42 + 12) : 2 = 27 (tuổi). Tuổi em: 27 − 12 = 15 (tuổi).'],
+    [91, 'Tiết 2', 4, 'Cô Huyền mua rồi bán máy', 'giaitoan', [['Sau khi mua còn', '8750000'], ['Sau khi bán có', '12000000']], 'Bài giải\nSau khi mua máy, cô Huyền còn lại số tiền là:\n11 500 000 − 2 750 000 = 8 750 000 (đồng)\nSau khi bán máy, cô Huyền có số tiền là:\n8 750 000 + 3 250 000 = 12 000 000 (đồng)\nĐáp số: 12 000 000 đồng.'],
+    [92, 'Tiết 2', 5, 'Đổi chỗ thẻ: 20 150 808 thành 80 080 215', 'so', [['Số lượt ít nhất', '3']], 'Có thể làm trong 3 lượt, ví dụ:\n20 150 808 → đổi thẻ 2 (đầu) với thẻ 8 (cuối): 80 150 802\n→ đổi thẻ 1 với thẻ 0: 80 050 812 … con thử tiếp sao cho mỗi lượt đưa ít nhất một thẻ về đúng chỗ. Ít nhất cần 3 lượt.'],
+    [92, 'Tiết 3', 1, 'Đặt tính rồi tính', 'dattinh', [['87 819 993 − 17 903 987', '69916006'], ['9 813 441 − 807 290', '9006151']], '69 916 006; 9 006 151.'],
+    [92, 'Tiết 3', 2, 'Hóa đơn nào tính sai giá tiền', 'chon', null, 'Cộng lại giá các món trong từng hóa đơn, so với tổng tiền ghi trên hóa đơn.'],
+  ]);
+})(window.GV);
