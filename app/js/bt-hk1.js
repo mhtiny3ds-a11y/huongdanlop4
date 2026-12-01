@@ -120,3 +120,79 @@
     [32, 'Luyện tập', 4, 'Đ, S: góc trong hình lục giác', 've', null, 'Ướm ê-ke vào các góc của hình, tìm xem có góc nhọn, góc tù, góc vuông, góc bẹt không.'],
   ]);
 })(window.GV);
+
+(function (GV) {
+  const A = GV.HK1_ADD, { ABCD } = GV.HK1_C;
+  const L4 = ['A', 'E', 'F', 'H', 'I', 'L', 'M', 'N', 'T', 'W', 'Z'];
+  A('T9', 'vbt', [
+    [33, 'Tiết 1', 1, 'Nối mỗi góc với số đo', 've', [['Hình 1 (thẳng hàng)', '180'], ['Hình 2', '120'], ['Hình 3', '60'], ['Hình 4 (như góc vở)', '90']], 'Hình 1: 180° (góc bẹt). Hình 2: 120° (góc tù). Hình 3: 60° (góc nhọn). Hình 4: 90° (góc vuông).'],
+    [33, 'Tiết 1', 2, 'Đo rồi viết số đo góc', 've', null, 'Đặt tâm thước đo góc trùng đỉnh, một cạnh ở vạch 0, đọc số ở cạnh còn lại.'],
+    [33, 'Tiết 1', 3, 'Góc đỉnh O; cạnh OM, OQ là góc gì', 'chon', [['Đáp án', 'C', ['A', 'B', 'C']]], 'Góc MOQ = 90° + 30° + 60° = 180° → góc bẹt. Khoanh C.'],
+    [34, 'Tiết 1', 4, 'Chữ cái có góc nhọn, góc vuông', 've', [['Đúng hai góc nhọn: chữ thứ nhất', 'N', L4], ['Đúng hai góc nhọn: chữ thứ hai', 'Z', L4], ['Nhiều góc vuông nhất: chữ thứ nhất', 'E', L4], ['Nhiều góc vuông nhất: chữ thứ hai', 'H', L4]], 'Chữ N và Z có đúng hai góc nhọn.\nChữ E và H có nhiều góc vuông nhất (12 góc vuông).\nCâu góc tù: con tìm chữ có nhiều nét nghiêng mở rộng nhất, nhờ ba mẹ kiểm tra.'],
+    [34, 'Tiết 2', 1, 'Nối ba điểm tạo góc nhọn', 've', null, 'Chọn một điểm làm đỉnh, nối với hai điểm kia. Ướm ê-ke: nếu hẹp hơn góc vuông là đúng.'],
+    [35, 'Tiết 2', 2, 'Tiệc trà lúc kim tạo góc bẹt', 'chon', [['Đáp án', 'C', ABCD]], 'Hai kim tạo góc bẹt khi chúng thẳng hàng, ngược nhau (ví dụ 6 giờ). Khoanh C.'],
+    [35, 'Tiết 2', 3, 'Đo chiều cao cây: số đo góc', 've', [['Góc đỉnh A (độ)', '90']], 'Cây mọc thẳng đứng trên mặt đất nằm ngang → góc đỉnh A = 90°. Góc đỉnh B: con đo bằng thước đo góc.'],
+    [35, 'Tiết 2', 4, 'Số góc nhọn, vuông, tù trong hình', 've', null, 'Đếm lần lượt các góc ở ngôi sao bên trong và ở các đỉnh hình bên ngoài, ướm ê-ke để xếp loại.'],
+  ]);
+})(window.GV);
+
+/* ===================== BÀI 10–11 ===================== */
+(function (GV) {
+  const A = GV.HK1_ADD, { ABCD } = GV.HK1_C;
+  const HANG = ['hàng đơn vị', 'hàng chục', 'hàng trăm', 'hàng nghìn', 'hàng chục nghìn', 'hàng trăm nghìn', 'hàng triệu', 'hàng chục triệu', 'hàng trăm triệu'];
+  A('T10', 'sgk', [
+    [34, 'Hoạt động', 1, 'Hoàn thành bảng (viết số, đọc số)', 'so', [['Dòng 1 — viết số', '650032'], ['Dòng 3 — viết số', '938021']], 'Dòng 1: 650 032 — sáu trăm năm mươi nghìn không trăm ba mươi hai.\nDòng 2: 300 475 = 3 | 0 | 0 | 4 | 7 | 5 — ba trăm nghìn bốn trăm bảy mươi lăm.\nDòng 3: 938 021 = 9 | 3 | 8 | 0 | 2 | 1.'],
+    [34, 'Hoạt động', 2, 'Nêu số tiền ở mỗi hình (theo mẫu)', 'so', null, 'Đếm từng loại tờ tiền: tờ 100 000, tờ 10 000, tờ 1 000, tờ 100… rồi cộng lại như mẫu 313 300 đồng.'],
+    [34, 'Hoạt động', 3, 'Tê giác năm 1900 và ngày nay', 'so', [['a) Năm 1900 (con)', '500000'], ['b) Ngày nay (con)', '27000']], 'a) Khoảng 500 000 con. b) Khoảng 27 000 con.'],
+    [35, 'Hoạt động', 1, 'Số? (tia số đến 1 000 000)', 'so', [['a) Ba số còn thiếu', ['300000,400000,600000']], ['b) Hai số còn thiếu', ['700000,900000']]], 'a) 300 000; 400 000; 600 000 (mỗi vạch thêm 100 000).\nb) 700 000; 900 000.'],
+    [35, 'Hoạt động', 2, 'Số? (viết số theo cách đọc)', 'so', [['Sáu trăm linh ba nghìn…', '603409'], ['Một triệu', '1000000'], ['Tám trăm hai mươi ba nghìn…', '823017']], '603 409; 1 000 000; 823 017.'],
+    [36, 'Luyện tập', 1, 'Số? (viết số thành tổng)', 'so', [['a) ô thứ nhất', '80000'], ['a) ô thứ hai', '30'], ['b)', '100000'], ['c)', '1000'], ['d)', '50000']], 'a) 882 936 = 800 000 + 80 000 + 2 000 + 900 + 30 + 6\nb) 100 001 = 100 000 + 1\nc) 101 101 = 100 000 + 1 000 + 100 + 1\nd) 750 000 = 700 000 + 50 000'],
+    [36, 'Luyện tập', 2, 'Vòng quay may mắn: các sự kiện', 'so', null, 'Mũi tên có thể chỉ vào bất kì ô nào. Liệt kê: "Mũi tên chỉ vào số …" với từng số ghi trên vòng quay.'],
+    [36, 'Luyện tập', 3, 'Thẻ 3, 0, 0, 4, 7, 5: lập số chẵn, số lẻ', 'so', null, 'Số chẵn: chữ số cuối là 0 hoặc 4. Ví dụ: 754 300; 375 400; 573 004; 734 500; 703 054.\nSố lẻ: chữ số cuối là 3, 5 hoặc 7. Ví dụ: 740 035; 403 057; 700 345; 504 073; 400 753.\n(Chữ số 0 không đứng đầu; mỗi số dùng đủ 6 thẻ.)'],
+  ]);
+  A('T11', 'sgk', [
+    [37, 'Hoạt động', 1, 'Hoàn thành bảng hàng, lớp', 'so', [['Dòng 2 — viết số', '92340'], ['Dòng 4 — viết số', '454004']], 'Dòng 1: 377 931 → 3 | 7 | 7 | 9 | 3 | 1.\nDòng 2: 92 340.\nDòng 3: 6 030 → nghìn 6, trăm 0, chục 3, đơn vị 0.\nDòng 4: 454 004.'],
+    [38, 'Hoạt động', 2, 'Chữ số 3 thuộc hàng nào, lớp nào', 'so', [['172 938', 'hàng chục', HANG], ['827 389', 'hàng trăm', HANG], ['163 222', 'hàng nghìn', HANG], ['390 227', 'hàng trăm nghìn', HANG], ['862 003', 'hàng đơn vị', HANG]], '172 938: hàng chục, lớp đơn vị. 827 389: hàng trăm, lớp đơn vị. 163 222: hàng nghìn, lớp nghìn. 390 227: hàng trăm nghìn, lớp nghìn. 862 003: hàng đơn vị, lớp đơn vị.'],
+    [38, 'Hoạt động', 3, 'Giá trị chữ số được gạch chân (theo mẫu)', 'so', [['810 003 (chữ số 1)', '10000'], ['736 772 (chữ số 7 đầu)', '700000'], ['256 837 (chữ số 7)', '7']], '810 003: 10 000. 736 772: 700 000. 256 837: 7.'],
+    [39, 'Hoạt động', 1, 'Đọc giá tiền mỗi đồ vật', 'so', null, '6 000 000: sáu triệu đồng. 17 000 000: mười bảy triệu đồng. 450 000 000: bốn trăm năm mươi triệu đồng.'],
+    [39, 'Hoạt động', 2, 'Số? (hai cầu thang)', 'so', [['Cầu thang trái: ba số còn thiếu', ['3000000,4000000,6000000']], ['Cầu thang phải: số giữa 910 triệu và 930 triệu', '920000000']], 'Trái: 1 000 000; 2 000 000; 3 000 000; 4 000 000; 5 000 000; 6 000 000.\nPhải: mỗi bậc thêm 10 000 000: …; 900 000 000; 910 000 000; 920 000 000; 930 000 000; 940 000 000 (hai bậc dưới cùng: 880 000 000; 890 000 000).'],
+    [39, 'Hoạt động', 3, 'Chữ số 2 thuộc hàng nào, lớp nào', 'so', [['162 000 000', 'hàng triệu', HANG], ['258 000 000', 'hàng trăm triệu', HANG], ['920 000 000', 'hàng chục triệu', HANG]], 'Cả ba đều thuộc lớp triệu: hàng triệu; hàng trăm triệu; hàng chục triệu.'],
+    [39, 'Luyện tập', 1, 'Chữ số 8 thuộc hàng nào, lớp nào', 'so', [['16 182', 'hàng chục', HANG], ['538 772', 'hàng nghìn', HANG], ['800 000', 'hàng trăm nghìn', HANG], ['32 238', 'hàng đơn vị', HANG]], '16 182: hàng chục, lớp đơn vị. 538 772: hàng nghìn, lớp nghìn. 800 000: hàng trăm nghìn, lớp nghìn. 32 238: hàng đơn vị, lớp đơn vị.'],
+    [39, 'Luyện tập', 2, 'Số thỏa mãn đồng thời các điều kiện', 'chon', [['Đáp án', 'D', ABCD]], 'A có hai chữ số 0 giống nhau. B: lớp nghìn 207 không có chữ số 5. C: lớp đơn vị 905 có chữ số 0. D: 405 239 thỏa mãn cả ba điều kiện → chọn D.'],
+    [40, 'Luyện tập', 3, 'Số? (cân: triệu)', 'so', [['Chín triệu', '9000000'], ['Hai trăm triệu', '200000000'], ['Chín trăm triệu', '900000000']], '9 000 000; 200 000 000; 900 000 000.'],
+    [40, 'Luyện tập', 4, 'Giá mỗi giỏ quà', 'giaitoan', null, 'Đếm số bông hoa (1 000 đồng), số hộp quà (100 000 đồng), số lon nước (10 000 đồng) trong mỗi giỏ, nhân với giá rồi cộng lại.'],
+    [40, 'Luyện tập', 5, 'Lập số chẵn: lớp nghìn 0, 0, 3; lớp đơn vị 8, 1, 1', 'so', [['Số cần lập', '300118']], 'Lớp nghìn phải bắt đầu bằng 3 (0 không đứng đầu): 300. Số chẵn → chữ số cuối là 8: lớp đơn vị 118. Số: 300 118.'],
+  ]);
+})(window.GV);
+
+(function (GV) {
+  const A = GV.HK1_ADD, { ABCD } = GV.HK1_C;
+  A('T10', 'vbt', [
+    [36, 'Tiết 1', 1, 'Hoàn thành bảng (các hàng – viết số)', 'so', [['Dòng 1 — viết số', '140421'], ['Dòng 3 — viết số', '500030']], 'Dòng 1: 140 421. Dòng 2: 370 280 → 3 | 7 | 0 | 2 | 8 | 0. Dòng 3: 500 030. Dòng 4: 700 046 → 7 | 0 | 0 | 0 | 4 | 6.'],
+    [36, 'Tiết 1', 2, 'Viết số tiền ở mỗi hình', 'so', null, 'Đếm từng loại tờ tiền (100 000, 50 000, 20 000, 10 000, …), nhân với số tờ rồi cộng lại.'],
+    [36, 'Tiết 1', 3, 'Viết số thành tổng (chỗ chấm)', 'so', [['a)', '80000'], ['b) chỗ chấm thứ nhất', '100000'], ['c) hai chỗ chấm', ['70000,80']]], 'a) 384 200 = 300 000 + 80 000 + 4 000 + 200\nb) 180 455 = 100 000 + 80 000 + 400 + 50 + 5\nc) 470 080 = 400 000 + 70 000 + 80'],
+    [37, 'Tiết 1', 4, 'Nối bông nói với thẻ giá', 'so', [['Ba trăm nghìn đồng', '300000'], ['Một trăm chín mươi chín nghìn đồng', '199000'], ['Hai trăm bảy mươi lăm nghìn đồng', '275000']], '300 000 đồng; 199 000 đồng; 275 000 đồng.'],
+    [37, 'Tiết 1', 5, 'Số có hai chữ số và số có bốn chữ số ghép thành 140 293', 'so', [['Số có bốn chữ số', '1402'], ['Số có hai chữ số', '93']], 'Nếu số hai chữ số đứng trước (14), số bốn chữ số sẽ là 0293 — không được (0 không đứng đầu). Vậy An viết 1 402 và 93.'],
+    [37, 'Tiết 2', 1, 'Số? (tia số)', 'so', [['b) Số giữa 350 000 và 450 000', '400000'], ['b) Số giữa 500 000 và 600 000', '550000']], 'a) Mỗi vạch thêm 1: 99 999; 100 000; 100 001; 100 002; 100 003; 100 004; 100 005; …\nb) Mỗi vạch thêm 50 000: 300 000; 350 000; 400 000; 450 000; 500 000; 550 000; 600 000; 650 000.'],
+    [37, 'Tiết 2', 2, 'Số? (viết số theo cách đọc)', 'so', [['Bảy trăm nghìn ba trăm hai mươi tư', '700324'], ['Một triệu', '1000000']], '700 324; 1 000 000. Câu thứ nhất: con đọc kĩ lời trong sách rồi viết số theo từng lớp.'],
+    [38, 'Tiết 2', 3, 'Viết số thành tổng (theo mẫu)', 'so', null, 'a) 394 001 = 300 000 + 90 000 + 4 000 + 1\nb) 500 600 = 500 000 + 600\nc) 341 504 = 300 000 + 40 000 + 1 000 + 500 + 4\nd) 123 456 = 100 000 + 20 000 + 3 000 + 400 + 50 + 6'],
+    [38, 'Tiết 2', 4, 'Viết số theo cách đọc của các bạn', 'so', [['Hai trăm nghìn', '200000'], ['Một triệu', '1000000'], ['Ba trăm hai mươi nghìn', '320000']], '200 000; 1 000 000; 320 000. Bạn thứ tư: con đọc lời trong sách rồi viết.'],
+    [38, 'Tiết 2', 5, 'Ghép thẻ 36, 03, 45 thành số có sáu chữ số', 'so', [['Có mấy số ghép được?', '4']], '360 345; 364 503; 450 336; 453 603.\n(Thẻ 03 không được đứng đầu.)'],
+  ]);
+  A('T11', 'vbt', [
+    [39, 'Tiết 1', 1, 'Hoàn thành bảng hàng, lớp', 'so', null, 'Viết mỗi chữ số vào đúng cột hàng; ngược lại, ghép các chữ số theo thứ tự các hàng để viết số.'],
+    [39, 'Tiết 1', 2, 'Số có chữ số 3 thuộc lớp nghìn', 'chon', [['Đáp án', 'C', ABCD]], '3 000: chữ số 3 ở hàng nghìn (lớp nghìn). Khoanh C.'],
+    [39, 'Tiết 1', 3, 'Giá trị chữ số được gạch chân', 'so', null, 'Giá trị = chữ số × giá trị của hàng (đơn vị 1, chục 10, trăm 100, nghìn 1 000, …).'],
+    [39, 'Tiết 1', 4, 'Viết số thành tổng', 'so', null, 'Mỗi chữ số kèm đủ số chữ số 0 theo hàng của nó; chữ số 0 thì bỏ qua.'],
+    [40, 'Tiết 1', 5, 'Ghép thẻ: lớp nghìn không có 4, lớp đơn vị không có 3', 'so', null, 'Đặt thẻ có chữ số 4 vào lớp đơn vị, thẻ có chữ số 3 vào lớp nghìn, rồi kiểm tra lại hai điều kiện.'],
+    [40, 'Tiết 2', 1, 'Số? (tia số)', 'so', null, 'Tìm khoảng cách giữa hai vạch liền nhau, rồi đếm thêm đều.'],
+    [40, 'Tiết 2', 2, 'Số? (viết số theo cách đọc)', 'so', [['Chín triệu', '9000000'], ['Tám trăm linh tư triệu', '804000000']], '9 000 000; 804 000 000.'],
+    [41, 'Tiết 2', 3, 'Viết số vào chỗ trống (theo mẫu bảng hàng)', 'so', null, 'Đọc chữ số ở mỗi hàng, viết thành số (mỗi lớp 3 chữ số).'],
+    [41, 'Tiết 2', 4, 'Số có chữ số 2 thuộc lớp triệu', 'chon', [['Đáp án', 'C', ABCD]], '2 000 000: chữ số 2 ở hàng triệu (lớp triệu). Khoanh C.'],
+    [41, 'Tiết 3', 1, 'Giá trị chữ số được gạch chân', 'so', null, 'Giá trị = chữ số × giá trị của hàng.'],
+    [42, 'Tiết 3', 2, 'Viết số vào ô trống (theo cách đọc)', 'so', null, 'Đọc từng lớp: triệu – nghìn – đơn vị, viết đủ 3 chữ số cho mỗi lớp sau lớp đầu.'],
+    [42, 'Tiết 3', 3, 'Lớp nghìn giống nhau, lớp đơn vị khác nhau', 'chon', [['Đáp án', 'D', ABCD]], '111 385: lớp nghìn 111 (giống nhau), lớp đơn vị 385 (khác nhau). Khoanh D.'],
+    [42, 'Tiết 3', 4, 'Viết số thành tổng (theo mẫu)', 'so', null, 'Mỗi chữ số kèm đủ số chữ số 0 theo hàng; chữ số 0 thì bỏ qua.'],
+    [42, 'Tiết 3', 5, 'Xóa 2 chữ số trong dãy 8 5 7 2 5 3 1 7', 'so', [['Số cần tìm', '852317']], 'Các chữ số phải khác nhau → xóa một chữ số 5 và một chữ số 7.\nThử các cách: 852 317 thỏa mãn (7 ở hàng đơn vị, 5 ở hàng chục nghìn). Các cách khác đều sai điều kiện.\nSố đó là 852 317.'],
+  ]);
+})(window.GV);
