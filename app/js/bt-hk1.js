@@ -393,3 +393,67 @@
     [75, 'Luyện tập 2', 5, 'Kỉ niệm 500 năm động cơ hơi nước (1782)', 'giaitoan', [['Năm kỉ niệm', '2282'], ['Thế kỉ', 'Thế kỉ XXIII', TK]], '1782 + 500 = 2282. Năm 2282 thuộc thế kỉ XXIII.'],
   ]);
 })(window.GV);
+
+/* ===================== VBT BÀI 17–20 ===================== */
+(function (GV) {
+  const A = GV.HK1_ADD, { ABCD, DS } = GV.HK1_C;
+  const TK = ['Thế kỉ I', 'Thế kỉ X', 'Thế kỉ XIII', 'Thế kỉ XIV', 'Thế kỉ XIX', 'Thế kỉ XX', 'Thế kỉ XXI'];
+  A('T17', 'vbt', [
+    [57, 'Tiết 1', 1, 'Nối con vật với số đo cân nặng', 'so', null, 'Con vật nhỏ → số đo nhỏ (kg); con vật to → yến, tạ; con vật rất to → tấn.'],
+    [57, 'Tiết 1', 2, 'Đổi yến, tạ, tấn', 'so', [['3 yến = ? kg', '30'], ['2 tạ = ? kg', '200'], ['6 tạ = ? yến', '60'], ['8 tấn = ? kg', '8000'], ['23 tấn = ? tạ', '230'], ['6 tấn = ? yến', '600']], 'a) 30 kg; 3 yến  b) 200 kg; 2 tạ; 60 yến; 6 tạ  c) 8 000 kg; 8 tấn; 230 tạ; 600 yến'],
+    [57, 'Tiết 1', 3, 'Tính (có đơn vị đo)', 'so', [['a) 25 tấn + 75 tấn', '100'], ['b) 100 tạ − 42 tạ', '58'], ['c) 125 yến × 4', '500'], ['d) 384 yến : 3', '128']], 'a) 100 tấn  b) 58 tạ  c) 500 yến  d) 128 yến'],
+    [57, 'Tiết 1', 4, 'Hà mã nặng bằng 2 tấn và nửa cân nặng của nó', 'chon', [['Đáp án', 'D', ABCD]], 'Một nửa cân nặng của hà mã là 2 tấn → cả con nặng 2 × 2 = 4 tấn = 4 000 kg. Khoanh D.'],
+    [58, 'Tiết 2', 1, 'Xác định cân nặng ba con vật (200 kg, 6 tạ, 5 tấn)', 'so', null, 'Đổi về kg: 200 kg < 600 kg (6 tạ) < 5 000 kg (5 tấn). Đọc lời các con vật để biết con nào nhẹ nhất, nặng nhất.'],
+    [58, 'Tiết 2', 2, 'Đổi đơn vị kép', 'so', [['a) 5 yến 5 kg', '55'], ['b) 8 tạ 20 kg', '820'], ['c) 4 tấn 60 kg', '4060'], ['d) 3 tạ 17 yến (yến)', '47'], ['e) 7 tấn 3 tạ (tạ)', '73'], ['g) 3 tấn 70 yến (yến)', '370']], 'a) 55 kg  b) 820 kg  c) 4 060 kg  d) 30 + 17 = 47 yến  e) 73 tạ  g) 300 + 70 = 370 yến'],
+    [58, 'Tiết 2', 3, 'Câu đúng về vòng quay may mắn', 'chon', [['Đáp án', 'C', ['A', 'B', 'C']]], 'A sai (2 yến = 20 kg). B sai (không chắc chắn). C đúng: không có táo xanh nên không thể nhận được. Khoanh C.'],
+    [58, 'Tiết 2', 4, 'Xe chở nhiều nhất bao nhiêu thùng sách', 'giaitoan', [['4 tạ = ? kg', '400'], ['Số thùng nhiều nhất', '50']], 'Bài giải\nĐổi: 4 tạ = 400 kg.\nChiếc xe có thể chở được nhiều nhất số thùng sách là:\n400 : 8 = 50 (thùng)\nĐáp số: 50 thùng sách.'],
+    [59, 'Tiết 3', 1, 'Khỉ và ngựa vằn nặng 3 tạ 3 yến', 'giaitoan', [['Khỉ nặng (kg)', '35']], '3 tạ 3 yến = 330 kg. Khỉ nặng: 330 − 295 = 35 (kg).'],
+    [59, 'Tiết 3', 2, 'Tính (có đơn vị đo)', 'so', [['a) 215 tạ − 47 tạ', '168'], ['b) 150 yến + 75 yến', '225'], ['c) 500 kg × 4', '2000'], ['d) 1 204 tấn : 4', '301']], 'a) 168 tạ  b) 225 yến  c) 2 000 kg  d) 301 tấn'],
+    [59, 'Tiết 3', 3, 'Bò 225 kg đi qua cây cầu nào', 'so', null, 'Đổi số trên mỗi cầu ra kg; tô các cầu ghi số lớn hơn 225 kg và nối được từ bờ này sang bờ kia.'],
+    [59, 'Tiết 3', 4, 'Bốn người qua sông, thuyền tối đa 1 tạ', 'so', null, '1 tạ = 100 kg. Cặp đi được: 45 + 46; 45 + 54; 45 + 55; 46 + 54.\nCách đi: 45 kg và 46 kg sang; 45 kg quay về; 45 kg và 54 kg sang; 45 kg quay về; 45 kg và 55 kg sang. Xong!'],
+  ]);
+  A('T18', 'vbt', [
+    [60, 'Tiết 1', 1, 'Hoàn thành bảng đọc – viết (dm²)', 'so', null, 'Đọc số trước rồi đọc "đề-xi-mét vuông"; viết số rồi viết "dm²".'],
+    [60, 'Tiết 1', 2, 'So sánh diện tích hình P và Q', 'chon', null, 'Đếm số ô vuông của mỗi hình (hoặc tính dài × rộng) rồi so sánh.'],
+    [61, 'Tiết 1', 3, 'Đổi dm² và cm²', 'so', [['4 dm² = ? cm²', '400'], ['400 cm² = ? dm²', '4'], ['3 dm² 27 cm² = ? cm²', '327']], '1 dm² = 100 cm².\n4 dm² = 400 cm²; 400 cm² = 4 dm²; 3 dm² 27 cm² = 327 cm².'],
+    [61, 'Tiết 1', 4, 'Diện tích mỗi tấm bìa hình vuông', 'giaitoan', [['Cạnh hình vuông (cm)', '10'], ['Diện tích (cm²)', '100']], 'Bài giải\nCắt tấm bìa dài 30 cm, rộng 10 cm thành 3 hình vuông bằng nhau thì cạnh mỗi hình vuông là:\n30 : 3 = 10 (cm)\nDiện tích mỗi tấm bìa hình vuông là:\n10 × 10 = 100 (cm²)\nĐáp số: 100 cm².'],
+    [61, 'Tiết 2', 1, 'Nối số đo với cách đọc', 'so', null, '46 dm²: bốn mươi sáu đề-xi-mét vuông; 346 m²: ba trăm bốn mươi sáu mét vuông; 46 cm²: bốn mươi sáu xăng-ti-mét vuông.'],
+    [62, 'Tiết 2', 2, 'Nối đồ vật với số đo diện tích', 'so', null, 'Đồ vật nhỏ → cm²; đồ vật vừa → dm²; mặt rộng như sàn, bảng → m².'],
+    [62, 'Tiết 2', 3, 'Đổi m² và dm²', 'so', [['3 m² = ? dm²', '300'], ['400 dm² = ? m²', '4'], ['2 m² 5 dm² = ? dm²', '205'], ['4 m² 39 dm² = ? dm²', '439'], ['6 m² 14 dm² = ? dm²', '614']], '1 m² = 100 dm².\na) 300 dm²; 4 m²  b) 205 dm²; 439 dm²; 614 dm²'],
+    [62, 'Tiết 2', 4, 'Diện tích vườn dưa hấu', 'giaitoan', [['50 dm = ? m', '5'], ['Diện tích (m²)', '100']], 'Bài giải\nĐổi: 50 dm = 5 m.\nDiện tích khu vườn dưa hấu là:\n20 × 5 = 100 (m²)\nĐáp số: 100 m².'],
+    [62, 'Tiết 3', 1, 'Hoàn thành bảng đọc – viết (mm²)', 'so', [['Hai mươi tám mi-li-mét vuông', '28'], ['Sáu trăm hai mươi sáu mi-li-mét vuông', '626'], ['Hai nghìn không trăm năm mươi…', '2050']], '28 mm²; 626 mm²; 2 050 mm².'],
+    [63, 'Tiết 3', 2, 'Đổi cm² và mm²', 'so', [['8 cm² = ? mm²', '800'], ['800 mm² = ? cm²', '8'], ['2 cm² 20 mm² = ? mm²', '220'], ['3 cm² 15 mm² = ? mm²', '315']], '1 cm² = 100 mm².\na) 800 mm²; 8 cm²  b) 220 mm²; 315 mm²'],
+    [63, 'Tiết 3', 3, 'Diện tích mặt trên chiếc gọt bút chì', 'chon', [['Đáp án', 'B', ABCD]], 'Gọt bút chì nhỏ cỡ đầu ngón tay → khoảng 8 cm². Khoanh B.'],
+    [63, 'Tiết 3', 4, 'Diện tích chi tiết máy', 'giaitoan', null, 'Chia hình thành các hình chữ nhật nhỏ, tính diện tích từng hình (mm²) rồi cộng lại.'],
+    [63, 'Tiết 4', 1, 'Ghép hai hình vuông cạnh 2 cm', 'so', [['Diện tích hình chữ nhật (cm²)', '8']], 'Hình chữ nhật dài 4 cm, rộng 2 cm: 4 × 2 = 8 (cm²). (Hoặc 4 + 4 = 8 cm².)'],
+    [64, 'Tiết 4', 2, 'Phòng khách nhà Bình', 'chon', null, 'Tính diện tích và chu vi từng hình. Hai phòng có diện tích bằng nhau; phòng có chu vi bé hơn là nhà Bình.'],
+    [64, 'Tiết 4', 3, 'Diện tích phần không tô màu', 'giaitoan', null, 'Diện tích phần không tô màu = diện tích cả hình − diện tích phần tô màu.'],
+    [65, 'Tiết 4', 4, 'Số lít sơn để sơn bức tường 5 m × 4 m', 'giaitoan', [['Diện tích tường (m²)', '20'], ['Số lít sơn', '4']], 'Bài giải\nDiện tích bức tường là:\n5 × 4 = 20 (m²)\nChú Tư cần dùng số lít sơn là:\n20 : 5 = 4 (l)\nĐáp số: 4 l sơn.'],
+  ]);
+  A('T19', 'vbt', [
+    [66, 'Tiết 1', 1, 'Đổi phút – giây, thế kỉ – năm', 'so', [['2 phút = ? giây', '120'], ['120 giây = ? phút', '2'], ['3 thế kỉ = ? năm', '300'], ['300 năm = ? thế kỉ', '3']], 'a) 60 giây; 1 phút; 120 giây; 2 phút  b) 100 năm; 1 thế kỉ; 300 năm; 3 thế kỉ'],
+    [66, 'Tiết 1', 2, 'Nối sự kiện với thế kỉ', 'so', [['Lên Mặt Trăng (1969)', 'Thế kỉ XX', TK], ['Đào kênh nhà Lê (983)', 'Thế kỉ X', TK], ['Hai Bà Trưng khởi nghĩa (40)', 'Thế kỉ I', TK]], '1969 → XX; 983 → X; năm 40 → I.'],
+    [66, 'Tiết 1', 3, 'Năm Ất Dậu tiếp theo sau 1225', 'so', [['Năm đó', '1285'], ['Thế kỉ', 'Thế kỉ XIII', TK]], '1225 + 60 = 1285 → thế kỉ XIII.'],
+    [66, 'Tiết 1', 4, 'Rô-bốt vặn 24 con ốc vít', 'chon', [['Đáp án', 'B', ['A', 'B', 'C']]], '2 × 24 = 48 (giây). Khoanh B.'],
+    [66, 'Tiết 1', 5, '365 ngày = … tuần … ngày', 'so', [['Số tuần', '52'], ['Số ngày dư', '1']], '365 : 7 = 52 (dư 1) → 365 ngày = 52 tuần 1 ngày.'],
+    [67, 'Tiết 2', 1, 'Đổi tuần, ngày, giờ, phút, giây', 'so', [['6 tuần = ? ngày', '42'], ['6 giờ 5 phút = ? phút', '365'], ['1 phút 45 giây = ? giây', '105'], ['26 giờ = … ngày … giờ (số ngày)', '1'], ['26 giờ: số giờ dư', '2']], '6 tuần = 42 ngày; 6 giờ 5 phút = 365 phút; 1 phút 45 giây = 105 giây; 26 giờ = 1 ngày 2 giờ.\n(1 tuần = 7 ngày = 168 giờ.)'],
+    [67, 'Tiết 2', 2, 'Năm vùng đất Thuận Hoá được đặt tên', 'giaitoan', [['Năm', '1306'], ['Thế kỉ', 'Thế kỉ XIV', TK]], '2006 − 700 = 1306 → thế kỉ XIV.'],
+    [67, 'Tiết 2', 3, 'Nối thời gian với sự việc', 'so', [['Gấp xong áo sơ mi', '25 giây', ['4 giờ', '5 thế kỉ', '25 giây']], ['Lái xe Hà Nội – Cao Bằng', '4 giờ', ['4 giờ', '5 thế kỉ', '25 giây']], ['Tuổi cá mập Greenland già nhất', '5 thế kỉ', ['4 giờ', '5 thế kỉ', '25 giây']]], 'Gấp áo: 25 giây. Lái xe: 4 giờ. Cá mập: 5 thế kỉ.'],
+    [67, 'Tiết 2', 4, 'Thu hoạch bông từ 2009 đến hết 2023', 'giaitoan', [['Số năm', '15'], ['Số tạ bông', '45']], 'Từ đầu 2009 đến hết 2023 có: 2023 − 2009 + 1 = 15 (năm). Thu được: 3 × 15 = 45 (tạ bông).'],
+    [67, 'Tiết 2', 5, 'Tổng số ngày năm 2024, 2025, 2026', 'giaitoan', [['Tổng số ngày', '1096']], '366 + 365 + 365 = 1 096 (ngày).'],
+  ]);
+  A('T20', 'vbt', [
+    [68, 'Tiết 1', 1, 'Cân nặng bốn bao đất mùn; Đ, S', 'chon', [['a)', 'B', ABCD], ['b) Hai túi sỏi và ba bao vụn gỗ là 7 yến 5 kg', 'Đ', DS]], 'a) 120 kg = 1 tạ 2 yến. Khoanh B.\nb) 30 + 45 = 75 kg = 7 yến 5 kg → Đ.'],
+    [68, 'Tiết 1', 2, 'Chọn khu đất, tính diện tích', 'giaitoan', null, 'Đọc kích thước khu đất em chọn, tính diện tích = dài × rộng (m²).'],
+    [69, 'Tiết 1', 3, 'Giàn tưới chậm nhất', 'chon', [['Đáp án', 'B', ['A', 'B', 'C']]], 'Đổi ra giây: giàn 1 = 360 giây; giàn 2 = 500 giây; giàn 3 = 370 giây. Chậm nhất là giàn 2. Khoanh B.'],
+    [69, 'Tiết 1', 4, 'Năm 1854: thế kỉ nào; có phải năm nhuận', 'so', [['a) Thế kỉ', 'Thế kỉ XIX', TK], ['b) 1854 là năm nhuận', 'S', DS]], 'a) 1854 → thế kỉ XIX.\nb) 1854 : 4 = 463 (dư 2), không chia hết cho 4 → không phải năm nhuận → S.'],
+    [69, 'Tiết 2', 1, 'Diện tích cái sân khoảng', 'chon', [['Đáp án', 'D', ABCD]], 'Cái sân rộng như một căn phòng lớn → khoảng 40 m². Khoanh D.'],
+    [69, 'Tiết 2', 2, 'Bể nước xây năm 2018', 'so', [['a) Thế kỉ', 'Thế kỉ XXI', TK]], 'a) 2018 → thế kỉ XXI.\nb) Lấy năm nay trừ 2018.'],
+    [70, 'Tiết 2', 3, 'Mua ống nhựa tưới vườn', 'giaitoan', [['a) Số mét ống', '10'], ['Số tiền (đồng)', '100000']], 'a) 2 + 4 + 1 + 3 = 10 (m).\nb) 10 000 × 10 = 100 000 (đồng) → khoanh tờ tiền đủ 100 000 đồng.'],
+    [70, 'Tiết 2', 4, 'Việc làm trong 90 giây', 've', null, 'Ví dụ: gấp 2 chiếc áo, cất gọn giày dép, so đũa, lau bàn.'],
+    [70, 'Tiết 3', 1, 'Chọn mua lon hay chai nước ngọt', 'giaitoan', null, 'Lựa chọn 1: 8 lon × 375 ml = 3 000 ml = 3 l, giá 18 000 × 8 = 144 000 đồng.\nLựa chọn 2: 3 chai × 1 250 ml = 3 750 ml, giá 29 000 × 3 = 87 000 đồng.'],
+    [71, 'Tiết 3', 2, 'Sàn nhà chịu được tối đa 18 yến', 'so', [['Số ki-lô-gam', '180']], '18 yến = 180 kg.'],
+    [71, 'Tiết 3', 3, 'Diện tích cánh cửa và phần bị khoét', 'giaitoan', null, 'Diện tích cánh cửa = dài × rộng. Phần khoét = diện tích 1 ô × 4.'],
+    [71, 'Tiết 3', 4, 'Thời gian gấp 8 chú ngựa và 6 chú vẹt', 'giaitoan', [['Tổng số giây', '1200']], '8 × 90 + 6 × 80 = 720 + 480 = 1 200 (giây).'],
+  ]);
+})(window.GV);
