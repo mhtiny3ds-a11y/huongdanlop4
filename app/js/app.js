@@ -20,6 +20,7 @@
   const TL = GV.TOAN.L, VL = GV.TV.L;
   const LIST = { toan: TL, tv: VL };
   const BT = Object.assign({}, GV.BT_TOAN || {}, GV.BT_TV || {});
+  Object.entries(GV.BT_HK1 || {}).forEach(([lid, o]) => { BT[lid] = BT[lid] || {}; ['sgk', 'vbt'].forEach(sr => { if (o[sr] && o[sr].length && !(BT[lid][sr] && BT[lid][sr].length)) BT[lid][sr] = o[sr]; }); if (o.trang && !BT[lid].trang) BT[lid].trang = o.trang; });
   /* ---------- Hướng dẫn tự lập cho mọi bài tập SGK/VBT (từ chỉ mục bt-auto.js) ---------- */
   const AUTO = GV.BT_AUTO || {};
   const B_GIAI = ['Đọc đề 2 lần. Gạch chân cái đề cho, khoanh câu hỏi.', 'Tóm tắt (vẽ sơ đồ đoạn thẳng nếu được).', 'Hỏi: muốn tìm cái cần tìm thì phải biết gì trước? Tính cái đó trước.', 'Viết vào vở: "Bài giải" → câu lời giải → phép tính (ghi đơn vị trong ngoặc) → "Đáp số".'];
@@ -71,7 +72,17 @@
     });
     return autoCache[key] = arr;
   }
-  const EX = (l, src) => { const m = (BT[l.id] || {})[src]; return m && m.length ? m : buildAuto(l, src); };
+  // Bài soạn tay dạng gọn (bt-hk1.js): chỉ có k, kt, mau → bổ sung gợi ý từ mẫu theo dạng bài
+  function fillManual(l, e) {
+    if (e.buoc && e.nhac) return e;
+    const tpl = TOAN_TPL[e.k] || { dang: 'Bài tập trong bài "' + l.t + '"', nhac: l.y.slice(0, 2), buoc: l.b };
+    e.dang = e.dang || tpl.dang; e.nhac = e.nhac || tpl.nhac; e.buoc = e.buoc || tpl.buoc;
+    e.nen = e.nen || [...new Set((tpl.nen || []).concat(l.nen || []))].slice(0, 3);
+    e.sinh = e.sinh || (l.g || [])[0];
+    if (!e.kt && !e.soat) e.soat = tpl.soat || ['Con đã làm xong bài vào vở.', 'Con đã đọc lại đề và kiểm tra bài làm.', 'Con đã so với cách trình bày mẫu.'];
+    return e;
+  }
+  const EX = (l, src) => { const m = (BT[l.id] || {})[src]; return m && m.length ? m.map(e => fillManual(l, e)) : buildAuto(l, src); };
   const lessonById = id => TL.find(l => l.id === id) || VL.find(l => l.id === id);
   const subjOf = l => l.id[0] === 'T' ? 'toan' : 'tv';
   const idxOf = l => LIST[subjOf(l)].indexOf(l);
