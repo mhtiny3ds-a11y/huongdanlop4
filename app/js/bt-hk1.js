@@ -61,3 +61,62 @@
     [23, 'Tiết 2', 5, 'Tuổi chị Lan: số lẻ bé nhất có hai chữ số khác nhau', 'so', [['Chị Lan (tuổi)', '13']], 'Số lẻ bé nhất có hai chữ số là 11, nhưng 11 có hai chữ số giống nhau.\nSố lẻ tiếp theo là 13 (hai chữ số khác nhau).\nNăm nay chị Lan 13 tuổi.'],
   ]);
 })(window.GV);
+
+/* ===================== BÀI 7–9: GÓC ===================== */
+(function (GV) {
+  const A = GV.HK1_ADD, { ABCD, DS } = GV.HK1_C;
+  const G = ['Góc nhọn', 'Góc vuông', 'Góc tù', 'Góc bẹt'];
+  const DO = 'Đặt tâm thước đo góc trùng đỉnh góc, một cạnh nằm đúng vạch 0. Đọc số ở vạch mà cạnh còn lại đi qua — đọc theo hàng số bắt đầu từ 0 của cạnh thứ nhất.';
+  A('T7', 'sgk', [
+    [24, 'Hoạt động', 1, 'Quan sát thước đo góc, nêu số đo', 've', [['Góc đỉnh O; cạnh OC, OD (độ)', '90'], ['Góc đỉnh O; cạnh OE, OM (độ)', '120'], ['Góc đỉnh O; cạnh ON, OP (độ)', '180']], DO + '\nOC, OD: 90°; OE, OM: 120°; ON, OP: 180°.'],
+    [24, 'Hoạt động', 2, 'Quan sát tranh, nêu số đo các góc', 've', [['Góc đỉnh N (độ)', '60'], ['Góc đỉnh H (độ)', '90'], ['Góc đỉnh C (độ)', '120'], ['Góc đỉnh D (độ)', '60']], 'Số đo đã ghi trên tranh: góc đỉnh N = 60°; góc đỉnh H = 90°; góc đỉnh C = 120°; góc đỉnh D = 60°.'],
+    [25, 'Luyện tập', 1, 'Nêu số đo góc (bảng)', 've', [['Góc đỉnh B (độ)', '60'], ['Góc đỉnh C (độ)', '90'], ['Góc đỉnh D (độ)', '120']], 'Đọc số ghi ở mỗi đỉnh trên hình: B = 60°; C = 90°; D = 120°.'],
+    [25, 'Luyện tập', 2, 'Dùng thước đo góc đỉnh B', 've', null, DO + '\nCon đo rồi nhờ ba mẹ đo lại để so.'],
+    [25, 'Luyện tập', 3, 'Góc tạo bởi hai kim đồng hồ', 've', [['A — 3 giờ (độ)', '90'], ['B — 4 giờ (độ)', '120'], ['C — 6 giờ (độ)', '180'], ['D — 2 giờ (độ)', '60']], 'Mỗi khoảng giữa hai số liền nhau trên mặt đồng hồ là 30°.\n3 giờ: 90°; 4 giờ: 120°; 6 giờ: 180°; 2 giờ: 60°.'],
+  ]);
+  A('T7', 'vbt', [
+    [24, 'Tiết 1', 1, 'Đọc số đo góc trên thước', 've', [['OA, OB (độ)', '70'], ['OC, OD (độ)', '90'], ['OE, OG (độ)', '60', undefined], ['OM, ON (độ)', '180']], DO + '\nOA, OB: 70°; OC, OD: 90°.\nOE, OG: cạnh OG nằm bên TRÁI nên đọc hàng số bắt đầu từ 0 bên trái → 60° (không phải 120°).\nOM, ON: 180°.'],
+    [25, 'Tiết 1', 2, 'Quan sát tranh, nêu số đo; góc bé nhất', 've', null, 'Đọc các số đo được ghi ngay trên tranh, rồi so sánh để tìm góc bé nhất.'],
+    [25, 'Tiết 2', 1, 'Viết số đo góc vào ô trống (hình ABCD)', 've', [['Góc đỉnh A', '120'], ['Góc đỉnh B', '90'], ['Góc đỉnh C', '90'], ['Góc đỉnh D', '60']], 'A = 120°; B = 90°; C = 90°; D = 60°.'],
+    [26, 'Tiết 2', 2, 'Đo các góc của tam giác ABC', 've', null, DO],
+    [26, 'Tiết 2', 3, 'Góc tạo bởi hai kim đồng hồ', 've', [['Đồng hồ A — 3 giờ', '90'], ['Đồng hồ B — 2 giờ', '60'], ['Đồng hồ C — 4 giờ', '120'], ['Đồng hồ D — 6 giờ', '180'], ['b) Góc lớn nhất ở đồng hồ', 'D', ABCD]], 'A: 90°; B: 60°; C: 120°; D: 180°.\nb) Khoanh D.'],
+  ]);
+  A('T8', 'sgk', [
+    [26, 'Hoạt động', 1, 'Tìm góc nhọn, góc tù, góc bẹt', 've', [['Góc đỉnh O; cạnh OM, ON', 'Góc nhọn', G], ['Góc đỉnh B; cạnh BP, BQ', 'Góc tù', G], ['Góc đỉnh C; cạnh CI, CK', 'Góc vuông', G], ['Góc đỉnh E; cạnh EX, EY', 'Góc bẹt', G], ['Góc đỉnh D; cạnh DV, DU', 'Góc nhọn', G], ['Góc đỉnh A; cạnh AG, AH', 'Góc tù', G]], 'Ướm góc vuông của ê-ke vào từng góc.\nGóc nhọn: đỉnh O; đỉnh D. Góc tù: đỉnh B; đỉnh A. Góc bẹt: đỉnh E. (Góc đỉnh C là góc vuông.)'],
+    [27, 'Hoạt động', 2, 'Hai cái kéo: góc tù, góc nhọn', 've', [['Kéo tạo góc tù', 'Kéo màu đỏ', ['Kéo màu xanh', 'Kéo màu đỏ']]], 'Hai lưỡi kéo màu đỏ mở rộng → góc tù. Hai lưỡi kéo màu xanh mở ít → góc nhọn.'],
+    [27, 'Hoạt động', 3, 'Miếng bánh bạn An chọn', 've', [['An chọn miếng', '2', ['1', '2', '3']]], 'Miếng 1 là miếng bé nhất → loại. Miếng 3 có góc ở O là góc bẹt → loại. Vậy An chọn miếng 2.'],
+    [27, 'Luyện tập', 1, 'Tìm góc nhọn, góc tù, góc bẹt', 've', [['Góc đỉnh O; cạnh OC, OD', 'Góc tù', G], ['Góc đỉnh I; cạnh IE, IH', 'Góc nhọn', G], ['Góc đỉnh I; cạnh IP, IR', 'Góc nhọn', G], ['Góc đỉnh O; cạnh OA, OB', 'Góc vuông', G], ['Góc đỉnh I; cạnh IK, IL', 'Góc tù', G], ['Góc đỉnh V; cạnh VU, VX', 'Góc bẹt', G]], 'Góc nhọn: đỉnh I (IE, IH); đỉnh I (IP, IR).\nGóc tù: đỉnh O (OC, OD); đỉnh I (IK, IL).\nGóc bẹt: đỉnh V (VU, VX). (Góc đỉnh O cạnh OA, OB là góc vuông.)'],
+    [28, 'Luyện tập', 2, 'Đường đi của nhện có góc tù', 've', [['a) Đường đi', 'Màu xanh', ['Màu đỏ', 'Màu xanh']]], 'a) Đường màu đỏ chỉ có góc vuông và góc nhọn; đường màu xanh có góc đỉnh O là góc tù → nhện đi đường màu xanh.\nb) Đo góc đỉnh O bằng thước đo góc (con đo, ba mẹ kiểm tra).'],
+    [28, 'Luyện tập', 3, 'Kim đồng hồ: góc nhọn, tù, bẹt, vuông', 've', [['6 giờ', 'Góc bẹt', G], ['2 giờ', 'Góc nhọn', G], ['9 giờ', 'Góc vuông', G], ['4 giờ', 'Góc tù', G]], 'a) 6 giờ: góc bẹt; 2 giờ: góc nhọn; 9 giờ: góc vuông; 4 giờ: góc tù.\nb) Ví dụ: 3 giờ (cũng là góc vuông).'],
+    [28, 'Luyện tập', 4, 'Nan xe con mọt gỗ đang gặm', 've', [['Nan xe', 'B', ['A', 'B']]], 'Nan A tạo với các nan xanh góc nhọn hoặc góc vuông. Nan B tạo với nan xanh phía trên một góc tù → con mọt gặm nan B.'],
+    [29, 'Luyện tập', 1, 'Biểu đồ góc của các chiếc quạt — cột bị nhầm', 've', null, 'Đếm lại từng chiếc quạt: xòe nửa vòng tròn → góc bẹt; xòe ít → góc nhọn; như góc vở → góc vuông; còn lại → góc tù.\nSo số đếm với số chấm của từng cột để tìm cột sai.'],
+    [29, 'Luyện tập', 2, 'Số góc nhọn, vuông, tù trong hình', 've', [['Góc nhọn', '4'], ['Góc vuông', '2'], ['Góc tù', '1']], 'Góc nhọn: đỉnh B, đỉnh C, góc BAH, góc HAC → 4 góc.\nGóc vuông: AHB, AHC → 2 góc.\nGóc tù: góc BAC → 1 góc.'],
+  ]);
+  A('T8', 'vbt', [
+    [27, 'Tiết 1', 1, 'Viết tên loại góc (theo mẫu)', 've', [['Góc đỉnh N (cạnh NB, NT)', 'Góc nhọn', G], ['Góc đỉnh A (cạnh AL, AG)', 'Góc bẹt', G], ['Góc đỉnh L (cạnh LS, LC)', 'Góc tù', G]], 'Dùng ê-ke ướm vào từng góc. Góc đỉnh N: nhọn; góc đỉnh A: bẹt (L, A, G thẳng hàng); góc đỉnh L: tù. Hai góc còn lại con tự ướm ê-ke rồi nhờ ba mẹ kiểm tra.'],
+    [27, 'Tiết 1', 2, 'Mũi tàu góc tù (A), góc nhọn (B)', 've', null, 'Ướm ê-ke vào mũi mỗi con tàu: mũi rộng hơn góc vuông là góc tù → ghi A; mũi hẹp hơn là góc nhọn → ghi B.'],
+    [28, 'Tiết 1', 3, 'Miếng bánh Linh lấy', 've', null, 'Loại miếng lớn nhất (nửa hình tròn) và miếng có góc ở H là góc nhọn. Miếng còn lại là miếng Linh lấy.'],
+    [28, 'Tiết 1', 4, 'Tứ giác có 2 góc nhọn, 2 góc tù / 2 góc vuông', 've', [['Có 2 góc nhọn và 2 góc tù', 'Hình có các đỉnh A, T, H, N', ['Hình có các đỉnh A, T, H, N', 'Hình có các đỉnh S, G, L, D']], ['Có 2 góc vuông', 'Hình có các đỉnh S, G, L, D', ['Hình có các đỉnh A, T, H, N', 'Hình có các đỉnh S, G, L, D']]], 'Tứ giác ATHN có 2 góc nhọn (A, N) và 2 góc tù (T, H).\nTứ giác SGLD có 2 góc vuông (D, L).'],
+    [28, 'Tiết 1', 5, 'Vẽ thêm đoạn thẳng tạo góc nhọn, tù, bẹt', 've', null, 'a) Vẽ XZ hẹp hơn góc vuông. b) Vẽ OA rộng hơn góc vuông. c) Vẽ IH nối dài thẳng hàng với IK (về phía bên kia I).'],
+    [29, 'Tiết 2', 1, 'Góc nhọn, tù, bẹt, vuông trong các góc', 've', [['Góc bẹt là góc đỉnh', 'M', ['O', 'T', 'A', 'S', 'M', 'E']], ['Góc vuông là góc đỉnh', 'A', ['O', 'T', 'A', 'S', 'M', 'E']]], 'Góc bẹt: đỉnh M (C, M, H thẳng hàng). Góc vuông: đỉnh A.\nCác góc còn lại con ướm ê-ke: hẹp hơn → nhọn; rộng hơn → tù.'],
+    [29, 'Tiết 2', 2, 'Số góc nhọn, vuông, tù trong hình (đếm, ghi bảng)', 've', null, 'Đếm từng loại góc ở đỉnh G, mỗi góc tìm được gạch một vạch vào bảng.'],
+    [30, 'Tiết 2', 3, 'Kim đồng hồ tạo góc (theo mẫu)', 've', [['Góc nhọn lúc', '2 giờ', ['2 giờ', '4 giờ', '6 giờ']], ['Góc tù lúc', '4 giờ', ['2 giờ', '4 giờ', '6 giờ']], ['Góc bẹt lúc', '6 giờ', ['2 giờ', '4 giờ', '6 giờ']]], 'Lúc 2 giờ: góc nhọn. Lúc 4 giờ: góc tù. Lúc 6 giờ: góc bẹt.'],
+    [30, 'Tiết 2', 4, 'Miệng hộp đựng dế', 've', null, 'Ướm ê-ke vào 4 góc của từng hình, đếm số góc nhọn, vuông, tù rồi trả lời.'],
+    [31, 'Tiết 2', 5, 'Ngã tư: em út đi đến vương quốc nào', 'chon', [['Đáp án', 'A', ['A', 'B', 'C']]], 'Anh cả đi đường Rồng (xuống dưới). Đường Bếp Sắt tạo với nó góc bẹt; đường Hoa Đỏ tạo góc nhọn. Đường Suối Ếch tạo góc vuông → em út đi Suối Ếch. Khoanh A.'],
+    [31, 'Tiết 3', 1, 'Tìm 1 góc tù, 1 góc nhọn, 1 góc bẹt', 've', null, 'Góc bẹt: tìm ba điểm thẳng hàng. Góc nhọn, góc tù: ướm ê-ke.'],
+    [31, 'Tiết 3', 2, 'Số góc nhọn, vuông, tù của hình', 've', null, 'Đếm từng góc ở mỗi đỉnh, đánh dấu góc đã đếm để không đếm trùng.'],
+    [32, 'Tiết 3', 3, 'Vẽ đoạn thẳng OP, OQ', 've', null, 'a) Vẽ OP nằm ngoài góc AOB, phía trên. b) Vẽ OQ nằm trong góc AOB.'],
+    [32, 'Tiết 3', 4, 'Gấp giấy: góc vuông, góc tù ở các đỉnh', 've', [['Số góc vuông', '3'], ['Số góc tù', '2']], 'Hình ở bước 5 có 5 đỉnh: 2 góc vuông ở đáy, 1 góc vuông ở đỉnh trên, 2 góc tù ở hai bên → 3 góc vuông và 2 góc tù.'],
+    [32, 'Tiết 3', 5, 'Hai bạn đi thẳng ngược chiều: góc gì', 'chon', [['Đáp án', 'D', ABCD]], 'Hai bạn đi ngược hướng nhau trên một đường thẳng → tạo thành góc bẹt. Khoanh D.'],
+  ]);
+  A('T9', 'sgk', [
+    [31, 'Luyện tập', 1, 'Đo rồi nêu số đo các góc', 've', [['Góc đỉnh O (độ)', '90'], ['Góc đỉnh I (độ)', '180'], ['Góc đỉnh E (độ)', '120', undefined], ['Góc đỉnh K (độ)', '60']], DO + '\nO: 90°; I: 180°; E: 120°; K: 60°.'],
+    [31, 'Luyện tập', 2, 'Dùng thước đo các góc S, D, G, L', 've', [['a) Góc đỉnh S (độ)', '90'], ['b) Góc đỉnh D (độ)', '90']], 'a) 90°; b) 90°.\nc), d): con đo bằng thước — góc đỉnh G (GS, GL) và góc đỉnh L (LG, LC) có số đo bằng nhau.'],
+    [31, 'Luyện tập', 3, 'Hình Rô-bốt đã vẽ (60° và 90°)', 'chon', [['Đáp án', 'B', ['A', 'B', 'C']]], 'Hình A: góc MON = 90° (sai). Hình C: góc MON quá nhỏ. Hình B: góc MON = 60°, góc NOP = 90° → chọn B.'],
+    [31, 'Luyện tập', 4, 'Tìm hình ảnh góc nhọn, tù, vuông quanh em', 've', null, 'Ví dụ: góc bàn (vuông), com pa mở hẹp (nhọn), quyển sách mở rộng (tù).'],
+    [32, 'Luyện tập', 1, 'Vẽ góc tù (theo mẫu)', 've', null, 'Dựa vào ô vuông: chọn đỉnh, kẻ hai cạnh tỏa ra rộng hơn góc vuông.'],
+    [32, 'Luyện tập', 2, 'Hình nào có góc 90°', 've', null, 'Ướm góc vuông của ê-ke vào các góc trong từng hình để tìm góc 90°.'],
+    [32, 'Luyện tập', 3, 'Đo các góc đỉnh G', 've', [['b) Cạnh GA, GE (độ)', '90']], 'b) GA thẳng đứng, GE nằm ngang → 90°. a), c): con đo bằng thước đo góc.'],
+    [32, 'Luyện tập', 4, 'Đ, S: góc trong hình lục giác', 've', null, 'Ướm ê-ke vào các góc của hình, tìm xem có góc nhọn, góc tù, góc vuông, góc bẹt không.'],
+  ]);
+})(window.GV);

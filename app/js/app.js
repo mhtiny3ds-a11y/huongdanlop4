@@ -79,6 +79,7 @@
     e.dang = e.dang || tpl.dang; e.nhac = e.nhac || tpl.nhac; e.buoc = e.buoc || tpl.buoc;
     e.nen = e.nen || [...new Set((tpl.nen || []).concat(l.nen || []))].slice(0, 3);
     e.sinh = e.sinh || (l.g || [])[0];
+    if (!e.kt) { e.mauFree = 1; e.mauLabel = 'Gợi ý cách làm'; }
     if (!e.kt && !e.soat) e.soat = tpl.soat || ['Con đã làm xong bài vào vở.', 'Con đã đọc lại đề và kiểm tra bài làm.', 'Con đã so với cách trình bày mẫu.'];
     return e;
   }
