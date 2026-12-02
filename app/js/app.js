@@ -12,9 +12,22 @@
 
   /* ================= LƯU TRỮ ================= */
   const DEF = () => ({ v: 1, name: '', ava: '🐢', pin: null, done: {}, nen: {}, ex: {}, unlock: { toan: 0, tv: 0 }, openAll: false, wrong: [], days: {}, lastDay: null, streak: 0, set: { tts: true, qn: 5, lock: 'chat', hour: 20, wait: 60 }, onboard: false });
-  let S;
-  try { S = Object.assign(DEF(), JSON.parse(localStorage.getItem(KEY) || '{}')); S.set = Object.assign(DEF().set, S.set || {}); } catch (e) { S = DEF(); }
-  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } };
+  /* Nhiều hồ sơ: F (gia đình / nhóm) giữ danh sách các con + mã PIN chung; mỗi con lưu riêng. */
+  const FKEY = 'gocvung4_fam', KK = id => 'gocvung4_kid_' + id;
+  const ld = k => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
+  const st = (k, o) => { try { localStorage.setItem(k, JSON.stringify(o)); } catch (e) { } };
+  const newId = () => 'k' + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+  const normS = o => { const s = Object.assign(DEF(), o || {}); s.set = Object.assign(DEF().set, (o && o.set) || {}); s.unlock = Object.assign({ toan: 0, tv: 0 }, s.unlock || {}); return s; };
+  let F = ld(FKEY);
+  if (!F || !Array.isArray(F.kids)) F = { v: 2, pin: null, kids: [], cur: null };
+  { const old = ld(KEY); // chuyển dữ liệu bản cũ (1 con) sang một hồ sơ
+    if (old && old.onboard) { const id = newId(); if (!F.pin) F.pin = old.pin || null; F.kids.push({ id, name: old.name || 'Con', ava: old.ava || '🐢' }); F.cur = id; st(KK(id), old); st(KEY + '_cu', old); localStorage.removeItem(KEY); }
+    st(FKEY, F); }
+  const saveF = () => st(FKEY, F);
+  let S = normS({});
+  function loadKid(id) { S = normS(ld(KK(id))); S.pin = F.pin; F.cur = id; saveF(); }
+  const save = () => { if (!F.cur) return; S.pin = F.pin; st(KK(F.cur), S); const k = F.kids.find(x => x.id === F.cur); if (k && (k.name !== S.name || k.ava !== S.ava)) { k.name = S.name; k.ava = S.ava; saveF(); } };
+  if (F.cur && F.kids.some(k => k.id === F.cur)) loadKid(F.cur); else F.cur = null;
 
   /* ================= DANH SÁCH BÀI ================= */
   const TL = GV.TOAN.L, VL = GV.TV.L;
@@ -137,7 +150,7 @@
   const parentOpen = () => Date.now() < parentUntil;
   function askPin(reason) {
     return new Promise(res => {
-      if (!S.pin) { res(true); return; }
+      if (!F.pin) { res(true); return; }
       if (parentOpen()) { res(true); return; }
       let v = ''; let fails = 0;
       const sc = sheet(`<div class="lockpad"><div class="mascot-ic">🔐</div><h2 class="h3" style="text-align:center">Ba mẹ nhập mã PIN</h2>
@@ -149,7 +162,7 @@
         sc.querySelectorAll('.pad button').forEach(b => b.addEventListener('click', () => {
           const k = b.dataset.k; if (k === '⌫') v = v.slice(0, -1); else if (v.length < 4) v += k; dots();
           if (v.length === 4) {
-            if (v === S.pin) { parentUntil = Date.now() + 10 * 60 * 1000; closeSheet(); res(true); }
+            if (v === F.pin) { parentUntil = Date.now() + 10 * 60 * 1000; closeSheet(); res(true); }
             else { fails++; const pd = sc.querySelector('#pd'); pd.classList.add('bad'); setTimeout(() => { pd.classList.remove('bad'); v = ''; dots(); }, 400); if (fails >= 5) { closeSheet(); toast('Sai nhiều lần, thử lại sau nhé.'); res(false); } }
           }
         }));
@@ -164,11 +177,13 @@
   let filter = { toan: { tap: 1, q: '' }, tv: { tap: 1, q: '' }, goc: { mon: 'toan' } };
   function go(v) { view = v; closeSheet(); try { speechSynthesis.cancel(); } catch (e) { } render(); window.scrollTo(0, 0); }
   function render() {
-    if (!S.onboard) return renderOnboard();
+    if (!F.cur || !S.onboard) return ob.on ? renderOnboard() : renderLogin();
     if (view.player) return; // trình phát tự vẽ
     const tabs = { home: renderHome, toan: () => renderSubject('toan'), tv: () => renderSubject('tv'), goc: renderGoc, phu: renderParent };
     $app.className = ''; (tabs[view.tab] || renderHome)(); renderTabbar();
+    on('#lo', 'click', logout);
   }
+  function logout() { try { speechSynthesis.cancel(); } catch (e) { } save(); F.cur = null; saveF(); S = normS({}); P = null; parentUntil = 0; ptab = 'tong'; view = { tab: 'home' }; closeSheet(); render(); window.scrollTo(0, 0); }
   function renderTabbar() {
     let tb = document.querySelector('.tabbar'); if (!tb) { tb = document.createElement('nav'); tb.className = 'tabbar'; document.body.appendChild(tb); }
     const T = [['home', '🏠', 'Hôm nay'], ['toan', '🔢', 'Toán'], ['tv', '📖', 'Tiếng Việt'], ['goc', '🌱', 'Gốc'], ['phu', '👪', 'Ba mẹ']];
@@ -180,11 +195,41 @@
   function topbar() {
     const p = plant();
     return `<div class="topbar"><div class="ava sm" style="--ac:var(--jade-soft)">${esc(S.ava)}</div><div class="who"><span class="mini">Chào con</span><b>${esc(S.name || 'bạn nhỏ')}</b></div>
-      <span class="statpill" title="Chuỗi ngày học">🔥 ${S.streak || 0}</span><span class="statpill" title="${p[1]}">${p[0]} ${totalStars()}</span></div>`;
+      <span class="statpill" title="Chuỗi ngày học">🔥 ${S.streak || 0}</span><span class="statpill" title="${p[1]}">${p[0]} ${totalStars()}</span><button class="logout" id="lo" title="Đăng xuất, về màn hình chọn bạn" aria-label="Đăng xuất">🚪<span>Thoát</span></button></div>`;
+  }
+
+  /* ================= ĐĂNG NHẬP: CHỌN BẠN NHỎ + HƯỚNG DẪN ================= */
+  const GUIDE = [
+    ['👤', 'Tạo hồ sơ cho con', 'Bấm <b>Thêm bạn nhỏ</b>, nhập tên, chọn hình. Lần đầu, ba mẹ (hoặc thầy cô) đặt <b>mã PIN 4 số</b> — cả nhà / cả nhóm dùng chung một mã.'],
+    ['📚', 'Chọn bài đang học trên lớp', 'Các bài từ đầu đến bài đó được mở sẵn. Bài sau mở dần khi con học xong, hoặc ba mẹ mở thêm.'],
+    ['🏠', 'Mỗi ngày 10–15 phút', 'Vào tab <b>Hôm nay</b>: làm <b>Ôn gốc 3 phút</b> (kiến thức lớp 1, 2, 3), rồi học tiếp bài đang dở.'],
+    ['✏️', 'Làm bài SGK, VBT', 'Mở bài → chọn <b>SGK</b> hoặc <b>Vở bài tập</b> → chọn bài theo trang. Con đọc đề trong sách giấy, viết vào vở; ứng dụng chỉ gợi ý.'],
+    ['🪜', 'Thang gợi ý 4 bậc', '<b>Bậc 1</b> nhớ lại kiến thức · <b>Bậc 2</b> các bước làm · <b>Bậc 3</b> tự kiểm tra kết quả · <b>Bậc 4</b> xem đáp số (cần ba mẹ nhập PIN).'],
+    ['🌱', 'Tab Gốc', 'Ôn lại kiến thức lớp dưới mà con còn hổng. Ứng dụng tự nhắc lại theo lịch ngắt quãng.'],
+    ['👪', 'Tab Ba mẹ (cần PIN)', 'Xem tiến độ từng con, mở khóa bài, chọn mức khóa đáp số, xem đáp án để chấm vở, sao lưu dữ liệu.'],
+    ['🚪', 'Nhiều con / nhóm học', 'Mỗi bạn một hồ sơ riêng. Học xong, bấm <b>Thoát</b> ở góc trên để về màn hình này cho bạn khác vào học.'],
+    ['💾', 'Dữ liệu', 'Lưu ngay trên máy này, không gửi đi đâu. Nên tải <b>file sao lưu</b> trong Ba mẹ → Cài đặt định kỳ.'],
+  ];
+  const guideHtml = open => `<details class="card guide" ${open ? 'open' : ''}><summary><b class="h3">📘 Hướng dẫn sử dụng</b><span class="muted tiny">Ba mẹ, thầy cô đọc 1 phút</span></summary>
+    <ol class="glist">${GUIDE.map(g => `<li><span class="gi">${g[0]}</span><span><b>${g[1]}</b><br><span class="tiny">${g[2]}</span></span></li>`).join('')}</ol></details>`;
+  function kidStat(id) { const d = ld(KK(id)) || {}; const done = d.done || {}; const n = s => LIST[s].filter(l => done[l.id]).length; return { t: n('toan'), v: n('tv'), streak: d.streak || 0, last: d.lastDay || '' }; }
+  function renderLogin() {
+    hideTabbar(); $app.className = 'bare';
+    const kids = F.kids;
+    $app.innerHTML = `<div class="hero"><div class="mascot-ic lg bob">🐢</div><div class="brand">Gốc <b>Vững</b> 4</div>
+      <p class="muted" style="font-weight:700">Toán & Tiếng Việt lớp 4 — học chậm mà chắc, từ gốc lớp 1, 2, 3.</p></div>
+      ${kids.length ? `<div class="card stack"><b class="h3">Ai đang học hôm nay?</b><div class="kidgrid">${kids.map(k => { const t = kidStat(k.id); return `<button class="kidbtn" data-kid="${k.id}"><span class="ava">${esc(k.ava)}</span><b>${esc(k.name)}</b><span class="tiny muted">🔥 ${t.streak} · ${t.t + t.v} bài</span></button>`; }).join('')}
+        <button class="kidbtn add" id="add"><span class="ava">＋</span><b>Thêm bạn nhỏ</b><span class="tiny muted">${F.pin ? 'cần mã PIN' : '&nbsp;'}</span></button></div></div>`
+        : `<div class="card stack"><div class="say"><div class="mascot-ic">🐢</div><div class="bubble">Chào con! Mình là bạn Rùa. Mỗi ngày mình học một chút thôi, chậm mà chắc nhé!</div></div>
+        <button class="btn block jade" id="add">Bắt đầu — tạo hồ sơ cho con</button><p class="tiny muted">Nhà có nhiều con, hoặc thầy cô dạy nhóm: tạo lần lượt từng hồ sơ.</p></div>`}
+      ${guideHtml(!kids.length)}
+      <p class="tiny muted" style="text-align:center">Ứng dụng độc lập, không phải sản phẩm của NXB Giáo dục Việt Nam. Con học kèm SGK, VBT giấy.</p>`;
+    on('[data-kid]', 'click', (e, b) => { loadKid(b.dataset.kid); view = { tab: 'home' }; render(); window.scrollTo(0, 0); });
+    on('#add', 'click', async () => { if (kids.length && !(await askPin('Thêm hồ sơ cho một bạn nhỏ mới.'))) return; ob = { on: true, step: 0, name: '', ava: '🐢', pin1: '' }; renderOnboard(); window.scrollTo(0, 0); });
   }
 
   /* ================= LÀM QUEN (lần đầu) ================= */
-  let ob = { step: 0, name: '', ava: '🐢', pin1: '' };
+  let ob = { on: false, step: 0, name: '', ava: '🐢', pin1: '' };
   function renderOnboard() {
     hideTabbar(); $app.className = 'bare';
     if (ob.step === 0) {
@@ -193,16 +238,17 @@
         <div class="card stack"><div class="say"><div class="mascot-ic">🐢</div><div class="bubble">Chào con! Mình là bạn Rùa. Mỗi ngày mình học một chút thôi, chậm mà chắc nhé!</div></div>
         <div class="field"><label for="nm">Tên của con</label><input class="input" id="nm" maxlength="20" placeholder="Ví dụ: Bin" value="${esc(ob.name)}"></div>
         <div class="field"><label>Chọn hình đại diện</label><div class="avpick">${['🐢', '🦊', '🐼', '🐯', '🐰', '🦁', '🐸', '🐧', '🦄', '🐶', '🐱', '🐻'].map(a => `<button data-a="${a}" class="${ob.ava === a ? 'on' : ''}">${a}</button>`).join('')}</div></div>
-        <button class="btn block jade" id="nx">Tiếp tục</button></div>
+        <button class="btn block jade" id="nx">Tiếp tục</button><button class="btn block ghost sm" id="ob0">← Quay lại</button></div>
         <p class="tiny muted" style="text-align:center">Ứng dụng độc lập, không phải sản phẩm của NXB Giáo dục Việt Nam. Con học kèm SGK, VBT giấy.</p>`;
       on('.avpick button', 'click', (e, b) => { ob.ava = b.dataset.a; ob.name = document.getElementById('nm').value; renderOnboard(); });
-      on('#nx', 'click', () => { ob.name = document.getElementById('nm').value.trim(); if (!ob.name) { toast('Con nhập tên nhé!'); return; } ob.step = 1; renderOnboard(); });
+      on('#nx', 'click', () => { ob.name = document.getElementById('nm').value.trim(); if (!ob.name) { toast('Con nhập tên nhé!'); return; } if (F.kids.some(k => k.name.toLowerCase() === ob.name.toLowerCase())) { toast('Đã có bạn tên này, thêm họ hoặc số để phân biệt nhé.'); return; } ob.step = F.pin ? 3 : 1; renderOnboard(); });
+      on('#ob0', 'click', () => { ob = { on: false, step: 0, name: '', ava: '🐢', pin1: '' }; render(); });
       return;
     }
     if (ob.step === 1 || ob.step === 2) {
       const again = ob.step === 2; let v = '';
       $app.innerHTML = `<div class="hero"><div class="mascot-ic lg">🔐</div><h1 class="h2">${again ? 'Ba mẹ nhập lại mã PIN' : 'Ba mẹ đặt mã PIN'}</h1>
-        <p class="muted" style="font-weight:700">Mã 4 số để mở khóa bài học và đáp số. Con không biết mã này.</p></div>
+        <p class="muted" style="font-weight:700">Mã 4 số để mở khóa bài học và đáp số. Con không biết mã này. Cả nhà (hoặc cả nhóm) dùng chung một mã.</p></div>
         <div class="dots" id="pd"><i></i><i></i><i></i><i></i></div>
         <div class="pad">${[1, 2, 3, 4, 5, 6, 7, 8, 9, '', 0, '⌫'].map(k => `<button data-k="${k}" ${k === '' ? 'style="visibility:hidden"' : ''}>${k}</button>`).join('')}</div>
         <button class="btn ghost sm" id="bk" style="align-self:center">Quay lại</button>`;
@@ -226,7 +272,10 @@
       <div class="field"><label>📖 Tiếng Việt 4</label><select class="sel" id="uv">${opt('tv', 0)}</select></div>
       <button class="btn block jade" id="ok">Bắt đầu học 🚀</button></div>`;
     on('#ok', 'click', () => {
-      S.name = ob.name; S.ava = ob.ava; S.pin = ob.pin1; S.unlock.toan = +document.getElementById('ut').value; S.unlock.tv = +document.getElementById('uv').value; S.onboard = true; save(); go({ tab: 'home' });
+      const id = newId(); if (!F.pin) F.pin = ob.pin1;
+      F.kids.push({ id, name: ob.name, ava: ob.ava }); F.cur = id; saveF();
+      S = normS({ name: ob.name, ava: ob.ava, unlock: { toan: +document.getElementById('ut').value, tv: +document.getElementById('uv').value }, onboard: true }); save();
+      ob = { on: false, step: 0, name: '', ava: '🐢', pin1: '' }; go({ tab: 'home' });
     });
   }
 
@@ -274,7 +323,7 @@
       });
     }
     $app.innerHTML = `${topbar()}
-      <div class="world" style="--c:${color}"><div style="font-size:44px">${s === 'toan' ? '🔢' : '📖'}</div><div style="flex:1;position:relative;z-index:1"><div class="t">${s === 'toan' ? 'Toán 4' : 'Tiếng Việt 4'}</div><div class="s">Kết nối tri thức với cuộc sống · ${doneN}/${L.length} bài</div><div class="bar"><i style="width:${Math.round(doneN / L.length * 100)}%"></i></div></div></div>
+      <div class="world" style="--c:${color}"><div style="font-size:44px">${s === 'toan' ? '🔢' : '📖'}</div><div style="flex:1;position:relative;z-index:1"><div class="t">${s === 'toan' ? 'Toán 4' : 'Tiếng Việt 4'}</div><div class="s">Kết nối tri thức với cuộc sống · ${doneN}/${L.length}&nbsp;bài</div><div class="bar"><i style="width:${Math.round(doneN / L.length * 100)}%"></i></div></div></div>
       <div class="search"><input class="input" id="q" placeholder="Tìm bài: gõ số bài hoặc tên bài" value="${esc(F.q)}"></div>
       ${F.q.trim() ? '' : `<div class="chips">${[1, 2].map(t => `<button class="chip ${F.tap === t ? 'on' : ''}" data-tap="${t}" style="--c:${color}">Tập ${t}</button>`).join('')}</div>`}
       <div class="stack">${body}</div>`;
@@ -290,7 +339,7 @@
     const title = subjOf(l) === 'toan' ? l.t : l.doc;
     return `<button class="node ${u ? '' : 'locked'} ${cur ? 'current' : ''} ${l.on || l.ltc ? 'review' : ''}" style="--c:${c.c};--x:${x}" data-l="${l.id}">
       <span class="disc">${l.on ? '🏁' : `<span class="n">${l.n}</span>`}${cur ? '<span class="here">Học tiếp</span>' : ''}${u ? '' : '<span class="lock">🔒</span>'}${manual ? '<span class="unl">🔓</span>' : ''}</span>
-      <span class="lbl">${esc(label)}<small>${esc(title)}</small></span><span class="st">${starsOf(l)}</span></button>`;
+      <span class="lbl">${esc(label)}<small>${esc(title).replace(/(\d) (?=\d{3})/g, '$1\u00a0')}</small></span><span class="st">${starsOf(l)}</span></button>`;
   }
   function lessonRow(l) { return `<button class="lessonrow" data-l="${l.id}"><span class="ic">${isUnlocked(l) ? (S.done[l.id] ? '✅' : '📘') : '🔒'}</span><span class="tx"><span class="mini">${subjOf(l) === 'toan' ? 'Toán' : 'Tiếng Việt'} · Tập ${l.tap}</span><b>${esc(lessonName(l))}</b><span class="st" style="color:var(--gold)">${starsOf(l)}</span></span><span>›</span></button>`; }
 
@@ -565,7 +614,7 @@
   /* ================= BA MẸ ================= */
   let ptab = 'tong';
   async function renderParent() {
-    if (S.pin && !parentOpen()) {
+    if (F.pin && !parentOpen()) {
       $app.innerHTML = `${topbar()}<div class="hero"><div class="mascot-ic lg">👪</div><h1 class="h2">Khu vực ba mẹ</h1><p class="muted" style="font-weight:700">Xem tiến độ, mở khóa bài, cài đặt đáp số.</p><button class="btn jade" id="op">Nhập mã PIN</button></div>`;
       on('#op', 'click', async () => { if (await askPin('Vào khu vực ba mẹ.')) renderParent(); });
       return;
@@ -575,7 +624,8 @@
     const exs = Object.entries(S.ex); const seenN = exs.filter(([, r]) => r.seen).length, okN = exs.filter(([, r]) => r.ok).length, goldN = exs.filter(([, r]) => r.gold).length;
     const weakNen = Object.entries(S.nen).filter(([, r]) => r.n >= 2 && r.box <= 1).map(([id]) => GV.NEN_BY[id]).filter(Boolean);
     let body = '';
-    if (ptab === 'tong') body = `<div class="card kid"><div class="row"><div class="ava">${esc(S.ava)}</div><div style="flex:1"><b class="h3">${esc(S.name)}</b><p class="muted tiny">🔥 ${S.streak} ngày liên tiếp · ⭐ ${totalStars()}</p></div></div>
+    const grp = F.kids.length > 1 ? `<div class="card"><b class="h3">👨‍👩‍👧‍👦 Cả nhà / cả nhóm</b><div class="tbl"><div class="tr th"><span>Bạn</span><span>Toán</span><span>TV</span><span>🔥</span><span>Gần nhất</span></div>${F.kids.map(k => { const t = kidStat(k.id); return `<div class="tr"><span>${esc(k.ava)} ${esc(k.name)}</span><span>${t.t}</span><span>${t.v}</span><span>${t.streak}</span><span>${t.last ? t.last.slice(8) + '/' + t.last.slice(5, 7) : '—'}</span></div>`; }).join('')}</div></div>` : '';
+    if (ptab === 'tong') body = grp + `<div class="card kid"><div class="row"><div class="ava">${esc(S.ava)}</div><div style="flex:1"><b class="h3">${esc(S.name)}</b><p class="muted tiny">🔥 ${S.streak} ngày liên tiếp · ⭐ ${totalStars()}</p></div></div>
         <div class="kv"><div><b>${dn('toan')}/${TL.length}</b><span>bài Toán</span></div><div><b>${dn('tv')}/${VL.length}</b><span>bài Tiếng Việt</span></div><div><b>${Object.values(S.nen).filter(r => r.box >= 3).length}/${GV.NEN.length}</b><span>gốc đã vững</span></div></div>
         <div class="kv"><div><b>${okN}</b><span>bài SGK/VBT tự làm đúng</span></div><div><b>${goldN}</b><span>đúng không cần gợi ý</span></div><div><b>${seenN}</b><span>lần mở đáp số</span></div></div>
         <div><div class="eyebrow">Số phút học 7 ngày qua</div><div class="bars">${days.map(([d, m]) => `<div class="b ${d === today() ? 'today' : ''}"><i style="height:${Math.round(m / mx * 100)}%"></i><span>${d.slice(8)}</span></div>`).join('')}</div></div></div>
@@ -594,10 +644,13 @@
         <div class="row between"><span style="font-weight:800">Đọc to câu hỏi</span><button class="switch ${S.set.tts ? 'on' : ''}" id="tts"></button></div>
         <div class="row between"><span style="font-weight:800">Số câu "Thử sức" mỗi bài</span><select class="sel" id="qn" style="flex:none;width:110px">${[3, 5, 8].map(n => `<option ${S.set.qn === n ? 'selected' : ''}>${n}</option>`).join('')}</select></div>
         <div class="field"><label>Tên của con</label><input class="input" id="nm" value="${esc(S.name)}"></div>
-        <button class="btn sm ghost" id="pinc">Đổi mã PIN</button></div>
+        <button class="btn sm ghost" id="pinc">Đổi mã PIN (chung cho cả nhà)</button></div>
+        <div class="card stack"><b class="h3">👨‍👩‍👧‍👦 Các hồ sơ (${F.kids.length})</b><p class="muted tiny">Mỗi con / mỗi học sinh một hồ sơ, tiến độ riêng.</p>
+        ${F.kids.map(k => `<div class="row between kidrow"><span><span class="ava sm" style="display:inline-grid">${esc(k.ava)}</span> <b>${esc(k.name)}</b>${k.id === F.cur ? ' <span class="pill jade">đang dùng</span>' : ''}</span><button class="btn sm ghost" data-del="${k.id}" style="color:var(--wrong)">Xóa</button></div>`).join('')}
+        <button class="btn sm jade" id="addk">＋ Thêm bạn nhỏ</button></div>
         <div class="card stack"><b class="h3">Sao lưu</b><p class="muted tiny">Dữ liệu chỉ lưu trong trình duyệt của máy này. Nên tải file sao lưu định kỳ.</p>
-        <div class="row wrap"><button class="btn sm ghost" id="bk1">⬇️ Tải file sao lưu</button><label class="btn sm ghost">⬆️ Khôi phục<input type="file" id="bk2" accept=".json" hidden></label></div>
-        <button class="btn sm ghost" id="rs" style="color:var(--wrong)">Xóa toàn bộ dữ liệu</button></div>`;
+        <p class="muted tiny">File sao lưu gồm tất cả các hồ sơ.</p><div class="row wrap"><button class="btn sm ghost" id="bk1">⬇️ Tải file sao lưu</button><label class="btn sm ghost">⬆️ Khôi phục<input type="file" id="bk2" accept=".json" hidden></label></div>
+        <button class="btn sm ghost" id="rs" style="color:var(--wrong)">Xóa toàn bộ dữ liệu (tất cả các con)</button></div>`;
     if (ptab === 'hd') body = `<div class="card tipcard"><b class="h3">💛 Đồng hành cùng con "mất gốc"</b>
         <p>1. <b>Ngắn mà đều:</b> 10–15 phút mỗi ngày tốt hơn 2 tiếng cuối tuần. Đừng ép con làm thêm khi con đã mệt.</p>
         <p>2. <b>Về gốc trước:</b> mỗi bài đều bắt đầu bằng "Nhớ lại gốc". Nếu con vẫn sai, ba mẹ cho con ôn mục đó trong tab 🌱 Gốc vài ngày.</p>
@@ -620,10 +673,14 @@
     on('#tts', 'click', () => { S.set.tts = !S.set.tts; save(); renderParent(); });
     on('#qn', 'change', (e, el) => { S.set.qn = +el.value; save(); });
     on('#nm', 'change', (e, el) => { S.name = el.value.trim() || S.name; save(); });
-    on('#pinc', 'click', () => { const a = prompt('Nhập mã PIN mới (4 số):'); if (a && /^\d{4}$/.test(a)) { S.pin = a; save(); toast('Đã đổi mã PIN'); } else if (a) toast('Mã PIN phải gồm 4 chữ số.'); });
-    on('#bk1', 'click', () => { const b = new Blob([JSON.stringify(S)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'gocvung4-' + today() + '.json'; a.click(); });
-    on('#bk2', 'change', (e, el) => { const f = el.files[0]; if (!f) return; f.text().then(t => { try { const o = JSON.parse(t); if (!o.v) throw 0; S = Object.assign(DEF(), o); save(); toast('Đã khôi phục!'); render(); } catch (x) { toast('File không hợp lệ.'); } }); });
-    on('#rs', 'click', () => { if (confirm('Xóa toàn bộ tiến độ học của con? Không hoàn tác được.')) { localStorage.removeItem(KEY); location.reload(); } });
+    on('#pinc', 'click', () => { const a = prompt('Nhập mã PIN mới (4 số):'); if (a && /^\d{4}$/.test(a)) { F.pin = a; saveF(); save(); toast('Đã đổi mã PIN'); } else if (a) toast('Mã PIN phải gồm 4 chữ số.'); });
+    on('#addk', 'click', () => { logout(); ob = { on: true, step: 0, name: '', ava: '🐢', pin1: '' }; parentUntil = Date.now() + 60000; renderOnboard(); });
+    on('[data-del]', 'click', (e, b) => { const k = F.kids.find(x => x.id === b.dataset.del); if (!k || !confirm('Xóa hồ sơ và toàn bộ tiến độ của ' + k.name + '? Không hoàn tác được.')) return; localStorage.removeItem(KK(k.id)); F.kids = F.kids.filter(x => x !== k); if (F.cur === k.id) { saveF(); logout(); return; } saveF(); toast('Đã xóa hồ sơ ' + k.name); renderParent(); });
+    on('#bk1', 'click', () => { save(); const all = { v: 2, fam: F, kids: {} }; F.kids.forEach(k => { all.kids[k.id] = ld(KK(k.id)); }); const b = new Blob([JSON.stringify(all)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'gocvung4-' + today() + '.json'; a.click(); });
+    on('#bk2', 'change', (e, el) => { const f = el.files[0]; if (!f) return; f.text().then(t => { try { const o = JSON.parse(t); if (!o.v) throw 0;
+      if (o.fam && o.kids) { if (!confirm('Khôi phục sẽ thay toàn bộ hồ sơ hiện có bằng dữ liệu trong file. Tiếp tục?')) return; F.kids.forEach(k => localStorage.removeItem(KK(k.id))); F = Object.assign({ v: 2, pin: null, kids: [], cur: null }, o.fam); Object.entries(o.kids).forEach(([id, d]) => d && st(KK(id), d)); F.cur = null; saveF(); toast('Đã khôi phục ' + F.kids.length + ' hồ sơ!'); logout(); }
+      else { save(); const id = newId(); F.kids.push({ id, name: o.name || 'Con', ava: o.ava || '🐢' }); st(KK(id), Object.assign(o, { onboard: true })); saveF(); toast('Đã thêm hồ sơ ' + (o.name || 'Con') + ' từ file.'); renderParent(); } } catch (x) { toast('File không hợp lệ.'); } }); });
+    on('#rs', 'click', () => { if (confirm('Xóa toàn bộ hồ sơ và tiến độ của TẤT CẢ các con? Không hoàn tác được.')) { F.kids.forEach(k => localStorage.removeItem(KK(k.id))); localStorage.removeItem(FKEY); localStorage.removeItem(KEY); location.reload(); } });
   }
 
   /* ================= KHỞI ĐỘNG ================= */

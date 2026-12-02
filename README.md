@@ -31,6 +31,15 @@ Con làm bài ra vở trước. Bí chỗ nào thì mở gợi ý theo từng b�
 
 Xem đáp số xong, con làm một **bài sinh đôi** (cùng dạng, khác số). Bài đó được đưa vào **Sổ cần ôn**. Tự làm đúng ngay, không cần gợi ý, thì được thêm ⭐ vàng.
 
+## Nhiều con, nhóm học
+
+- Màn hình mở đầu là **"Ai đang học hôm nay?"**: mỗi con (hoặc mỗi học sinh trong nhóm) có một hồ sơ, tiến độ riêng. Cả nhà / cả nhóm dùng chung **một mã PIN**.
+- Học xong, con bấm **🚪 Thoát** ở góc trên để về màn hình chọn bạn.
+- Thêm hồ sơ: bấm **＋ Thêm bạn nhỏ** (cần PIN). Xóa hồ sơ trong **👪 Ba mẹ → Cài đặt**.
+- **👪 Ba mẹ → Tổng quan** có bảng "Cả nhà / cả nhóm": số bài Toán, Tiếng Việt đã học, chuỗi ngày, ngày học gần nhất của từng bạn.
+- Màn hình mở đầu có sẵn **📘 Hướng dẫn sử dụng** cho ba mẹ, thầy cô.
+- Dữ liệu bản cũ (một con) được tự chuyển thành hồ sơ đầu tiên.
+
 ## Ba mẹ mở khóa bài
 
 - Lần đầu dùng, ba mẹ đặt mã PIN và chọn **bài con đang học trên lớp**. Các bài từ đầu đến bài đó được mở sẵn.
@@ -45,14 +54,14 @@ Xem đáp số xong, con làm một **bài sinh đôi** (cùng dạng, khác s�
 | "Học hiểu bài" và câu luyện tập tự sinh cho mọi bài | ✅ Đủ |
 | **Chỉ mục từng bài tập** SGK, VBT Toán và Tiếng Việt (trang, số bài, phần, dạng bài, gợi ý bậc 1–2–3) | ✅ Khoảng 2 000 bài tập, lập tự động từ trang sách |
 | Đáp số tự tính cho phép tính (đặt tính, tính nhẩm, biểu thức, tính thuận tiện) | ✅ Khoảng 220 phép tính, chỉ lấy khi hai lần nhận dạng ở hai độ phân giải cho cùng kết quả |
-| Hướng dẫn soạn tay, có đáp số và cách trình bày cho cả bài toán có lời văn | ✅ **Toán học kì 1 (Bài 1–37): SGK và VBT**; **Tiếng Việt học kì 1 (Bài 1–32, ôn tập giữa kì và cuối kì): SGK và VBT**. Bài hình học (vẽ, đo góc, đường thẳng) chỉ có cách làm, không có ô tự kiểm tra |
-| Học kì 2 (Toán Bài 38–73, Tiếng Việt tập 2) | ⏳ Đang có chỉ mục tự động, "cách trình bày mẫu" và bảng tự soát; soạn tay dần |
+| Hướng dẫn soạn tay, có đáp số và cách trình bày cho cả bài toán có lời văn | ✅ **Toán cả năm (Bài 1–73): SGK và VBT**; **Tiếng Việt cả năm (tập 1 Bài 1–32, tập 2 Bài 1–30, ôn tập giữa kì và cuối kì): SGK và VBT** |
+| Phần chỉ có cách làm (không có ô tự kiểm tra) | Bài vẽ hình, đo góc, đọc biểu đồ và các câu trả lời mở (nói, viết đoạn văn) |
 
 Lưu ý: chỉ mục được lập tự động bằng nhận dạng chữ, nên đôi chỗ số bài hoặc vài chữ gợi nhớ có thể lệch so với sách. Con luôn đối chiếu với trang sách giấy. Ứng dụng có ghi chú: nếu số trong sách khác số Rùa đưa ra thì con báo ba mẹ.
 
 ## Dữ liệu
 
-- Tiến độ được lưu trong **trình duyệt của máy** (localStorage), không gửi đi đâu. Nên vào **Ba mẹ → Cài đặt → Tải file sao lưu** định kỳ.
+- Tiến độ được lưu trong **trình duyệt của máy** (localStorage), không gửi đi đâu. Nên vào **Ba mẹ → Cài đặt → Tải file sao lưu** định kỳ (file gồm tất cả các hồ sơ; khôi phục được cả file sao lưu bản cũ một con).
 - Cài lên điện thoại: mở link, chọn **Thêm vào màn hình chính**. App vẫn chạy khi không có mạng.
 
 ## Cấu trúc
@@ -68,6 +77,8 @@ app/js/bt-toan.js       hướng dẫn từng bài tập SGK/VBT Toán (thang 4 
 app/js/bt-tv.js         hướng dẫn từng câu SGK Tiếng Việt
 app/js/bt-hk1.js        hướng dẫn soạn tay Toán HK1 (Bài 7–37 SGK, Bài 3–37 VBT)
 app/js/bt-tvhk1.js      hướng dẫn soạn tay Tiếng Việt HK1 (SGK + VBT, gợi ý trả lời có khoá PIN)
+app/js/bt-hk2.js        hướng dẫn soạn tay Toán HK2 (Bài 38–73 SGK, VBT)
+app/js/bt-tvhk2.js      hướng dẫn soạn tay Tiếng Việt HK2 (tập 2, SGK + VBT)
 app/js/bt-auto.js       chỉ mục tự động mọi bài tập SGK/VBT (trang, số bài, dạng, phép tính tự kiểm tra)
 app/js/app.js           màn hình, trình học, thang gợi ý, ôn ngắt quãng, khu vực ba mẹ
 app/sw.js, manifest chạy khi mất mạng, cài lên màn hình chính

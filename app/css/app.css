@@ -132,13 +132,13 @@ p{margin:0}
 .world .s{font-weight:700;opacity:.92;font-size:14px}
 .world .bar{height:10px;border-radius:10px;background:rgba(255,255,255,.3);overflow:hidden;margin-top:8px}
 .world .bar i{display:block;height:100%;background:#fff;border-radius:10px}
-.gradebar{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.gradebar{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;flex-wrap:nowrap;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}
 .gradebar .chip{flex:none}
 .path{display:flex;flex-direction:column;align-items:center;gap:20px;padding:14px 0 10px}
 .book{align-self:stretch;display:flex;align-items:center;gap:10px;margin:8px 0 2px}
 .book::before,.book::after{content:"";flex:1;height:2px;background:var(--line)}
 .book span{font-family:var(--f-display);font-weight:800;color:var(--ink-3);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
-.node{display:flex;flex-direction:column;align-items:center;gap:4px;transform:translateX(calc(var(--x,0) * 1px));width:150px}
+.node{display:flex;flex-direction:column;align-items:center;gap:12px;transform:translateX(calc(var(--x,0) * 1px));width:150px}
 .node .disc{width:78px;height:78px;border-radius:50%;display:grid;place-items:center;font-size:34px;background:var(--c);box-shadow:0 6px 0 color-mix(in srgb,var(--c) 62%,#000);position:relative;transition:transform .1s}
 .node:active .disc{transform:translateY(4px);box-shadow:0 2px 0 color-mix(in srgb,var(--c) 62%,#000)}
 .node.review .disc{border-radius:24px;background:var(--gold);box-shadow:0 6px 0 color-mix(in srgb,var(--gold) 60%,#000)}
@@ -340,3 +340,28 @@ p{margin:0}
 .badge-src{font-size:11px;font-weight:800;color:var(--jade);background:var(--jade-soft);border-radius:6px;padding:1px 6px;margin-left:4px;vertical-align:middle}
 
 .path{padding-top:34px}
+/* Đăng xuất, chọn bạn nhỏ, hướng dẫn sử dụng, bảng cả nhóm */
+.logout{display:inline-flex;flex-direction:column;align-items:center;gap:0;padding:3px 8px;border-radius:14px;background:var(--surface);border:2px solid var(--line);color:var(--ink-2);font:800 11px/1.1 var(--f-body);cursor:pointer;flex:none}
+.logout span{font-size:11px}
+.logout:active{transform:translateY(1px)}
+.kidgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:10px}
+.kidbtn{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 6px;border-radius:var(--r-md);background:var(--surface-2);border:2px solid var(--line);color:var(--ink);font-family:var(--f-body);cursor:pointer;min-width:0}
+.kidbtn b{font-family:var(--f-display);font-size:17px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kidbtn .ava{width:56px;height:56px;font-size:32px;background:var(--surface)}
+.kidbtn.add{border-style:dashed;background:transparent}
+.kidbtn.add .ava{color:var(--jade);font-weight:800}
+.kidbtn:active{transform:translateY(1px)}
+.guide summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.guide summary::-webkit-details-marker{display:none}
+.guide summary::after{content:'Bấm để xem ▾';font-size:12px;font-weight:800;color:var(--jade)}
+.guide[open] summary::after{content:'Thu gọn ▴'}
+.glist{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.glist li{display:flex;gap:10px;align-items:flex-start;line-height:1.4}
+.glist .gi{width:34px;height:34px;flex:none;display:grid;place-items:center;border-radius:10px;background:var(--surface-2);font-size:18px}
+.glist .tiny{color:var(--ink-2)}
+.tbl{display:flex;flex-direction:column;margin-top:8px;font-size:14px}
+.tbl .tr{display:grid;grid-template-columns:minmax(0,2.2fr) 1fr 1fr .8fr 1.4fr;gap:6px;padding:7px 2px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.tbl .tr span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tbl .th{font-weight:800;color:var(--ink-3);font-size:12px}
+.kidrow{padding:6px 0;border-bottom:1px solid var(--line)}
+.kidrow .ava{vertical-align:middle}

@@ -414,4 +414,362 @@
     [59, 'Tiết 5', 2, 'Cảm nhận "Mẹ về như nắng mới…"', 'mc', null, ONGK2[10][6]],
     [59, 'Tiết 5', 3, '5–7 câu tình cảm về người thân', 'viet', null, ONGK2[11][6]],
   ]);
+  /* ===== BÀI 17. CÂY ĐA QUÊ HƯƠNG ===== */
+  const TN3 = ['Chỉ nơi chốn', 'Chỉ thời gian', 'Chỉ phương tiện'];
+  const CC = ['vươn ngọn', 'toả tán', 'nở hoa', 'ra quả', 'quả chín'];
+  A('V2-17', 'sgk', [
+    [80, 'Đọc', 1, 'Nghĩ về quê hương, tác giả nhớ nhất hình ảnh nào?', 'doc', null, 'Hình ảnh cây đa trước xóm — cây đa quê hương.'],
+    [81, 'Đọc', 2, 'Cây đa được tả như thế nào?', 'doc', null, 'Thân: như cả một toà cổ kính, chín mười đứa bé ôm không xuể. Cành: lớn hơn cột đình. Ngọn: chót vót giữa trời xanh. Rễ: nổi lên thành những ụ, hình thù quái lạ như rắn hổ mang giận dữ. Vòm lá: gió chiều gảy lên những điệu nhạc li kì.'],
+    [81, 'Đọc', 3, 'Vì sao gọi là cây đa nghìn năm?', 'doc', null, 'Vì cây đã sống rất lâu đời, to lớn, cổ kính, gắn bó với bao thế hệ dân làng.'],
+    [81, 'Đọc', 4, 'Cây đa gắn bó với tuổi thơ tác giả thế nào?', 'doc', null, 'Chiều chiều tác giả và bạn bè ra ngồi gốc đa hóng mát, ngắm lúa vàng, nghe ễnh ương, nhìn đàn trâu về.'],
+    [81, 'Đọc', 5, 'Chi tiết gây ấn tượng với em', 'doc', null, 'Ví dụ: rễ cây như những con rắn hổ mang giận dữ; gió gảy lên điệu nhạc li kì trong vòm lá — vì so sánh rất sinh động.'],
+    [82, 'Luyện từ và câu', 1, 'Xếp trạng ngữ: nơi chốn, thời gian, phương tiện', 'ltvc', [['Ngày xưa', TN3[1], TN3], ['ở vùng sông nước miền Tây', TN3[0], TN3], ['Bằng vài cây tre già', TN3[2], TN3], ['Từ lâu', TN3[1], TN3], ['Với chiếc nón lá', TN3[2], TN3]], 'Nơi chốn: ở vùng sông nước miền Tây. Thời gian: Ngày xưa; Từ lâu. Phương tiện: Bằng vài cây tre già; Với chiếc nón lá.'],
+    [82, 'Luyện từ và câu', 2, 'Đặt câu hỏi cho trạng ngữ chỉ phương tiện', 'ltvc', null, 'a) Bằng gì, người thợ thủ công đã khâu thành những chiếc nón? b) Với cái gì, các cô gái Thái đã chứng tỏ sự khéo léo, đảm đang? c) Bằng gì, người dân Tây Nguyên đã làm ra cây đàn trưng?'],
+    [82, 'Luyện từ và câu', 3, 'Trạng ngữ chỉ phương tiện bổ sung thông tin gì?', 'ltvc', null, 'Bổ sung thông tin về phương tiện (dụng cụ, vật liệu, cách thức) thực hiện hoạt động nêu trong câu; trả lời câu hỏi bằng gì, với cái gì.'],
+    [82, 'Luyện từ và câu', 4, 'Hoàn thành câu có trạng ngữ chỉ phương tiện', 'ltvc', null, 'a) Bằng đôi cánh mỏng, chuồn chuồn… b) Với chiếc mỏ nhọn và khoẻ, chim gõ kiến… c) Bằng chiếc vòi dài, voi…'],
+    [83, 'Viết', 1, 'Bài văn tả cây sim', 'viet', null, 'a) Mở bài: đoạn 1 (Cây sim chắc là có họ với cây mua…). Thân bài: đoạn 2, 3 (tả hoa sim, quả sim). Kết bài: đoạn cuối (Đi chơi trên đồi…).\nb) Giới thiệu cây sim có họ với cây mua, mọc ở vùng trung du, trên đất cằn cỗi.\nc) Hoa: tím nhạt, phơn phớt như má con gái; không thơm nhưng tươi non. Quả: như con trâu mộng tí hon, béo tròn múp míp, còn lông tơ; bằng đốt ngón tay, ngọt lịm, chan chát; ăn xong tím cả môi, lưỡi, răng.\nd) Kết bài nói niềm vui tìm thấy bụi sim, hái quả ăn; tình cảm thể hiện: "đúng là bắt được thứ của trời cho, đầy ngon lành, hứng thú, về nhà vẫn còn nhớ mãi".'],
+    [84, 'Viết', 2, 'Cách viết bài văn tả cây cối', 'viet', null, '3 phần: mở bài (giới thiệu cây), thân bài (tả từng bộ phận: thân, lá, hoa, quả…), kết bài (ấn tượng, tình cảm). Dùng từ ngữ gợi tả màu sắc, hình dáng, hương vị; so sánh, nhân hoá.'],
+    [84, 'Vận dụng', 3, 'Tìm đọc đoạn văn tả cây, ghi câu hay', 'vandung', null, 'Ghi câu văn hay và lí do em thích.'],
+  ]);
+  A('V2-17', 'vbt', [
+    [60, 'Luyện từ và câu', 1, 'Xếp trạng ngữ vào nhóm', 'ltvc', [['Ngày xưa', TN3[1], TN3], ['Bằng vài cây tre già', TN3[2], TN3], ['Với chiếc nón lá', TN3[2], TN3]], 'Nơi chốn: ở vùng sông nước miền Tây. Thời gian: Ngày xưa; Từ lâu. Phương tiện: Bằng vài cây tre già; Với chiếc nón lá.'],
+    [60, 'Luyện từ và câu', 2, 'Đặt câu hỏi cho trạng ngữ chỉ phương tiện', 'ltvc', null, 'Bằng gì…? / Với cái gì…?'],
+    [61, 'Luyện từ và câu', 3, 'Trạng ngữ chỉ phương tiện bổ sung thông tin gì', 'ltvc', null, 'Thông tin về phương tiện thực hiện hoạt động.'],
+    [61, 'Luyện từ và câu', 4, 'Điền từ ngữ hoàn thành câu', 'ltvc', null, 'đôi cánh mỏng; chiếc mỏ nhọn và khoẻ; chiếc vòi dài.'],
+    [62, 'Luyện từ và câu', 5, 'Đặt câu về đồ dùng, có trạng ngữ phương tiện', 'ltvc', null, 'Ví dụ: Bằng chiếc thước kẻ, em kẻ lề vở thật thẳng. Với cây chổi nhỏ, mẹ quét sạch góc nhà.'],
+    [62, 'Viết', 1, 'Bài văn tả cây sim', 'viet', null, 'a) Mở bài: từ "Cây sim chắc là…" đến "…cằn cỗi". Thân bài: từ "Nếu hoa mua…" đến "…quả vườn nào". Kết bài: đoạn cuối.\nb) Cây sim có họ với cây mua, mọc ở trung du.\nc) Hoa: tím nhạt, phơn phớt; quả: như trâu mộng tí hon, ngọt lịm, chan chát.\nd) Niềm vui hái sim; "thứ của trời cho… về nhà vẫn còn nhớ mãi".'],
+    [64, 'Viết', 2, 'Từ ngữ tả các bộ phận của một cây', 'viet', null, 'Ví dụ (cây bàng): thân to, sần sùi; cành xoè ngang như tán ô; lá to bằng bàn tay, xanh mướt; quả xanh, chín vàng.'],
+    [65, 'Vận dụng', 3, 'Ghi câu văn tả cây hay', 'vandung', null, 'Ghi câu văn và nguồn.'],
+  ]);
+  /* ===== BÀI 18. BƯỚC MÙA XUÂN ===== */
+  A('V2-18', 'sgk', [
+    [86, 'Đọc', 1, 'Từ ngữ gợi vẻ đẹp nắng, mưa, gió xuân', 'doc', null, 'Mưa giăng trên đồng, uốn mềm ngọn lúa; giọt nắng trong veo; gió thơm hương lá, gọi mầm vươn theo; hoa xoan theo gió rải tím mặt đường.'],
+    [86, 'Đọc', 2, 'Chi tiết cảnh vật mùa xuân sinh động', 'doc', null, 'Màu sắc: hoa xoan tím, cỏ xanh, hoa cải vàng, hoa vải trắng. Hương vị: gió thơm hương lá, hoa vải thơm lừng. Âm thanh: dế mèn hắng giọng, chim ríu rít như trẻ reo cười, mùa xuân xôn xao, thầm thì. Chuyển động: chim chuyền trong vòm lá, nụ xoè tay hứng nắng, hoa cải rung vàng cánh ong, mầm vươn theo.'],
+    [86, 'Đọc', 3, 'Thích khổ thơ nào nhất? Vì sao?', 'doc', null, 'Ví dụ: khổ có chim chuyền trong vòm lá, ríu rít như trẻ reo cười — vì vui tươi, rộn ràng.'],
+    [86, 'Đọc', 4, 'Ý nhan đề "Bước mùa xuân"', 'doc', null, 'Mùa xuân như một con người đang bước đi khắp nơi, đến đâu cũng làm cảnh vật tươi đẹp, rộn ràng; ở đâu cũng thấy dấu hiệu mùa xuân.'],
+    [86, 'Luyện từ và câu', 1, 'Từ ngữ gợi cảnh vật quen thuộc ở làng quê', 'ltvc', null, 'a) con sông xanh biếc, hàng tre, buổi trưa hè, lòng sông. b) sân đình, mái đình, giếng làng.'],
+    [86, 'Luyện từ và câu', 2, 'Từ ngữ giống nghĩa "quê hương"; đặt câu', 'ltvc', null, 'quê nhà, quê quán, quê cha đất tổ, nơi chôn rau cắt rốn, quê mẹ. Câu: Dù đi đâu, em cũng nhớ về quê nhà.'],
+    [87, 'Viết', 1, 'Bài văn tả cây cà chua', 'viet', [['Trình tự phát triển', CC.join(' – '), [CC.join(' – '), 'vươn ngọn – nở hoa – toả tán – ra quả – quả chín', 'toả tán – vươn ngọn – nở hoa – ra quả – quả chín']]], 'a) Mở bài (đoạn 1): đồng cà chua chín rộ, cà chua lớn lên nhờ bàn tay chăm bón. Thân bài (đoạn 2, 3): tả cây từ lúc vươn ngọn, ra hoa đến ra quả, quả chín. Kết bài (đoạn cuối): cà chua có mặt trong mọi bữa ăn, là quà của trẻ em.\nb) Theo trình tự phát triển (từng thời kì) của cây.\nc) vươn ngọn – toả tán – nở hoa – ra quả – quả chín.\nd) Chim sếu bay về nam; bàn tay vun bón, tưới tắm của dân làng; nắng gửi màu, tạo vị; người đến hái.'],
+    [87, 'Viết', 2, 'Học được gì về cách tả cây', 'viet', null, 'Có thể tả cây theo từng thời kì phát triển; kết hợp tả sự vật, hoạt động liên quan; dùng so sánh (hoa như đàn bướm, quả như đàn gà, quả chín như mặt trời nhỏ), nhân hoá.'],
+    [88, 'Nói và nghe', 1, 'Những miền quê yêu dấu', 'noi', null, 'Giới thiệu miền quê: ở đâu; cảnh vật, con người có gì thú vị; mong ước cho miền quê. Dùng tranh ảnh nếu có.'],
+    [88, 'Vận dụng', 2, 'Chia sẻ thông tin; tìm đọc sách báo về quê hương', 'vandung', null, 'Ghi tên bài, tác giả, thông tin em thích.'],
+  ]);
+  A('V2-18', 'vbt', [
+    [65, 'Viết', 1, 'Bài văn tả cây cà chua', 'viet', [['c) Thứ tự', CC.join(' – '), [CC.join(' – '), 'vươn ngọn – nở hoa – toả tán – ra quả – quả chín']]], 'a) Mở bài: đồng cà chua chín rộ. Thân bài: tả cây theo thời kì phát triển. Kết bài: ích lợi của cà chua.\nb) Theo trình tự phát triển của cây.\nc) 1 vươn ngọn, 2 toả tán, 3 nở hoa, 4 ra quả, 5 quả chín.\nd) Chim sếu, bàn tay dân làng, nắng, người đến hái.'],
+    [66, 'Viết', 2, 'Học được gì từ bài Cây cà chua', 'viet', null, 'Tả theo thời kì phát triển; dùng so sánh, nhân hoá; kết hợp tả sự vật liên quan.'],
+    [67, 'Nói và nghe', 1, 'Chuẩn bị giới thiệu miền quê', 'noi', null, 'Ghi: miền quê nào; cảnh vật, con người thú vị; mong ước.'],
+    [67, 'Nói và nghe', 2, 'Ghi góp ý', 'noi', null, 'Ghi lại góp ý.'],
+    [68, 'Vận dụng', 3, 'Thông tin về miền quê bạn giới thiệu; sách báo về quê hương', 'vandung', null, 'Ghi thông tin thú vị.'],
+  ]);
+  /* ===== BÀI 19. ĐI HỘI CHÙA HƯƠNG ===== */
+  const NK = ['Đánh dấu tên tác phẩm, tài liệu', 'Đánh dấu lời đối thoại', 'Đánh dấu phần trích dẫn trực tiếp'];
+  A('V2-19', 'sgk', [
+    [89, 'Đọc', 1, 'Cảnh thiên nhiên chùa Hương thay đổi khi xuân về', 'doc', null, 'Rừng mơ thay áo mới, xúng xính hoa đón mời; núi cũ xa vời bỗng thành nơi gặp gỡ.'],
+    [89, 'Đọc', 2, 'Hình ảnh người đi hội đông vui, thân thiện', 'doc', null, 'Nườm nượp người, xe đi trẩy hội; một câu chào cởi mở hoá ra người cùng quê; bước mỗi bước say mê như giữa trang cổ tích.'],
+    [90, 'Đọc', 3, 'Câu thơ thể hiện niềm tự hào về đất nước', 'doc', null, '"Đất nước mình thanh lịch / Nên núi rừng cũng thơ."'],
+    [90, 'Đọc', 4, 'Ý khổ thơ cuối', 'doc', null, 'Đi chùa Hương không chỉ để lễ Phật mà còn để thăm đất nước, thêm yêu quê hương; trở về trong tình yêu thương.'],
+    [90, 'Luyện từ và câu', 1, 'Tên truyện, bài thơ, báo được đánh dấu bằng dấu gì?', 'ltvc', [['Dấu câu', 'Dấu ngoặc kép', ['Dấu ngoặc đơn', 'Dấu ngoặc kép', 'Dấu gạch ngang']]], 'Đánh dấu bằng dấu ngoặc kép.'],
+    [90, 'Luyện từ và câu', 2, 'Công dụng dấu ngoặc kép (a, b, c)', 'ltvc', [['a) "Hạt gạo làng ta…"', NK[2], NK], ['b) Lời của Hùng, Quý, Nam', NK[1], NK], ['c) "Đất rừng phương Nam"', NK[0], NK]], 'a) trích dẫn trực tiếp  b) lời đối thoại  c) tên tác phẩm.'],
+    [91, 'Luyện từ và câu', 3, 'Chép đoạn văn, thêm ngoặc kép cho tên tác phẩm', 'ltvc', null, '"Đi học" là bài thơ do Hoàng Minh Chính sáng tác, được Nhà xuất bản Kim Đồng in trong tuyển tập thơ thiếu nhi "Mặt trời xanh" vào năm 1971. … bài hát "Đi học" gần như đã trở thành "ca khúc của ngày tựu trường".'],
+    [91, 'Luyện từ và câu', 4, 'Viết câu có ngoặc kép đánh dấu tên tác phẩm', 'ltvc', null, 'Ví dụ: Em rất thích truyện "Dế Mèn phiêu lưu kí" của nhà văn Tô Hoài.'],
+    [91, 'Viết', 1, 'Quan sát cây cối, ghi chép', 'viet', null, 'Ví dụ (cây phượng): Bao quát — cao lớn, tán rộng như chiếc ô. Bộ phận — thân to, xù xì; lá nhỏ li ti như lá me; hoa đỏ rực từng chùm. Sự vật liên quan — tiếng ve, học trò nhặt hoa ép vở. Dùng nhiều giác quan: nhìn, nghe, ngửi, sờ.'],
+    [92, 'Vận dụng', 2, 'Đọc bài thơ cho người thân, nói điều thích nhất', 'vandung', null, 'Ví dụ: Em thích hình ảnh "Rừng mơ thay áo mới".'],
+  ]);
+  A('V2-19', 'vbt', [
+    [69, 'Luyện từ và câu', 1, 'Tên tác phẩm được đánh dấu bằng', 'ltvc', [['Dấu câu', 'Dấu ngoặc kép', ['Dấu ngoặc đơn', 'Dấu ngoặc kép', 'Dấu gạch ngang']]], 'Dấu ngoặc kép.'],
+    [69, 'Luyện từ và câu', 2, 'Nối câu với công dụng dấu ngoặc kép', 'ltvc', [['a)', NK[2], NK], ['b)', NK[1], NK], ['c)', NK[0], NK]], 'a – trích dẫn trực tiếp; b – lời đối thoại; c – tên tác phẩm.'],
+    [70, 'Luyện từ và câu', 3, 'Chép đoạn văn, dùng ngoặc kép', 'ltvc', null, '"Đi học"; "Mặt trời xanh"; bài hát "Đi học".'],
+    [70, 'Luyện từ và câu', 4, 'Câu có ngoặc kép đánh dấu tên tác phẩm', 'ltvc', null, 'Ví dụ: Bài thơ "Trong lời mẹ hát" làm em rất xúc động.'],
+    [70, 'Luyện từ và câu', 5, 'Giới thiệu sách, bài báo về quê hương', 'ltvc', null, 'Ví dụ: Cuốn sách "Non nước Việt Nam" giới thiệu cảnh đẹp và lịch sử các tỉnh thành nước ta…'],
+    [71, 'Viết', 1, 'Ghi kết quả quan sát cây (bảng)', 'viet', null, 'Đặc điểm bao quát; đặc điểm từng bộ phận (thân, cành, lá, hoa, quả); sự vật, hoạt động liên quan.'],
+    [71, 'Viết', 2, 'Ghi góp ý', 'viet', null, 'Ghi góp ý của thầy cô, bạn bè.'],
+    [72, 'Vận dụng', 3, 'Điều em thích nhất trong bài "Đi hội chùa Hương"', 'vandung', null, 'Ghi 1–2 câu.'],
+  ]);
+  /* ===== BÀI 20. CHIỀU NGOẠI Ô ===== */
+  A('V2-20', 'sgk', [
+    [93, 'Đọc', 1, 'Đoạn mở đầu giới thiệu gì về chiều hè ngoại ô?', 'doc', null, 'Chiều hè ở ngoại ô mát mẻ, yên tĩnh; nắng nhạt dần, gió lộng lên, không khí dịu lại.'],
+    [94, 'Đọc', 2, 'Cảnh vật ngoại ô được miêu tả thế nào?', 'doc', null, 'Con kênh nước trong vắt, hai bờ cỏ xanh êm như tấm thảm; ruộng rau muống xanh mơn mởn, hoa tím lấp lánh; rặng tre xanh thì thầm trong gió; tiếng chim sơn ca hót tự do, thiết tha; cánh đồng lúa chín mênh mông, ráng chiều vàng dịu, thơm hơi đất, hương lúa, hương sen.'],
+    [94, 'Đọc', 3, 'Vì sao nói ngoại ô có vẻ đẹp bình dị?', 'doc', null, 'Vì cảnh vật quen thuộc, giản dị: con kênh, ruộng rau, rặng tre, cánh đồng lúa… nhưng rất yên bình, trong lành, đáng yêu.'],
+    [94, 'Đọc', 4, 'Cảm nhận khi thả diều', 'doc', null, 'Tác giả thấy đó là điều thú vị nhất; lòng lâng lâng, muốn gửi ước mơ theo cánh diều lên tận mây xanh.'],
+    [94, 'Đọc', 5, 'Ý chính của mỗi đoạn', 'doc', null, 'Đoạn 1: chiều hè ở ngoại ô mát mẻ, yên tĩnh. Đoạn 2: cảnh đẹp bình dị của ngoại ô. Đoạn 3: niềm vui thả diều.'],
+    [94, 'Luyện từ và câu', 1, 'Thêm trạng ngữ cho câu', 'ltvc', null, 'Ví dụ: Trên bãi cỏ, diều cốc, diều tu, diều sáo đua nhau bay lên cao. Trong gió chiều, tiếng sáo diều vi vu trầm bổng.'],
+    [94, 'Luyện từ và câu', 2, 'Công dụng dấu ngoặc kép (tên tác phẩm)', 'ltvc', null, 'Đánh dấu tên tác phẩm: "Chiều ngoại ô", "Buổi sáng mùa hè trong thung lũng", "Nắng trưa".'],
+    [95, 'Viết', 1, 'Đọc các đoạn văn tả lá, hoa, quả, thân cây', 'viet', null, 'a) Câu mở đầu: cây bàng mùa nào cũng đẹp. Lá được tả theo trình tự thời gian (xuân – hè – thu – đông). Tác giả thích lá bàng mùa đông (đỏ như đồng, nhìn cả ngày không chán).\nb) Tả thời gian trổ hoa, hương thơm, màu sắc, hình dáng cánh hoa; so sánh làm nổi bật hương thơm (như hương cau, hương bưởi) và cánh hoa (như vảy cá, cánh sen con).\nc) "Như một bà mẹ thương con, cây nhãn dồn tất cả sữa ngọt sữa ngon…"; "quả lớn như thổi: bằng hạt ngô, rồi bằng hòn bi" — làm quả nhãn sinh động, cho thấy quả lớn nhanh, ngọt.\nd) Ví dụ: "hai người ôm không xuể", "vỏ nứt nẻ đầy vết sẹo", "cánh tay to xù xì", "như một con quái vật già nua cau có".'],
+    [96, 'Viết', 2, 'Viết đoạn văn tả một bộ phận của cây', 'viet', null, 'Ví dụ: Hoa phượng nở thành từng chùm đỏ rực. Mỗi bông có năm cánh mỏng như cánh bướm, xoè ra ôm lấy những nhuỵ dài. Nhìn từ xa, cây phượng như một mâm xôi gấc khổng lồ. Mỗi lần thấy hoa phượng, em biết mùa hè đã đến.'],
+    [97, 'Đọc mở rộng', 1, 'Đọc sách báo về quê hương, phiếu đọc sách', 'noi', null, 'Gợi ý: "Non nước Việt Nam"; "Đất nước ngàn năm". Phiếu: tên, tác giả, ngày đọc, nội dung, thông tin về nơi được nhắc tới, điều thú vị.'],
+    [97, 'Vận dụng', 2, 'Chia sẻ thông tin thú vị về các vùng miền', 'vandung', null, 'Kể cho người thân và ghi ý kiến của họ.'],
+  ]);
+  A('V2-20', 'vbt', [
+    [72, 'Viết', 1, 'Trả lời câu hỏi về các đoạn văn tả cây', 'viet', null, 'a) Cây bàng mùa nào cũng đẹp; tả theo thời gian bốn mùa; thích lá mùa đông. b) Hương, màu, hình dáng hoa sầu riêng; so sánh làm nổi bật hương và cánh hoa. c) Cây nhãn như bà mẹ thương con; quả lớn như thổi — sinh động. d) Từ ngữ: hai người ôm không xuể, nứt nẻ đầy vết sẹo, xù xì, như con quái vật già nua.'],
+    [73, 'Viết', 2, 'Viết đoạn văn tả một bộ phận của cây', 'viet', null, 'Chọn bộ phận nổi bật (lá, hoa, quả, thân); tả màu sắc, hình dáng, hương vị; dùng so sánh, nhân hoá.'],
+    [74, 'Đọc mở rộng', 1, 'Phiếu đọc sách về quê hương', 'noi', null, 'Nội dung chính, thông tin về nơi được nhắc tới, điều thú vị, mức độ yêu thích.'],
+    [74, 'Đọc mở rộng', 2, 'Điều đáng nhớ bạn chia sẻ', 'noi', null, 'Ghi lại.'],
+    [74, 'Vận dụng', 3, 'Ý kiến của người thân', 'vandung', null, 'Ghi lại.'],
+  ]);
+  /* ===== BÀI 21. NHỮNG CÁNH BUỒM ===== */
+  const MBKB = ['Trực tiếp', 'Gián tiếp', 'Mở rộng', 'Không mở rộng'];
+  A('V2-21', 'sgk', [
+    [98, 'Đọc', 1, 'Hình ảnh đẹp nhất khi nghĩ về làng quê', 'doc', null, 'Những cánh buồm trên con sông sau làng.'],
+    [98, 'Đọc', 2, 'Cánh buồm vào mỗi thời điểm', 'doc', null, 'Buổi nắng đẹp: xuôi ngược giữa dòng sông phẳng lặng; cánh nâu như áo mẹ, trắng như áo chị, xám bạc như áo bố. Khi dông bão: buồm được hạ xuống, cuộn tròn nằm trên mui thuyền. Ngày lộng gió: căng phồng như ngực người khổng lồ đẩy thuyền đi khắp nơi.'],
+    [99, 'Đọc', 3, 'Thích cách tả cánh buồm lúc nào? Vì sao?', 'doc', null, 'Ví dụ: ngày lộng gió — cánh buồm căng phồng như ngực người khổng lồ, rất khoẻ khoắn, cần cù.'],
+    [99, 'Đọc', 4, 'Nội dung chính của bài', 'mc', [['Câu 4', 'B', ABCD]], 'B. Vẻ đẹp của những cánh buồm trên dòng sông quê hương.'],
+    [99, 'Đọc', 5, 'Nói 2–3 câu về cảnh vật nơi em yêu thích', 'doc', null, 'Ví dụ: Em yêu cánh đồng lúa quê ngoại. Mùa gặt, lúa vàng óng trải dài tít tắp.'],
+    [100, 'Luyện từ và câu', 1, 'Câu cột A khác cột B thế nào?', 'ltvc', null, 'Câu ở cột B có thêm phần chú thích đặt trong dấu ngoặc đơn: (1944 - 2019); (còn gọi là sông Rừng).'],
+    [100, 'Luyện từ và câu', 2, 'Dấu ngoặc đơn dùng để làm gì?', 'ltvc', null, 'Đánh dấu phần chú thích (giải thích, bổ sung thêm): năm sinh – năm mất của nhà văn; tên gọi khác của sông.'],
+    [100, 'Luyện từ và câu', 3, 'Đặt dấu ngoặc đơn vào đâu?', 'ltvc', null, 'a) …lên Buôn Đôn (một làng ở gần biên giới).\nb) …hái lá sài đất và lá nhọ nồi (những thứ lá cầm máu rất nhanh) giã giập rồi đắp…'],
+    [100, 'Luyện từ và câu', 4, 'Đoạn văn 2–3 câu có dấu ngoặc đơn', 'ltvc', null, 'Ví dụ: Quê ngoại em ở Hội An (Quảng Nam). Phố cổ có những ngôi nhà mái ngói rêu phong. Tối rằm, đèn lồng sáng lung linh khắp phố.'],
+    [101, 'Viết', 1, 'Bài văn tả cây khế: mở bài, kết bài', 'viet', null, 'a) Mở bài giới thiệu ngay: mảnh vườn nhỏ sau nhà ông bà có trồng một cây khế.\nb) Kết bài nhận xét: cây khế cùng cây cam, bưởi, hồng mang lại vẻ đẹp bình dị cho mảnh vườn.'],
+    [101, 'Viết', 2, 'Mở bài, kết bài khác gì bài văn trên', 'viet', [['Mở bài của bài văn', MBKB[0], MBKB], ['Mở bài ở bài tập 2', MBKB[1], MBKB], ['Kết bài của bài văn', MBKB[3], MBKB], ['Kết bài ở bài tập 2', MBKB[2], MBKB]], 'Mở bài ở bài tập 2 nói về mảnh vườn nhiều cây rồi mới dẫn đến cây khế (gián tiếp); kết bài ở bài tập 2 nói thêm việc em sẽ làm, tình cảm, lời cảm ơn cây (mở rộng).'],
+    [101, 'Viết', 3, 'Xếp mở bài, kết bài vào nhóm', 'viet', null, 'Trực tiếp: mở bài của bài văn. Gián tiếp: mở bài ở bài tập 2. Không mở rộng: kết bài của bài văn. Mở rộng: kết bài ở bài tập 2.'],
+    [101, 'Viết', 4, 'Viết mở bài, kết bài cho bài văn tả cây', 'viet', null, 'Mở bài gián tiếp: "Sân trường em có nhiều cây xanh. Nhưng em yêu nhất cây phượng già ở góc sân." Kết bài mở rộng: "Mỗi lần phượng nở, em lại thấy bồi hồi vì sắp xa trường. Em mong cây phượng mãi xanh tươi."'],
+    [101, 'Vận dụng', 5, 'Tìm đọc bài văn tả cây, học cách mở bài, kết bài', 'vandung', null, 'Ghi tên cây, cách mở bài, kết bài.'],
+  ]);
+  A('V2-21', 'vbt', [
+    [75, 'Luyện từ và câu', 1, 'Câu cột A khác cột B', 'ltvc', null, 'Các câu ở cột A không có phần chú thích; cột B có phần chú thích trong dấu ngoặc đơn.'],
+    [75, 'Luyện từ và câu', 2, 'Dấu ngoặc đơn dùng để làm gì', 'ltvc', null, 'Đánh dấu phần chú thích.'],
+    [76, 'Luyện từ và câu', 3, 'Đặt dấu ngoặc đơn', 'ltvc', null, 'a) Buôn Đôn (một làng ở gần biên giới). b) lá sài đất và lá nhọ nồi (những thứ lá cầm máu rất nhanh).'],
+    [76, 'Luyện từ và câu', 4, 'Đoạn văn có dấu ngoặc đơn', 'ltvc', null, 'Ví dụ: Vịnh Hạ Long (Quảng Ninh) có hàng nghìn hòn đảo lớn nhỏ.'],
+    [76, 'Luyện từ và câu', 5, 'Ý nghĩa bộ phận in đậm; dấu câu đánh dấu', 'ltvc', null, 'a) "tỉnh Khánh Hoà" – chú thích đảo thuộc tỉnh nào. b) "giếng chứa ánh sáng Mặt Trời" – giải thích tên giếng Thiên Quang. Có thể đặt trong dấu ngoặc đơn.'],
+    [77, 'Viết', 1, 'Mở bài, kết bài bài văn tả cây khế', 'viet', null, 'a) Giới thiệu ngay cây khế ở mảnh vườn sau nhà. b) Cây khế mang lại vẻ đẹp bình dị cho mảnh vườn.'],
+    [77, 'Viết', 2, 'Điểm khác nhau, kiểu loại mở bài, kết bài', 'viet', [['Mở bài (1)', MBKB[0], MBKB], ['Mở bài (2)', MBKB[1], MBKB], ['Kết bài (1)', MBKB[3], MBKB], ['Kết bài (2)', MBKB[2], MBKB]], 'Mở bài (1) trực tiếp, (2) gián tiếp. Kết bài (1) không mở rộng, (2) mở rộng.'],
+    [78, 'Viết', 3, 'Viết mở bài, kết bài', 'viet', null, 'Viết một mở bài (trực tiếp hoặc gián tiếp) và một kết bài (mở rộng hoặc không).'],
+    [79, 'Vận dụng', 4, 'Tìm đọc bài văn tả cây, học mở bài, kết bài', 'vandung', null, 'Ghi tên cây, kiểu mở bài, kết bài và điều học được.'],
+  ]);
+  /* ===== BÀI 22. CÁI CẦU ===== */
+  A('V2-22', 'sgk', [
+    [102, 'Đọc', 1, 'Cha kể gì về cây cầu vừa bắc xong?', 'doc', null, 'Cha gửi ảnh cái cầu cha vừa bắc xong qua dòng sông sâu, thư nói xe lửa sắp qua cầu.'],
+    [102, 'Đọc', 2, 'Bạn nhỏ có những liên tưởng gì thú vị?', 'doc', null, 'Nhện qua chum nước bắc cầu tơ nhỏ; con sáo sang sông bắc cầu ngọn gió; con kiến sang ngòi bắc cầu lá tre.'],
+    [103, 'Đọc', 3, 'Cảm nhận về quê hương qua cái cầu tre', 'doc', null, 'Quê hương bạn nhỏ yên bình, thơ mộng: cầu tre như võng ru người qua lại, dưới cầu thuyền chở đá, chở vôi, thuyền buồm, thuyền thoi xuôi ngược.'],
+    [103, 'Đọc', 4, 'Bạn nhỏ yêu nhất cây cầu nào? Vì sao?', 'doc', null, 'Yêu nhất cái cầu trong ảnh cha gửi (cầu Hàm Rồng trên sông Mã) vì đó là cây cầu do cha bắc — "cái cầu của cha".'],
+    [103, 'Đọc', 5, 'Nhận xét về bạn nhỏ', 'doc', null, 'Bạn nhỏ hồn nhiên, giàu tưởng tượng, yêu quê hương và rất yêu, tự hào về cha.'],
+    [103, 'Luyện từ và câu', 1, 'Hình ảnh so sánh và cái thú vị', 'ltvc', null, '"Yêu cái cầu tre lối sang bà ngoại / Như võng trên sông ru người qua lại" — cầu tre được so sánh với cái võng, gợi sự êm đềm, thân thương.'],
+    [103, 'Luyện từ và câu', 2, 'Sự vật được nhân hoá và cách nhân hoá', 'ltvc', null, 'Nhện, con sáo, con kiến "bắc cầu" (dùng từ chỉ hoạt động của người); cầu tre "ru người qua lại"; "Những cái cầu ơi" (trò chuyện, gọi như với người).'],
+    [103, 'Luyện từ và câu', 3, 'Thích hình ảnh so sánh / nhân hoá nào? Vì sao?', 'ltvc', null, 'Ví dụ: "Con sáo sang sông bắc cầu ngọn gió" — vì tưởng tượng rất ngộ nghĩnh.'],
+    [104, 'Viết', 1, 'Lập dàn ý bài văn tả cây cối', 'viet', null, 'Ví dụ (cây xoài):\nMở bài: giới thiệu cây xoài ông trồng ở vườn.\nThân bài: bao quát — cao, tán rộng; thân sần sùi; lá dài, xanh đậm; mùa xuân hoa trắng ngà, ong bướm bay đến; quả từng chùm, chín vàng, thơm ngọt; các em chơi dưới gốc.\nKết bài: em yêu cây xoài, sẽ chăm sóc cây.'],
+    [105, 'Nói và nghe', 1, 'Kể chuyện Về quê ngoại theo tranh', 'noi', null, 'Nghe kể, dựa vào tranh kể lại từng đoạn; đặt tên cho mỗi tranh bằng một câu ngắn nêu sự việc chính (ví dụ: "Bình về quê ngoại", "Nhặt vỏ ốc đẹp", "Cậu cho Bình lên…").'],
+    [105, 'Vận dụng', 2, 'Kể tóm tắt cho người thân; tìm thơ, ca dao về quê hương', 'vandung', null, 'Ví dụ ca dao: "Đường vô xứ Nghệ quanh quanh / Non xanh nước biếc như tranh hoạ đồ".'],
+  ]);
+  A('V2-22', 'vbt', [
+    [79, 'Viết', 1, 'Chuẩn bị: cây em chọn, trình tự tả', 'viet', null, 'Ghi tên cây và trình tự (từng bộ phận hoặc theo thời kì phát triển).'],
+    [80, 'Viết', 2, 'Lập dàn ý', 'viet', null, 'Mở bài – thân bài (đặc điểm, sự vật liên quan) – kết bài (cảm nghĩ).'],
+    [81, 'Nói và nghe', 1, 'Đặt tên cho từng tranh (Về quê ngoại)', 'noi', null, 'Mỗi tên là một câu ngắn nêu việc chính trong tranh.'],
+  ]);
+  /* ===== BÀI 23. ĐƯỜNG ĐI SA PA ===== */
+  const D4 = ['Dòng 1', 'Dòng 2', 'Dòng 3', 'Dòng 4'];
+  A('V2-23', 'sgk', [
+    [107, 'Đọc', 1, 'Cảnh vật trên đường đi Sa Pa có gì đẹp?', 'doc', null, 'Mây trắng sà xuống cửa kính ô tô bồng bềnh huyền ảo; thác trắng xoá tựa mây trời; rừng cây âm âm; hoa chuối rực lên như ngọn lửa; những con ngựa đen huyền, trắng tuyết, đỏ son ăn cỏ trong vườn đào.'],
+    [107, 'Đọc', 2, 'Cảnh buổi chiều ở thị trấn nhỏ', 'doc', null, 'Nắng phố huyện vàng hoe; em bé Mông, Tu Dí, Phù Lá quần áo sặc sỡ chơi đùa; hoàng hôn áp phiên chợ, người ngựa dập dìu chìm trong sương núi tím nhạt.'],
+    [107, 'Đọc', 3, '"Thoắt cái" nhấn mạnh điều gì?', 'mc', [['Câu 3', 'C', ABCD]], 'C. Một ngày ở Sa Pa như trải qua nhiều mùa, tạo cảm giác bất ngờ, thú vị.'],
+    [107, 'Đọc', 4, 'Vì sao Sa Pa là "món quà tặng diệu kì"?', 'doc', null, 'Vì phong cảnh Sa Pa rất đẹp, thời tiết thay đổi kì lạ (một ngày như có nhiều mùa), hiếm nơi nào có được.'],
+    [107, 'Đọc', 5, 'Em thích hình ảnh nào?', 'doc', null, 'Ví dụ: hoa chuối rực lên như ngọn lửa — vì màu sắc nổi bật giữa rừng xanh.'],
+    [107, 'Luyện từ và câu', 1, 'Viết hoa tên người khác tên cơ quan, tổ chức thế nào?', 'ltvc', null, 'Tên người: viết hoa chữ cái đầu của tất cả các tiếng. Tên cơ quan, tổ chức: viết hoa chữ cái đầu của mỗi bộ phận tạo thành tên (Tổ chức / Y tế / Thế giới).'],
+    [108, 'Luyện từ và câu', 2, 'Nhận xét cách viết hoa tên cơ quan, tổ chức', 'ltvc', null, 'Mỗi bộ phận viết hoa chữ cái đầu: Uỷ ban / Bảo vệ và Chăm sóc trẻ em / Việt Nam; Hội / Bảo vệ Quyền trẻ em / Việt Nam; Trung tâm / Chiếu phim / Quốc gia.'],
+    [108, 'Luyện từ và câu', 3, 'Trường hợp viết hoa đúng (câu a)', 'ltvc', [['Câu a: dòng viết đúng', 'Dòng 4', D4]], 'a) Ban Công tác Thiếu nhi Trung ương Đoàn.\nb) Áp dụng quy tắc: viết hoa chữ cái đầu mỗi bộ phận (Câu lạc bộ / Tiếng Anh / Tiểu học).'],
+    [108, 'Luyện từ và câu', 4, 'Viết tên tổ chức Đội; tên một cơ quan', 'ltvc', null, 'Ví dụ: Liên đội Trường Tiểu học Kim Đồng; Bộ Giáo dục và Đào tạo; Uỷ ban nhân dân phường…'],
+    [108, 'Viết', 1, 'Viết bài văn miêu tả cây cối (dựa dàn ý Bài 22)', 'viet', null, 'Viết đủ 3 phần: mở bài giới thiệu cây; thân bài tả bao quát rồi từng bộ phận (có so sánh, nhân hoá); kết bài nêu tình cảm.'],
+    [108, 'Viết', 2, 'Đọc soát và chỉnh sửa', 'viet', null, 'Soát lỗi sắp xếp ý, dùng từ, viết câu, chính tả rồi sửa.'],
+    [108, 'Vận dụng', 3, 'Trao đổi với người thân về bài văn tả cây', 'vandung', null, 'Đọc bài cho người thân nghe, ghi lại góp ý.'],
+  ]);
+  A('V2-23', 'vbt', [
+    [82, 'Luyện từ và câu', 1, 'Cách viết hoa tên người và tên cơ quan', 'ltvc', null, 'Tên người: viết hoa mọi tiếng. Tên cơ quan, tổ chức: viết hoa chữ cái đầu của mỗi bộ phận tạo thành tên.'],
+    [83, 'Luyện từ và câu', 2, 'Nhận xét cách viết hoa', 'ltvc', null, 'Viết hoa chữ cái đầu mỗi bộ phận: Uỷ ban | Bảo vệ và Chăm sóc trẻ em | Việt Nam.'],
+    [83, 'Luyện từ và câu', 3, 'Đánh dấu trường hợp viết hoa đúng (câu a)', 'ltvc', [['Câu a: dòng viết đúng', 'Dòng 4', D4]], 'a) Ban Công tác Thiếu nhi Trung ương Đoàn. b) Áp dụng cùng quy tắc.'],
+    [83, 'Luyện từ và câu', 4, 'Viết tên tổ chức Đội; tên một cơ quan', 'ltvc', null, 'Ví dụ: Liên đội Trường Tiểu học …; Bộ Y tế.'],
+    [84, 'Luyện từ và câu', 5, 'Sửa lỗi viết hoa tên cơ quan, tổ chức', 'ltvc', null, 'Câu lạc bộ Thiếu nhi Hà Nội … đổi tên thành Nhà Văn hoá Thiếu nhi … mang tên Cung Thiếu nhi Hà Nội.'],
+    [84, 'Viết', 1, 'Viết bài văn miêu tả cây cối', 'viet', null, 'Dựa vào dàn ý trang 80.'],
+    [85, 'Viết', 2, 'Đọc soát và chỉnh sửa', 'viet', null, 'Đánh dấu yêu cầu đã đạt, sửa lỗi.'],
+    [86, 'Vận dụng', 3, 'Ghi nhận xét của người thân', 'vandung', null, 'Ghi lại lời góp ý.'],
+  ]);
+  /* ===== BÀI 24. QUÊ NGOẠI ===== */
+  A('V2-24', 'sgk', [
+    [110, 'Đọc', 1, 'Ki-a sống ở đâu, quê ngoại ở đâu?', 'doc', null, 'Ki-a sống ở nước Mỹ; quê ngoại là làng Chùa ở Việt Nam.'],
+    [110, 'Đọc', 2, 'Hình ảnh cho thấy quê ngoại rất đẹp', 'doc', null, 'Những ngôi nhà nhỏ bình yên, cánh đồng lúa rộng lớn, dòng sông Đáy dài vô tận, ao hồ nở đầy hoa sen, dãy núi tím xa.'],
+    [110, 'Đọc', 3, 'Kỉ niệm tuổi thơ của mẹ ở làng Chùa', 'doc', null, 'Hè được ông ngoại đưa ra đê thả diều, lấy lá dứa dại làm chong chóng và kèn thổi vang trên mặt đê.'],
+    [110, 'Đọc', 4, 'Ki-a mơ thấy gì? Nói lên tình cảm gì?', 'doc', null, 'Mơ thấy mình ở quê ngoại, gặp người làng Chùa, ngắm cánh đồng, dòng sông, dãy núi tím xa. Ki-a rất yêu, nhớ quê ngoại; thấy mình giàu có vì có thêm một quê hương.'],
+    [110, 'Đọc', 5, 'Cảm nghĩ về tình cảm với quê hương', 'doc', null, 'Ví dụ: Dù ở đâu, mỗi người đều yêu và nhớ quê hương — nơi có cội nguồn, người thân.'],
+    [110, 'Luyện từ và câu', 1, 'Từ trái nghĩa với: xa xôi, rộng lớn, bình yên', 'ltvc', [['xa xôi', ['gần gũi', 'gần', 'gần gụi', 'gần kề']], ['rộng lớn', ['chật hẹp', 'nhỏ bé', 'nhỏ hẹp', 'hẹp', 'bé nhỏ']], ['bình yên', ['náo động', 'ồn ào', 'hỗn loạn', 'bất ổn', 'xáo động', 'náo loạn']]], 'xa xôi – gần gũi; rộng lớn – chật hẹp (nhỏ bé); bình yên – náo động (ồn ào).'],
+    [110, 'Luyện từ và câu', 2, '2–3 câu về quê hương có cặp từ trái nghĩa', 'ltvc', null, 'Ví dụ: Quê em tuy xa nhưng lúc nào cũng thấy gần gũi. Ngày mưa hay ngày nắng, cánh đồng vẫn đẹp.'],
+    [110, 'Viết', 1, 'Trả bài văn miêu tả cây cối: nghe nhận xét', 'viet', null, 'Ghi nhận xét về bố cục, trình tự, cách quan sát, từ ngữ, so sánh, nhân hoá, chính tả.'],
+    [111, 'Viết', 2, 'Học tập bài được khen', 'viet', null, 'Ghi điều muốn học: cách tả nổi bật đặc điểm riêng, thể hiện tình cảm với cây.'],
+    [111, 'Viết', 3, 'Chỉnh sửa; viết lại một đoạn hay hơn', 'viet', null, 'Sửa lỗi; viết lại một đoạn có thêm hình ảnh so sánh, nhân hoá.'],
+    [111, 'Đọc mở rộng', 1, 'Đọc bài thơ / ca dao về quê hương, viết phiếu đọc sách', 'noi', null, 'Ghi tên bài, tác giả, nội dung, ý nghĩa, hình ảnh yêu thích.'],
+    [111, 'Vận dụng', 2, 'Trao đổi với người thân về quê nội, quê ngoại', 'vandung', null, 'Hỏi bố mẹ quê ở đâu, có gì đặc biệt.'],
+  ]);
+  A('V2-24', 'vbt', [
+    [86, 'Viết', 1, 'Ghi nhận xét chung của thầy cô', 'viet', null, 'Ghi theo các mục: bố cục, trình tự, quan sát, từ ngữ, diễn đạt.'],
+    [87, 'Viết', 2, 'Điều muốn học tập từ bài của bạn', 'viet', null, 'Ghi 1–2 điều cụ thể.'],
+    [87, 'Viết', 3, 'Viết lại một đoạn cho hay hơn', 'viet', null, 'Chọn đoạn tả một bộ phận của cây, thêm so sánh, nhân hoá.'],
+    [88, 'Đọc mở rộng', 1, 'Phiếu đọc sách bài thơ / ca dao quê hương', 'noi', null, 'Điền đủ các mục trong phiếu.'],
+    [88, 'Vận dụng', 2, 'Ghi điều đã trao đổi về quê nội, quê ngoại', 'vandung', null, 'Ghi ngắn gọn.'],
+  ]);
+  /* ===== BÀI 25. KHU BẢO TỒN ĐỘNG VẬT HOANG DÃ NGÔ-RÔNG-GÔ-RÔ ===== */
+  A('V2-25', 'sgk', [
+    [114, 'Đọc', 1, 'Tên khu bảo tồn có gì đặc biệt?', 'doc', null, 'Đặt theo tên miệng núi lửa Ngô-rông-gô-rô; theo tiếng địa phương nghĩa là "Quà tặng cuộc sống".'],
+    [114, 'Đọc', 2, 'Chi tiết thể hiện rõ nhất sự phong phú', 'mc', [['Câu 2', 'C', ABCD]], 'C. Có khoảng 25 000 loài động vật.'],
+    [114, 'Đọc', 3, 'Chi tiết: động vật sống tự do, không sợ săn bắn', 'doc', null, 'Con người xuất hiện không làm chúng sợ; sư tử nằm nghỉ dưới tán cây, dửng dưng nhìn xe du lịch; voi lững thững đi qua đường ngay trước mũi xe du khách.'],
+    [114, 'Đọc', 4, 'Suy nghĩ về các loài động vật ở đây', 'doc', null, 'Ví dụ: Chúng thật hạnh phúc vì được sống tự do, an toàn trong môi trường tự nhiên.'],
+    [114, 'Đọc', 5, 'Nội dung chính của bài', 'doc', null, 'Giới thiệu khu bảo tồn Ngô-rông-gô-rô rộng lớn, có rất nhiều loài động vật được sống tự do, an toàn.'],
+    [114, 'Luyện từ và câu', 1, 'Xếp từ có tiếng "bình" vào nhóm', 'ltvc', null, 'a) Bình = yên ổn: bình an, bình yên, thanh bình, hoà bình.\nb) Bình = xem xét, xác định: bình chọn, bình luận, bình phẩm, bình xét.'],
+    [114, 'Luyện từ và câu', 2, 'Từ thích hợp thay bông hoa', 'ltvc', [['a) cuộc sống …', ['bình yên', 'bình an', 'thanh bình']], ['b) tượng trưng cho …', 'hoà bình'], ['c) đẹp và …', ['thanh bình', 'bình yên']]], 'a) bình yên (bình an); b) hoà bình; c) thanh bình.'],
+    [115, 'Luyện từ và câu', 3, 'Lựa chọn từ ngữ theo tranh, giải thích', 'ltvc', null, 'a) chao liệng (gợi dáng bay nghiêng, uyển chuyển). b) ca hát (nhân hoá, vui tươi). c) gặm (đúng cách con nghé ăn cỏ) — có thể chọn "nhấm nháp" cho sinh động.'],
+    [115, 'Luyện từ và câu', 4, 'Từ ngữ tạo ấn tượng thay ô vuông', 'ltvc', null, 'Ví dụ: a) Giọt sương long lanh / lấp lánh trên phiến lá. b) Trăng thì thầm / trò chuyện với những vì sao. c) Nắng ban mai trải / dệt lụa tơ vàng óng trên cánh đồng.'],
+    [116, 'Viết', 1, 'Viết đoạn văn tưởng tượng (đóng vai nhân vật)', 'viet', null, 'Chọn đề, chọn cách xưng hô (ta / con / tôi), giữ đúng chi tiết chính của truyện và thêm chi tiết mới bất ngờ, hợp lí.'],
+    [116, 'Viết', 3, 'Chỉnh sửa', 'viet', null, 'Đọc lại, sửa nội dung, câu, từ.'],
+    [116, 'Vận dụng', 4, 'Thay lời chú sư tử kể về cuộc sống', 'vandung', null, 'Ví dụ: Tôi là sư tử ở Ngô-rông-gô-rô. Ngày ngày tôi nằm nghỉ dưới tán cây, chẳng ai săn bắn tôi cả.'],
+  ]);
+  A('V2-25', 'vbt', [
+    [89, 'Luyện từ và câu', 1, 'Xếp từ có tiếng "bình"', 'ltvc', null, 'Yên ổn: bình an, bình yên, thanh bình, hoà bình. Xem xét: bình chọn, bình luận, bình phẩm, bình xét.'],
+    [89, 'Luyện từ và câu', 2, 'Chọn từ điền chỗ trống', 'ltvc', [['a) cuộc sống …', ['bình yên', 'bình an', 'thanh bình']], ['b) tượng trưng cho …', 'hoà bình'], ['c) đẹp và …', ['thanh bình', 'bình yên']]], 'a) bình yên; b) hoà bình; c) thanh bình.'],
+    [90, 'Luyện từ và câu', 3, 'Chọn từ theo tranh, giải thích', 'ltvc', null, 'a) chao liệng; b) kêu ran; c) gặm (hoặc nhấm nháp) — nêu lí do từ đó gợi tả rõ hơn.'],
+    [90, 'Luyện từ và câu', 4, 'Điền từ để câu văn ấn tượng', 'ltvc', null, 'a) long lanh; b) thì thầm; c) trải / dệt.'],
+    [91, 'Luyện từ và câu', 5, 'Điền từ thích hợp', 'ltvc', [['a) nói năng …', 'nhỏ nhẹ', ['nhỏ nhen', 'nhỏ nhẹ', 'nhỏ bé']], ['b) duyên dáng và …', 'tha thướt', ['lượt thượt', 'tha thướt', 'lướt thướt']], ['c) Núi rừng Tây Bắc thật …', 'hùng vĩ', ['hùng vĩ', 'hùng tráng', 'hùng hồn']]], 'a) nhỏ nhẹ; b) tha thướt; c) hùng vĩ.'],
+    [91, 'Viết', 1, 'Viết đoạn văn tưởng tượng', 'viet', null, 'Đóng vai nhân vật, xưng hô phù hợp, thêm chi tiết mới.'],
+    [92, 'Viết', 2, 'Sửa lỗi', 'viet', null, 'Đọc lại và sửa.'],
+    [92, 'Vận dụng', 3, 'Thay lời sư tử viết 2–3 câu', 'vandung', null, 'Xưng "tôi", kể cuộc sống tự do trong khu bảo tồn.'],
+  ]);
+  /* ===== BÀI 26. NGÔI NHÀ CỦA YÊU THƯƠNG ===== */
+  A('V2-26', 'sgk', [
+    [118, 'Đọc', 1, 'Thư gửi cho ai? Tình huống nào khiến bạn viết?', 'doc', null, 'Gửi cho một bạn nhỏ không có nhà ở. Bố đưa tờ báo, bảo đọc để biết trên Trái Đất còn nhiều bạn không có nhà.'],
+    [118, 'Đọc', 2, 'Nội dung chính của bức thư', 'doc', null, 'Bày tỏ sự cảm thông với các bạn không có nhà và mong ước xoá bỏ chiến tranh, xây nhà cho tất cả trẻ em, để chim thú được sống tự do.'],
+    [118, 'Đọc', 3, 'Những câu hỏi thể hiện điều gì?', 'doc', null, 'Sự lo lắng, quan tâm, thương cảm của người viết với bạn nhỏ không nhà.'],
+    [118, 'Đọc', 4, 'Muốn làm gì cho bạn không nhà?', 'doc', null, 'Vứt bỏ bom đạn, súng; xây những ngôi nhà rất to, triệu triệu gian cho trẻ em cả thế giới; bỏ lồng chim, chuồng thú, thêm tiền xây nhà cho các bạn.'],
+    [118, 'Đọc', 5, 'Cảm nghĩ về mong ước của người viết', 'doc', null, 'Ví dụ: Mong ước rất đẹp, nhân hậu, thể hiện tình yêu thương và khát vọng hoà bình.'],
+    [118, 'Luyện từ và câu', 1, 'Tìm tính từ và tác dụng', 'ltvc', null, 'Tính từ: xinh đẹp, hay, hiền lành, ngoan ngoãn, bao la, tự do, khoáng đãng. Tác dụng: miêu tả đặc điểm của chim, hươu nai, thiên nhiên, bầu trời — làm nổi bật ý chúng cần được sống tự do.'],
+    [118, 'Luyện từ và câu', 2, 'Tính từ thay cho "bao la"', 'ltvc', null, 'mênh mông, bát ngát, rộng lớn, bao rộng.'],
+    [118, 'Viết', 1, 'Trả bài đoạn văn tưởng tượng: nghe nhận xét', 'viet', null, 'Ghi nhận xét của thầy cô.'],
+    [118, 'Viết', 2, 'Xác định lỗi cần sửa', 'viet', null, 'Xưng hô, lời kể hợp vai chưa? Nội dung có nối với câu chuyện? Có lỗi từ, câu, chính tả?'],
+    [119, 'Viết', 4, 'Sửa lỗi / viết lại câu văn hay hơn', 'viet', null, 'Viết lại 2–3 câu có hình ảnh, cảm xúc.'],
+    [119, 'Nói và nghe', 1, 'Chung tay bảo vệ động vật: trình bày ý kiến', 'noi', null, 'a) Vì sao cần bảo vệ (động vật giữ cân bằng tự nhiên, nhiều loài sắp tuyệt chủng). b) Việc làm: trồng cây, không chụp ảnh với động vật hoang dã, tuyên truyền. c) Việc em làm được: không bắt chim, không mua đồ làm từ động vật quý hiếm…'],
+    [119, 'Vận dụng', 2, 'Trao đổi với người thân; tìm đọc về công trình kiến trúc nổi tiếng', 'vandung', null, 'Ví dụ: Kim tự tháp Ai Cập, Vạn Lý Trường Thành, tháp Ép-phen.'],
+  ]);
+  A('V2-26', 'vbt', [
+    [93, 'Viết', 1, 'Đọc soát đoạn văn tưởng tượng', 'viet', null, 'Tự đánh giá theo 3 câu hỏi.'],
+    [93, 'Viết', 2, 'Điều muốn học tập từ bạn', 'viet', null, 'Ghi 1–2 điều.'],
+    [93, 'Viết', 3, 'Viết lại câu văn hay hơn', 'viet', null, 'Thêm từ gợi tả, cảm xúc.'],
+    [94, 'Nói và nghe', 1, 'Ý chính trình bày về bảo vệ động vật', 'noi', null, 'Lí do – việc làm – việc em làm được.'],
+    [94, 'Nói và nghe', 2, 'Ghi điều thích / góp ý', 'noi', null, 'Ghi ngắn gọn.'],
+    [95, 'Vận dụng', 1, '2–3 câu về hoạt động bảo vệ động vật', 'vandung', null, 'Viết điều em và người thân đã trao đổi.'],
+    [95, 'Vận dụng', 2, 'Thông tin công trình kiến trúc nổi tiếng', 'vandung', null, 'Ghi tên, nơi có, điều đặc biệt.'],
+  ]);
+  /* ===== BÀI 27. BĂNG TAN ===== */
+  const KI = [['Vịnh Hạ Long … những … thiên nhiên', 'kì quan'], ['Chinh phục E-vơ-rét là một …', 'kì tích'], ['công nhân xây dựng …', 'kì tài'], ['Ở … tiền sử', 'thời kì']];
+  const KI3 = [['a) Ruộng bậc thang là … lao động', 'thành quả', ['thành công', 'thành tích', 'thành quả']], ['b) … hang Sơn Đoòng', 'phát hiện ra', ['trông thấy', 'tìm kiếm', 'phát hiện ra']], ['c) nêu cao … vượt lên số phận', 'quyết tâm', ['quyết tâm', 'dũng cảm', 'kiên trì']]];
+  A('V2-27', 'sgk', [
+    [121, 'Đọc', 1, 'Nguyên nhân dẫn đến băng tan', 'doc', null, 'Trái Đất nóng lên.'],
+    [121, 'Đọc', 2, 'Hậu quả của băng tan', 'doc', null, 'Với con người: nước biển dâng, đất ven biển nhiễm mặn, nước ngọt ít đi, đảo có thể bị nhấn chìm, người mất đất, mất nhà.\nVới động vật: gấu Bắc Cực phải bơi xa kiếm ăn, mất dần môi trường sống; chim cánh cụt thiếu thức ăn, mất nơi ở; nhiều loài có nguy cơ tuyệt chủng.'],
+    [121, 'Đọc', 3, 'Nội dung mỗi phần của bài', 'doc', null, 'Phần 1 (đoạn 1): nguyên nhân băng tan. Phần 2 (đoạn 2–3): hậu quả của băng tan. Phần 3 (đoạn cuối): mỗi người cần chung tay bảo vệ môi trường.'],
+    [121, 'Đọc', 4, 'Bài đọc giúp em hiểu thêm gì?', 'doc', null, 'Ví dụ: Trái Đất nóng lên gây băng tan, ảnh hưởng tới động vật và con người; em cần bảo vệ môi trường.'],
+    [121, 'Luyện từ và câu', 1, 'Xếp từ có tiếng "kì"', 'ltvc', null, 'a) "lạ": kì tài, kì diệu, kì ảo, kì quan, kì tích, kì vĩ.\nb) "thời hạn": chu kì, học kì, thời kì, định kì.'],
+    [121, 'Luyện từ và câu', 2, 'Từ thay bông hoa', 'ltvc', KI, 'a) kì quan; b) kì tích; c) kì tài; d) thời kì.'],
+    [121, 'Luyện từ và câu', 3, 'Lựa chọn từ ngữ hoàn thành câu', 'ltvc', KI3, 'a) thành quả; b) phát hiện ra; c) quyết tâm.'],
+    [122, 'Viết', 1, 'Viết đoạn kết thúc khác cho câu chuyện', 'viet', null, 'Chọn truyện (Vệt phấn trên mặt bàn / Bài học quý / Đôi cánh của ngựa trắng), nhớ đoạn kết cũ, tưởng tượng kết thúc mới hợp lí, có cảm xúc.'],
+    [122, 'Viết', 3, 'Nghe nhận xét, chỉnh sửa', 'viet', null, 'Sửa lỗi, viết lại vài câu hay hơn.'],
+    [122, 'Vận dụng', 4, 'Đọc đoạn văn cho người thân nghe', 'vandung', null, 'Ghi lại nhận xét.'],
+  ]);
+  A('V2-27', 'vbt', [
+    [95, 'Luyện từ và câu', 1, 'Xếp từ có tiếng "kì"', 'ltvc', null, '"lạ": kì tài, kì diệu, kì ảo, kì quan, kì tích, kì vĩ. "thời hạn": chu kì, học kì, thời kì, định kì.'],
+    [96, 'Luyện từ và câu', 2, 'Chọn từ điền chỗ trống', 'ltvc', KI, 'a) kì quan; b) kì tích; c) kì tài; d) thời kì.'],
+    [96, 'Luyện từ và câu', 3, 'Điền từ ngữ phù hợp', 'ltvc', KI3, 'a) thành quả; b) phát hiện ra; c) quyết tâm.'],
+    [96, 'Luyện từ và câu', 4, 'Đặt câu với mỗi từ', 'ltvc', null, 'Mỗi câu dùng đúng nghĩa của từ. Ví dụ: "Em được khen thưởng cuối học kì."'],
+    [97, 'Viết', 1, 'Viết đoạn kết thúc khác', 'viet', null, 'Tưởng tượng hợp lí, nối tiếp câu chuyện.'],
+    [97, 'Viết', 2, 'Viết lại câu cho hay hơn', 'viet', null, 'Thêm từ gợi tả, cảm xúc.'],
+    [97, 'Vận dụng', 3, 'Ghi nhận xét của người thân', 'vandung', null, 'Ghi ngắn gọn.'],
+  ]);
+  /* ===== BÀI 28. CHUYẾN DU LỊCH THÚ VỊ ===== */
+  A('V2-28', 'sgk', [
+    [124, 'Đọc', 1, 'Dương đi đâu? Điểm ấn tượng nhất?', 'doc', null, 'Đi Pa-ri, thủ đô nước Pháp; ấn tượng nhất với tháp Ép-phen.'],
+    [124, 'Đọc', 2, 'Tháp Ép-phen đẹp như thế nào?', 'doc', null, 'Cao sừng sững trên nền trời xanh, đẹp hơn trên phim ảnh; có 20 000 ngọn đèn và 336 máy chiếu sáng, buổi tối lung linh làm nổi bật kiến trúc độc đáo.'],
+    [124, 'Đọc', 3, 'Vì sao Pa-ri trở nên thân thiện hơn?', 'doc', null, 'Nhờ bà Mi-su tận tình dẫn Dương đi tham quan, trò chuyện thân mật như đôi bạn.'],
+    [124, 'Đọc', 4, 'Hiểu biết về Pa-ri', 'doc', null, 'Pa-ri là thủ đô nước Pháp, được gọi là "kinh đô ánh sáng"; có tháp Ép-phen, bảo tàng Lu-vơ-rơ, Khải Hoàn Môn, tàu điện ngầm.'],
+    [124, 'Luyện từ và câu', 1, 'Công dụng dấu gạch ngang trong câu chuyện', 'ltvc', null, 'Đánh dấu lời nói trực tiếp của nhân vật (bà Mi-su, Dương).'],
+    [124, 'Luyện từ và câu', 2, 'Công dụng khác của dấu gạch ngang, ví dụ', 'ltvc', null, 'Đánh dấu các ý liệt kê (đầu dòng); nối các từ ngữ trong một liên danh (tuyến Hà Nội – Hải Phòng); đánh dấu phần chú thích.'],
+    [125, 'Viết', 1, 'Đọc thư điện tử, trả lời câu hỏi', 'viet', null, 'a) Chúc mừng sinh nhật cô An; nhận biết nhanh nhờ dòng "Chủ đề". b) Gửi ảnh bằng tệp đính kèm.'],
+    [125, 'Viết', 2, 'Cách viết thư điện tử, gửi tệp đính kèm', 'viet', null, 'Bước 1: tạo chủ đề ngắn gọn. Bước 2: viết thư, đính kèm tệp. Bước 3: bấm "Gửi". Đọc soát lỗi và kiểm tra địa chỉ email trước khi gửi.'],
+    [126, 'Đọc mở rộng', 1, 'Đọc về công trình kiến trúc nổi tiếng, viết phiếu', 'noi', null, 'Ví dụ: Kim tự tháp (Ai Cập), Đền Ăng-co Vát (Cam-pu-chia), Nhà hát Con Sò (Ô-xtrây-li-a).'],
+    [126, 'Vận dụng', 2, 'Chia sẻ với người thân cách viết thư điện tử', 'vandung', null, 'Nói lại 3 bước.'],
+  ]);
+  A('V2-28', 'vbt', [
+    [98, 'Viết', 1, 'Thư điện tử: nội dung, cách gửi ảnh', 'viet', null, 'a) Chúc mừng sinh nhật cô; dựa vào chủ đề thư. b) Tệp đính kèm.'],
+    [98, 'Viết', 2, 'Cần nhớ gì khi viết thư điện tử', 'viet', null, 'Tạo chủ đề, viết ngắn gọn, chọn đúng tệp đính kèm, soát lỗi và địa chỉ người nhận.'],
+    [99, 'Đọc mở rộng', 1, 'Phiếu đọc sách về công trình kiến trúc', 'noi', null, 'Tên công trình, quốc gia, điểm độc đáo.'],
+    [99, 'Đọc mở rộng', 2, 'Suy nghĩ về công trình', 'noi', null, 'Viết 2–3 câu.'],
+    [99, 'Vận dụng', 3, 'Ý kiến người thân về cách viết thư điện tử', 'vandung', null, 'Ghi ngắn gọn.'],
+  ]);
+  /* ===== BÀI 29. LỄ HỘI Ở NHẬT BẢN ===== */
+  A('V2-29', 'sgk', [
+    [128, 'Đọc', 1, 'Lễ hội lớn nhất, lâu đời nhất', 'doc', null, 'Lễ hội Hoa anh đào.'],
+    [128, 'Đọc', 2, 'Hoạt động trong lễ hội đó', 'doc', null, 'Mọi người ngồi dưới gốc anh đào ngắm hoa, liên hoan, hát hò, nhảy múa.'],
+    [128, 'Đọc', 3, 'Lễ hội Búp bê và tết Thiếu nhi khác nhau', 'doc', null, 'Búp bê: dành cho bé gái; ngày 3/3; cầu may mắn, sức khoẻ; trưng bày búp bê Hi-na, ăn cơm đậu đỏ, bánh hi-si-mô-chi.\nTết Thiếu nhi: dành cho bé trai; ngày 5/5; mong sức khoẻ và thành công; treo cờ cá chép sặc sỡ trên nóc nhà.'],
+    [128, 'Đọc', 4, 'Thích lễ hội nào nhất?', 'doc', null, 'Ví dụ: lễ hội Hoa anh đào — vì được ngắm hoa đẹp, cả nhà vui vẻ bên nhau.'],
+    [128, 'Đọc', 5, 'Ngày lễ, tết cho trẻ em ở Việt Nam', 'doc', null, 'Tết Trung thu (rước đèn, phá cỗ, xem múa lân); ngày Quốc tế Thiếu nhi 1/6 (vui chơi, nhận quà).'],
+    [129, 'Luyện từ và câu', 1, 'Dấu câu thay bông hoa, công dụng', 'ltvc', null, 'Việt – Lào: dấu gạch ngang nối các từ trong liên danh. Trước mỗi thắng cảnh (Cố đô Luông Pha Bang…, Cánh đồng Chum…, Hồ thuỷ điện Nam Ngum…): dấu gạch ngang đánh dấu các ý liệt kê.'],
+    [129, 'Luyện từ và câu', 2, 'Đặt dấu ngoặc kép, ngoặc đơn', 'ltvc', null, 'a) "Nàng Bạch Tuyết và bảy chú lùn" …; câu chuyện "Nàng Bạch Tuyết" trong tập "Truyện cổ Grim".\nb) Trần Văn Cẩn (1910 - 1994) …; bức tranh "Em Thuý" (1943) …'],
+    [129, 'Luyện từ và câu', 3, 'Đặt 1–2 câu dùng dấu gạch ngang / ngoặc kép / ngoặc đơn', 'ltvc', null, 'Ví dụ: Em rất thích truyện "Dế Mèn phiêu lưu kí". Bạn Lan (lớp trưởng) đọc to cho cả lớp nghe.'],
+    [130, 'Viết', 1, 'Viết thư điện tử cho bạn ở xa', 'viet', null, 'Chủ đề: "Thư thăm bạn". Nội dung: hỏi thăm sức khoẻ, học tập của bạn; kể chuyện của mình; nêu mong muốn, dự định. Có thể đính kèm ảnh.'],
+    [130, 'Viết', 3, 'Đọc soát và chỉnh sửa', 'viet', null, 'Soát chính tả, diễn đạt, địa chỉ email.'],
+    [130, 'Vận dụng', 4, 'Trao đổi với người thân về thư đã viết', 'vandung', null, 'Ghi góp ý.'],
+  ]);
+  A('V2-29', 'vbt', [
+    [100, 'Luyện từ và câu', 1, 'Điền dấu câu, nêu công dụng', 'ltvc', null, 'Việt – Lào (gạch ngang nối liên danh); đầu mỗi thắng cảnh: gạch ngang đánh dấu ý liệt kê.'],
+    [100, 'Luyện từ và câu', 2, 'Khôi phục dấu ngoặc kép, ngoặc đơn', 'ltvc', null, 'a) "Nàng Bạch Tuyết và bảy chú lùn", "Nàng Bạch Tuyết", "Truyện cổ Grim". b) (1910 - 1994), (1943).'],
+    [101, 'Luyện từ và câu', 3, 'Viết 1–2 câu dùng dấu câu', 'ltvc', null, 'Chọn một dấu và dùng đúng công dụng.'],
+    [102, 'Luyện từ và câu', 4, 'Chuyển câu thành câu có dấu gạch ngang', 'ltvc', null, 'Xiêm Riệp (Cam-pu-chia) có nhiều địa điểm du lịch hấp dẫn:\n– đền Ăng-co Vát;\n– Ăng-co Thom;\n– biển hồ Tôn-lê Sáp.\nDấu gạch ngang đánh dấu các ý liệt kê.'],
+    [102, 'Viết', 1, 'Viết thư điện tử', 'viet', null, 'Điền địa chỉ người nhận, chủ đề, nội dung thư.'],
+    [103, 'Viết', 2, 'Sửa lỗi theo nhận xét', 'viet', null, 'Ghi lỗi và cách sửa.'],
+    [103, 'Vận dụng', 3, 'Góp ý của người thân', 'vandung', null, 'Ghi ngắn gọn.'],
+  ]);
+  /* ===== BÀI 30. NGÀY HỘI ===== */
+  A('V2-30', 'sgk', [
+    [132, 'Đọc', 1, 'Hình ảnh giới thiệu trại hè ở khổ đầu, ý nghĩa', 'doc', null, '"Như trăm sông dồn biển", "Thế giới thu nhỏ lại" — thiếu nhi khắp thế giới tụ hội đông vui trong khu trại hè.'],
+    [132, 'Đọc', 2, 'Đặc điểm khác nhau của các bạn', 'doc', null, 'Đến từ nhiều nơi (châu Mỹ, Việt Nam…), màu da khác nhau (da đen, da vàng, da đỏ), tiếng nói khác nhau.'],
+    [132, 'Đọc', 3, 'Lời nhắn, lời chúc gửi bồ câu trắng', 'doc', null, 'Ví dụ: chúc thế giới hoà bình, thiếu nhi các nước là bạn bè, đoàn kết.'],
+    [132, 'Đọc', 4, 'Bầu trời ở khổ thơ cuối', 'doc', null, 'Cả một trời chim trắng, cả một trời ánh nắng, cả một trời cao xanh — rộng lớn, tươi sáng, thanh bình.'],
+    [132, 'Đọc', 5, 'Em sẽ nói gì về Việt Nam ở trại hè', 'doc', null, 'Ví dụ: Việt Nam có vịnh Hạ Long đẹp, người dân thân thiện, có món phở rất ngon.'],
+    [132, 'Luyện từ và câu', 1, 'Tính từ chỉ màu sắc; đặt câu', 'ltvc', null, 'trắng, đen, vàng, đỏ, xanh. Ví dụ: Bầu trời xanh ngắt.'],
+    [132, 'Luyện từ và câu', 2, 'Câu thơ có nhân hoá, tác dụng', 'ltvc', null, '"Bàn tay ơi, tung lên!" — gọi bàn tay như gọi người, làm câu thơ sinh động, thể hiện niềm vui hào hứng.'],
+    [132, 'Viết', 1, 'Đọc giấy mời, tìm thông tin', 'viet', null, 'Người mời: Vũ Mạnh Hoàn, lớp trưởng, thay mặt lớp 4A. Người được mời: bạn Ngô Minh Loan, lớp trưởng lớp 4B. Sự kiện: buổi thi Kể chuyện sáng tạo của lớp 4A. Thời gian: 15 giờ 30 phút, thứ Năm, 11/4/2024. Địa điểm: phòng học lớp 4A. Mong muốn: "Rất vui được đón tiếp bạn!"'],
+    [133, 'Viết', 2, 'Viết giấy mời dự thi Hùng biện tiếng Việt', 'viet', null, 'Theo mẫu: tên giấy mời – người được mời – sự kiện – thời gian – địa điểm – lời mong muốn – người mời (kí tên).'],
+    [133, 'Viết', 4, 'Chỉnh sửa giấy mời', 'viet', null, 'Soát đủ thông tin, chính tả, trang trí.'],
+    [133, 'Nói và nghe', 1, 'Cuộc sống xanh: kể việc em làm giữ môi trường', 'noi', null, 'Nói rõ: việc gì, ở đâu, khi nào, ai tham gia, diễn ra thế nào, cảm xúc của em.'],
+    [133, 'Vận dụng', 2, 'Việc gia đình cần làm để bảo vệ môi trường', 'vandung', null, 'Ví dụ: phân loại rác, tiết kiệm điện nước, trồng cây, hạn chế túi ni lông.'],
+  ]);
+  A('V2-30', 'vbt', [
+    [103, 'Viết', 1, 'Điền thông tin giấy mời', 'viet', null, 'Người mời, người được mời, sự kiện, thời gian, địa điểm, mong muốn (xem SGK trang 132).'],
+    [104, 'Viết', 2, 'Viết giấy mời thi Hùng biện tiếng Việt', 'viet', null, 'Đủ các mục như mẫu.'],
+    [105, 'Viết', 3, 'Chỉnh sửa giấy mời', 'viet', null, 'Ghi lỗi và cách sửa.'],
+    [105, 'Nói và nghe', 1, 'Chuẩn bị kể việc giữ môi trường', 'noi', null, 'Việc gì – ở đâu, khi nào, ai – diễn biến – cảm xúc.'],
+    [106, 'Nói và nghe', 2, 'Việc dự kiến làm để giữ môi trường', 'noi', null, 'Ví dụ: trồng cây, nhặt rác sân trường.'],
+    [106, 'Vận dụng', 3, 'Việc gia đình cần làm', 'vandung', null, 'Ghi 2–3 việc.'],
+  ]);
+  /* ===== ÔN TẬP VÀ ĐÁNH GIÁ CUỐI NĂM ===== */
+  const NOI7 = ['a', 'b', 'c', 'd', 'e', 'g', 'h'];
+  const OCK2 = [['(1) Bầu trời trong quả trứng', 'b', NOI7], ['(2) Sự tích con Rồng cháu Tiên', 'a', NOI7], ['(3) Cây đa quê hương', 'e', NOI7], ['(4) Ngôi nhà của yêu thương', 'c', NOI7], ['(5) Chuyến du lịch thú vị', 'd', NOI7], ['(6) Quả ngọt cuối mùa', 'h', NOI7], ['(7) Vẽ màu', 'g', NOI7]];
+  const OCHU = [['Trái nghĩa với "trắng"', 'đen'], ['Dấu kết thúc câu kể', ['dấu chấm', 'chấm']], ['Dấu ngăn trạng ngữ với chủ ngữ', ['dấu phẩy', 'phẩy']], ['Danh từ gọi tên sự vật riêng', 'danh từ riêng'], ['Danh từ gọi tên một loại sự vật', 'danh từ chung'], ['Thành phần nêu người, vật… được nói đến', 'chủ ngữ'], ['Gọi, tả vật bằng từ ngữ chỉ người', 'nhân hoá'], ['Trái nghĩa với "trẻ"', 'già'], ['Trái nghĩa với "vui"', 'buồn'], ['Trái nghĩa với "nổi"', 'chìm'], ['Bổ sung thời gian, nơi chốn, mục đích', 'trạng ngữ'], ['Từ chỉ đặc điểm', 'tính từ']];
+  const ONCK2 = [
+    [134, 'Ôn tập', 1, 'Quan sát tranh cánh buồm', 'doc', null, 'a) Mỗi cánh buồm ghi tên một chủ điểm đã học. b) Ghi các chủ điểm còn lại của tập hai. c) Chọn một ý, ví dụ: "Bằng con đường học tập, tương lai của em sẽ ngày càng rộng mở."'],
+    [135, 'Ôn tập', 2, 'Nối tên bài đọc với nội dung', 'doc', OCK2, '(1)-b, (2)-a, (3)-e, (4)-c, (5)-d, (6)-h, (7)-g.'],
+    [135, 'Ôn tập', 4, 'Trò chơi: tìm chủ ngữ, vị ngữ', 'ltvc', null, 'Vòng 1: Những đám mây trắng – nhởn nhơ bay trên bầu trời; Cây bàng trước ngõ – đang nảy những chồi non; Đàn bướm vàng – lượn bên những bông hoa. Vòng 2, 3: tự điền vị ngữ / chủ ngữ hợp nghĩa (ví dụ: "Hoa phượng thường nở hoa vào mùa hè").'],
+    [136, 'Ôn tập', 5, 'Giải ô chữ Tiếng Việt lí thú (hàng ngang)', 'ltvc', OCHU, 'đen; dấu chấm; dấu phẩy; danh từ riêng; danh từ chung; chủ ngữ; nhân hoá; già; buồn; chìm; trạng ngữ; tính từ.'],
+    [137, 'Ôn tập', 2, 'Công dụng của mỗi dấu câu', 'ltvc', null, 'Gạch ngang: đặt đầu dòng đánh dấu các ý liệt kê. Ngoặc kép: đánh dấu tên tác phẩm, tài liệu. Ngoặc đơn: đánh dấu phần chú thích. Hai chấm: báo hiệu phần giải thích, liệt kê.'],
+    [137, 'Ôn tập', 3, 'Chọn dấu ngoặc kép, hai chấm, gạch ngang', 'ltvc', null, 'cuốn sách "Những bức thư giải Nhất Việt Nam", … như:\n– Thư gửi cho một người bạn…\n– Thư gửi một người mà tôi ngưỡng mộ nhất\n– Thư gửi cho một bạn nhỏ không nhà.'],
+    [137, 'Ôn tập', 4, 'Thêm trạng ngữ cho câu', 'ltvc', null, 'Ví dụ: Tối thứ Bảy, chúng tôi đi xem phim "Vua sư tử". Trên bậu cửa, mèo con đang nằm sưởi nắng. Sáng sớm, Nam nghe thấy tiếng chim hót ríu ran.'],
+    [138, 'Ôn tập', 5, 'Viết 3–5 câu có nhân hoá (dựa bài Giọt sương)', 'ltvc', null, 'Ví dụ: Giọt sương nằm nghiêng trên phiến lá lắng nghe đêm. Chị gió thì thào trong vườn trăng. Khi bình minh đến, sương tan vào đất để gọi sự sống.'],
+    [138, 'Ôn tập', 6, 'Viết bài văn tả loài cây ở địa phương', 'viet', null, 'Mở bài – thân bài (bao quát, từng bộ phận, ích lợi) – kết bài (tình cảm).'],
+    [139, 'Đánh giá', 1, 'Chiều thu quê em: kể 5 sự vật; 2 câu nhân hoá', 'doc', null, 'Sự vật: nắng chiều, chuồn kim, hoa chuối, con chim, dòng sông, con bò, cánh diều, lúa, dừa, mây. Nhân hoá: "Chuồn kim khâu lá trong vườn", "Cánh diều ca hát rong chơi", "Lúa bá vai nhau chạy miết", "Dừa cầm gió lọt kẽ tay", "Mây trốn đâu rồi chẳng biết".'],
+    [141, 'Đánh giá', 2, 'Hơn một nghìn ngày vòng quanh Trái Đất (câu 2, 3)', 'mc', [['Câu 2', 'B', ABCD], ['Câu 3', 'B', ABCD]], 'Câu 2: B. Thái Bình Dương. Câu 3: B. Vì thấy nơi này rất yên bình (sóng yên biển lặng).'],
+    [141, 'Đánh giá', 3, 'Các câu hỏi tự luận (1, 4, 5, 6, 8)', 'doc', null, '1) Hạm đội 5 thuyền của Ma-gien-lăng rời cảng Xê-vi-la ra khơi. 4) Hết thức ăn, nước ngọt; nhiều người chết; giao tranh, Ma-gien-lăng bỏ mình. 5) Châu Âu → Đại Tây Dương → Thái Bình Dương → Ấn Độ Dương → châu Âu. 6) Khẳng định Trái Đất hình cầu, phát hiện Thái Bình Dương và nhiều vùng đất mới. 8) TN: Khi tới gần mỏm cực nam; CN: đoàn thám hiểm; VN: phát hiện một eo biển dẫn tới một đại dương mênh mông.'],
+    [141, 'Đánh giá', 4, 'Viết: tả cây hoa hoặc kể cuộc gặp khi trở về', 'viet', null, 'Đề 1: tả cây hoa theo dàn ý 3 phần. Đề 2: tưởng tượng, xưng "tôi", kể cuộc gặp gỡ, cảm xúc.'],
+  ];
+  A('V2-CK', 'sgk', ONCK2);
+  A('V2-CK', 'vbt', [
+    [107, 'Tiết 1–2', 1, 'Tranh cánh buồm', 'doc', null, ONCK2[0][6]],
+    [108, 'Tiết 1–2', 2, 'Nối tên bài đọc với nội dung', 'doc', OCK2, ONCK2[1][6]],
+    [108, 'Tiết 1–2', 3, 'Trò chơi chủ ngữ, vị ngữ', 'ltvc', null, ONCK2[2][6]],
+    [109, 'Tiết 1–2', 4, 'Giải ô chữ', 'ltvc', OCHU, ONCK2[3][6]],
+    [110, 'Tiết 3–4', 1, 'Nối dấu câu với công dụng', 'ltvc', null, ONCK2[4][6]],
+    [110, 'Tiết 3–4', 2, 'Điền ngoặc kép, hai chấm, gạch ngang', 'ltvc', null, ONCK2[5][6]],
+    [110, 'Tiết 3–4', 3, 'Thêm trạng ngữ', 'ltvc', null, ONCK2[6][6]],
+    [110, 'Tiết 3–4', 4, '3–5 câu có nhân hoá', 'ltvc', null, ONCK2[7][6]],
+    [111, 'Tiết 5–6', 1, 'Bài văn tả loài cây ở địa phương', 'viet', null, ONCK2[8][6]],
+  ]);
 })(window.GV);
