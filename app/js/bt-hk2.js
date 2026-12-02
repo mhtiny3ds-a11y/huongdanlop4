@@ -704,4 +704,174 @@
     [103, 'Tiết 3', 3, '6 khay chỉ, 360 cuộn', 'so', [['a) Chỉ trắng chiếm', '1/6'], ['b) Đỏ và xanh (cuộn)', '120']], 'Mỗi khay: 360 : 6 = 60 (cuộn). a) 1/6  b) 60 × 2 = 120 (cuộn)'],
     [103, 'Tiết 3', 4, '54 bánh khoái, 5/9 nhân cá kình', 'so', [['Bánh nhân tôm', '24']], 'Nhân cá kình: 54 × 5/9 = 30. Nhân tôm: 54 − 30 = 24 (chiếc).'],
   ]);
+  /* ===== BÀI 67. ÔN TẬP SỐ TỰ NHIÊN ===== */
+  A('T67', 'sgk', [
+    [102, 'Luyện tập 1', 1, 'Viết số và đọc số (theo mẫu)', 'so', [['2 trăm nghìn, 4 chục nghìn, 6 trăm, 3 chục, 8 đơn vị', '240638'], ['7 triệu, 9 trăm nghìn, 6 nghìn, 4 trăm, 5 chục', '7906450'], ['5 triệu, 8 trăm nghìn, 3 chục nghìn, 9 trăm', '5830900']], '240 638: hai trăm bốn mươi nghìn sáu trăm ba mươi tám.\n7 906 450: bảy triệu chín trăm linh sáu nghìn bốn trăm năm mươi.\n5 830 900: năm triệu tám trăm ba mươi nghìn chín trăm.'],
+    [102, 'Luyện tập 1', 2, 'Viết thành tổng; Số?', 'so', [['40 000 + 5 000 + 80 + ? = 45 086', '6'], ['700 000 + 90 000 + ? + 300 + 20 = 794 320', '4000'], ['5 000 000 + 600 000 + 2 000 + ? + 4 = 5 602 904', '900']], 'a) 9 834 = 9 000 + 800 + 30 + 4; 35 612 = 30 000 + 5 000 + 600 + 10 + 2; 653 940 = 600 000 + 50 000 + 3 000 + 900 + 40; 7 308 054 = 7 000 000 + 300 000 + 8 000 + 50 + 4.\nb) 6; 4 000; 900'],
+    [102, 'Luyện tập 1', 3, 'Hai số liên tiếp, chẵn liên tiếp, lẻ liên tiếp', 'so', [['a) Liên tiếp hơn kém', '1'], ['b) Chẵn liên tiếp hơn kém', '2'], ['c) Lẻ liên tiếp hơn kém', '2']], 'a) 1  b) 2  c) 2'],
+    [103, 'Luyện tập 1', 4, 'Giá trị chữ số 6 và chữ số 9', 'so', [['Chữ số 6 trong 46 094', '6000'], ['Chữ số 9 trong 46 094', '90'], ['Chữ số 6 trong 903 460', '60'], ['Chữ số 9 trong 903 460', '900000'], ['Chữ số 6 trong 6 791 400', '6000000'], ['Chữ số 9 trong 6 791 400', '90000']], '46 094: 6 000 và 90. 903 460: 60 và 900 000. 6 791 400: 6 000 000 và 90 000.'],
+    [103, 'Luyện tập 1', 5, 'Bốn số liên tiếp, lẻ liên tiếp, chẵn liên tiếp', 'so', [['a) 999; ?; 1 001; ?', '1000; 1002'], ['b) 2 987; 2 989; ?; ?', '2991; 2993'], ['c) 74 500; ?; 74 504; ?', '74502; 74506']], 'a) 1 000; 1 002  b) 2 991; 2 993  c) 74 502; 74 506'],
+    [103, 'Luyện tập 2', 1, 'Đ, S', 'so', [['a) Số tự nhiên bé nhất là 0', 'Đ', DS], ['b) Liền sau 1 000 000 là 1 000 001', 'Đ', DS], ['c) Số tự nhiên lớn nhất là 9 999 999', 'S', DS], ['d) Không có số tự nhiên lớn nhất', 'Đ', DS]], 'a) Đ  b) Đ  c) S  d) Đ'],
+    [103, 'Luyện tập 2', 2, 'Con voi nặng nhất; xe đạp rẻ nhất', 'chon', [['a) Voi nặng nhất', 'C', ABCD], ['b) Xe rẻ nhất', 'D', ABCD]], 'a) 4 920 kg — C  b) 4 550 000 đồng — D'],
+    [104, 'Luyện tập 2', 3, 'Làm tròn 96 208 984', 'so', [['a) Hàng nghìn', '96209000'], ['b) Hàng chục nghìn', '96210000'], ['c) Hàng trăm nghìn', '96200000']], 'a) 96 209 000  b) 96 210 000  c) 96 200 000'],
+    [104, 'Luyện tập 2', 4, 'Số học sinh 4 trường: 2 065, 1 892, 2 131, 1 868', 'so', [['Nguyễn Trãi', '2131'], ['Quang Trung', '1892'], ['Nguyễn Du', '1868'], ['Lê Lợi', '2065']], 'Nguyễn Trãi nhiều nhất: 2 131. Lê Lợi số lẻ (còn lại): 2 065. Quang Trung hơn Nguyễn Du: 1 892 và 1 868.\nb) 1 868; 1 892; 2 065; 2 131.'],
+    [104, 'Luyện tập 2', 5, 'Số chẵn bé nhất có bốn chữ số từ 0, 1, 2, 3', 'so', [['Số', '1032']], 'Chữ số đầu nhỏ nhất khác 0 là 1, chữ số cuối phải chẵn: 1 032.'],
+  ]);
+  A('T67', 'vbt', [
+    [104, 'Tiết 1', 1, 'Viết số, đọc số (theo mẫu)', 'so', [['5 trăm nghìn, 3 chục nghìn, 8 trăm, 5 chục, 2 đơn vị', '530852'], ['8 triệu, 3 trăm nghìn, 4 nghìn, 3 trăm, 7 chục', '8304370'], ['3 triệu, 9 trăm nghìn, 5 chục nghìn, 3 trăm', '3950300']], '530 852: năm trăm ba mươi nghìn tám trăm năm mươi hai.\n8 304 370: tám triệu ba trăm linh bốn nghìn ba trăm bảy mươi.\n3 950 300: ba triệu chín trăm năm mươi nghìn ba trăm.'],
+    [104, 'Tiết 1', 2, 'Viết thành tổng; Số?', 'so', [['50 000 + 6 000 + 40 + ? = 56 045', '5'], ['400 000 + 80 000 + ? + 600 + 30 = 487 630', '7000'], ['8 000 000 + 900 000 + 5 000 + ? + 4 = 8 905 014', '10']], 'a) 6 835 = 6 000 + 800 + 30 + 5; 47 561 = 40 000 + 7 000 + 500 + 60 + 1; 816 = 800 + 10 + 6; 570 = 500 + 70; 9 250 308 = 9 000 000 + 200 000 + 50 000 + 300 + 8.\nb) 5; 7 000; 10'],
+    [105, 'Tiết 1', 3, 'Số liên tiếp; số liền trước 1 000 000', 'so', [['a)', '1'], ['b)', '2'], ['c)', '2'], ['d) Liền trước 1 000 000', '999999']], 'a) 1  b) 2  c) 2  d) 999 999'],
+    [105, 'Tiết 1', 4, 'Giá trị chữ số 5 và 8', 'so', [['5 trong 57 408', '50000'], ['8 trong 57 408', '8'], ['5 trong 803 520', '500'], ['8 trong 803 520', '800000'], ['5 trong 5 683 400', '5000000'], ['8 trong 5 683 400', '80000']], '57 408: 50 000; 8. 803 520: 500; 800 000. 5 683 400: 5 000 000; 80 000.'],
+    [105, 'Tiết 1', 5, 'Số liên tiếp, lẻ, chẵn liên tiếp', 'so', [['a)', '998; 999; 1000; 1001'], ['b)', '7595; 7597; 7599; 7601'], ['c)', '85426; 85428; 85430; 85432'], ['d)', '5996; 5998; 6000; 6002; 6004']], 'a) 999; 1 000  b) 7 595; 7 601  c) 85 426; 85 430  d) 5 996; 5 998; 6 004'],
+    [106, 'Tiết 2', 1, 'Đ, S', 'so', [['a) Bé nhất là 1', 'S', DS], ['b) Liền sau 999 999 là 1 000 000', 'Đ', DS], ['c) Liền trước của 0 là 1', 'S', DS], ['d) Có số bé nhất', 'Đ', DS]], 'a) S (là 0)  b) Đ  c) S (0 không có số liền trước)  d) Đ'],
+    [106, 'Tiết 2', 2, 'Voi nặng nhất; xe đạp giá cao nhất', 'chon', [['a)', 'B', ABCD], ['b)', 'B', ABCD]], 'a) 4 120 kg — B  b) 5 210 000 đồng — B'],
+    [106, 'Tiết 2', 3, 'Làm tròn 15 497 800', 'so', [['a) Hàng nghìn', '15498000'], ['b) Hàng chục nghìn', '15500000'], ['c) Hàng trăm nghìn', '15500000']], 'a) 15 498 000  b) 15 500 000  c) 15 500 000'],
+    [107, 'Tiết 2', 4, 'Học sinh 4 trường: 2 184, 1 791, 2 218, 1 785', 'so', [['Nguyễn Siêu', '2218'], ['Nguyễn Huệ', '1785'], ['Nguyễn Nhạc', '1791'], ['Nguyễn Hoàng', '2184']], 'Nguyễn Siêu nhiều nhất: 2 218. Nguyễn Hoàng số chẵn còn lại: 2 184. Nguyễn Huệ ít hơn Nguyễn Nhạc: 1 785 và 1 791.\nb) 2 218; 2 184; 1 791; 1 785.'],
+    [107, 'Tiết 2', 5, 'Từ 0, 1, 2, 3: số lẻ bé nhất, lớn nhất', 'so', [['a) Lẻ bé nhất', '1023'], ['b) Lẻ lớn nhất', '3201']], 'a) 1 023  b) 3 201'],
+  ]);
+  /* ===== BÀI 68. ÔN TẬP PHÉP TÍNH VỚI SỐ TỰ NHIÊN ===== */
+  A('T68', 'sgk', [
+    [105, 'Luyện tập 1', 1, 'Đặt tính rồi tính', 'dattinh', [['3 458 + 639', '4097'], ['38 794 + 89 152', '127946'], ['62 928 − 45 636', '17292'], ['815 × 6', '4890'], ['509 × 37', '18833'], ['8 962 : 28', DUD('320', 2)]], 'a) 4 097; 127 946; 17 292  b) 4 890; 18 833; 320 (dư 2)'],
+    [105, 'Luyện tập 1', 2, 'Không tính, tìm số thích hợp', 'so', [['319 + 425 = 425 + ?', '319'], ['(173 + 454) + 346 = ? + (454 + 346)', '173']], '319 (giao hoán); 173 (kết hợp)'],
+    [105, 'Luyện tập 1', 3, 'Hai xe bồn 39 000 l, xe 1 hơn 3 000 l', 'giaitoan', [['Xe thứ nhất (l)', '21000'], ['Xe thứ hai (l)', '18000']], 'Bài giải\nXe thứ nhất: (39 000 + 3 000) : 2 = 21 000 (l)\nXe thứ hai: 21 000 − 3 000 = 18 000 (l)\nĐáp số: 21 000 l; 18 000 l.'],
+    [105, 'Luyện tập 1', 4, '17 toa: 9 toa × 15 300 kg, 8 toa × 13 600 kg', 'giaitoan', [['Trung bình mỗi toa (kg)', '14500']], 'Bài giải\nTổng: 15 300 × 9 + 13 600 × 8 = 137 700 + 108 800 = 246 500 (kg)\nTrung bình mỗi toa: 246 500 : 17 = 14 500 (kg)\nĐáp số: 14 500 kg.'],
+    [105, 'Luyện tập 1', 5, 'Tính bằng cách thuận tiện', 'thuantien', [['6 650 + 9 543 + 3 250 − 9 900', '9543']], '(6 650 + 3 250) + 9 543 − 9 900 = 9 900 − 9 900 + 9 543 = 9 543'],
+    [106, 'Luyện tập 2', 1, 'Đặt tính rồi tính', 'dattinh', [['643 709 + 405 642', '1049351'], ['1 657 480 − 821 730', '835750'], ['3 214 × 56', '179984'], ['231 438 : 34', '6807']], '1 049 351; 835 750; 179 984; 6 807'],
+    [106, 'Luyện tập 2', 2, 'Không tính, tìm số thích hợp', 'so', [['49 × 37 = 37 × ?', '49'], ['(214 × 25) × 4 = ? × (25 × 4)', '214'], ['103 × 18 + 103 × 12 = 103 × (18 + ?)', '12']], '49; 214; 12'],
+    [106, 'Luyện tập 2', 3, 'Tính giá trị của biểu thức', 'bieuthuc', [['a) 8 359 + 305 × 38', '19949'], ['b) 4 824 − (9 365 − 5 465) : 15', '4564']], 'a) 8 359 + 11 590 = 19 949\nb) 4 824 − 3 900 : 15 = 4 824 − 260 = 4 564'],
+    [106, 'Luyện tập 2', 4, '300 km, 100 km hết 10 l xăng, 23 400 đồng/l', 'giaitoan', [['Số lít xăng', '30'], ['Số tiền (đồng)', '702000']], 'Bài giải\nSố lít xăng cần: 10 × (300 : 100) = 30 (l)\nSố tiền: 23 400 × 30 = 702 000 (đồng)\nĐáp số: 702 000 đồng.'],
+    [106, 'Luyện tập 2', 5, 'Tính bằng cách thuận tiện', 'thuantien', [['a) 3 506 × 25 × 4', '350600'], ['b) 467 × 46 + 467 × 54', '46700']], 'a) 3 506 × 100 = 350 600  b) 467 × (46 + 54) = 467 × 100 = 46 700'],
+  ]);
+  A('T68', 'vbt', [
+    [108, 'Tiết 1', 1, 'Đặt tính rồi tính', 'dattinh', [['9 837 − 754', '9083'], ['85 736 + 42 257', '127993'], ['45 291 − 24 546', '20745'], ['907 × 8', '7256'], ['615 × 46', '28290'], ['8 750 : 53', DUD('165', 5)]], 'a) 9 083; 127 993; 20 745  b) 7 256; 28 290; 165 (dư 5)'],
+    [108, 'Tiết 1', 2, 'Không tính, viết số vào ô trống', 'so', [['528 + 436 = 436 + ?', '528'], ['(274 + 619) + 281 = ? + (619 + 281)', '274']], '528; 274'],
+    [108, 'Tiết 1', 3, 'Hai xe 38 000 l, xe 1 ít hơn xe 2 5 000 l', 'giaitoan', [['Xe thứ nhất (l)', '16500'], ['Xe thứ hai (l)', '21500']], 'Bài giải\nXe thứ hai: (38 000 + 5 000) : 2 = 21 500 (l)\nXe thứ nhất: 21 500 − 5 000 = 16 500 (l)\nĐáp số: 16 500 l; 21 500 l.'],
+    [109, 'Tiết 1', 4, '16 toa: 7 × 13 600 kg và 9 × 13 040 kg', 'giaitoan', [['Trung bình (kg)', '13285']], 'Bài giải\nTổng: 13 600 × 7 + 13 040 × 9 = 95 200 + 117 360 = 212 560 (kg)\nTrung bình: 212 560 : 16 = 13 285 (kg)\nĐáp số: 13 285 kg.'],
+    [109, 'Tiết 1', 5, 'Tính bằng cách thuận tiện', 'thuantien', [['a) 3 660 + 5 374 + 5 240 − 8 900', '5374'], ['b) 24 700 + 1 450 + 8 550 + 4 300', '39000']], 'a) (3 660 + 5 240) − 8 900 + 5 374 = 5 374\nb) (24 700 + 4 300) + (1 450 + 8 550) = 29 000 + 10 000 = 39 000'],
+    [109, 'Tiết 2', 1, 'Đặt tính rồi tính', 'dattinh', [['805 409 + 384 921', '1190330'], ['1 591 846 − 758 453', '833393'], ['7 305 × 68', '496740'], ['349 459 : 56', DUD('6240', 19)]], '1 190 330; 833 393; 496 740; 6 240 (dư 19)'],
+    [110, 'Tiết 2', 2, 'Không tính, viết số vào ô trống', 'so', [['65 × 38 = 38 × ?', '65'], ['(216 × 25) × 8 = ? × (25 × 8)', '216'], ['172 × 27 + 172 × 13 = 172 × (27 + ?)', '13']], '65; 216; 13'],
+    [110, 'Tiết 2', 3, 'Tính giá trị của biểu thức', 'bieuthuc', [['a) 6 935 − 217 × 24', '1727'], ['b) 3 530 + (9 213 − 708) : 35', '3773']], 'a) 6 935 − 5 208 = 1 727\nb) 3 530 + 8 505 : 35 = 3 530 + 243 = 3 773'],
+    [110, 'Tiết 2', 4, 'Xe máy 150 km, 100 km hết 2 l, 23 500 đồng/l', 'giaitoan', [['Số lít', '3'], ['Số tiền (đồng)', '70500']], 'Bài giải\n150 km hết: 2 × 150 : 100 = 3 (l)\nSố tiền: 23 500 × 3 = 70 500 (đồng)\nĐáp số: 70 500 đồng.'],
+    [110, 'Tiết 2', 5, 'Tính bằng cách thuận tiện', 'thuantien', [['a) 4 309 × 25 × 4', '430900'], ['b) 735 × 32 + 735 × 68 − 3 500', '70000']], 'a) 4 309 × 100 = 430 900  b) 735 × 100 − 3 500 = 73 500 − 3 500 = 70 000'],
+  ]);
+  /* ===== BÀI 69. ÔN TẬP PHÂN SỐ ===== */
+  A('T69', 'sgk', [
+    [107, 'Luyện tập 1', 1, 'Phân số chỉ phần tô màu; hình tô 3/5 số con ếch', 'chon', null, 'a) Đếm tất cả các hình tam giác nhỏ bằng nhau (mẫu số) và số hình đã tô (tử số), rồi chọn đáp án.\nb) Có 15 con ếch, 3/5 của 15 là 9: chọn hình có đúng 9 con ếch tô màu.'],
+    [107, 'Luyện tập 1', 2, 'Số?', 'so', [['a) 36/42 = 18/?', '21'], ['a) ?/7', '6'], ['a) 30/?', '35'], ['b) ?/20', '16'], ['b) 4/?', '5'], ['b) ?/50', '40']], 'a) 36/42 = 18/21 = 6/7 = 30/35  b) 80/100 = 16/20 = 4/5 = 40/50'],
+    [108, 'Luyện tập 1', 3, 'Quy đồng mẫu số', 'so', [['a) 4/7 =', '20/35'], ['b) 13/20 =', '65/100'], ['c) 5/6 =', '20/24'], ['c) 9/8 =', '27/24']], 'a) 20/35 và 28/35  b) 65/100 và 53/100  c) 20/24; 27/24; 11/24'],
+    [108, 'Luyện tập 1', 4, '>; <; =', 'sosanh', [['5/8 kg … 6/8 kg', '<', SS], ['13/12 kg … 1 kg', '>', SS], ['11/12 l … 11/14 l', '>', SS], ['5/3 l … 15/9 l', '=', SS], ['5/6 m … 17/18 m', '<', SS], ['16/7 m … 2 m', '>', SS]], 'a) <; >  b) >; =  c) < (15/18 < 17/18); > (14/7 = 2)'],
+    [108, 'Luyện tập 1', 5, 'Vòi 1: 1/4, vòi 2: 2/5, vòi 3: 7/20 bể', 'so', [['Nhiều nhất', 'Vòi số 2', ['Vòi số 1', 'Vòi số 2', 'Vòi số 3']], ['Ít nhất', 'Vòi số 1', ['Vòi số 1', 'Vòi số 2', 'Vòi số 3']]], 'Mẫu 20: 5/20; 8/20; 7/20. Vòi 2 nhiều nhất, vòi 1 ít nhất.'],
+    [108, 'Luyện tập 2', 1, 'Bé hơn 1; bằng 5/7; lớn hơn 3/5', 'chon', [['a)', 'B', ABCD], ['b)', 'C', ABCD], ['c)', 'D', ABCD]], 'a) 22/33 < 1 → B  b) 15/21 = 5/7 → C  c) 12/15 = 4/5 > 3/5 → D'],
+    [109, 'Luyện tập 2', 2, 'Gà 5/2, thỏ 19/4, vịt 9/4, mèo 28/8 kg', 'so', [['Bé đến lớn', 'vịt; gà; mèo; thỏ']], 'Mẫu 4: gà 10/4; thỏ 19/4; vịt 9/4; mèo 14/4. Thứ tự: vịt, gà, mèo, thỏ.'],
+    [109, 'Luyện tập 2', 3, 'Mai 5/6, Nam 2/3, Việt 7/12, Rô-bốt 11/12 phút', 'so', [['Về đích đầu tiên', 'Việt', ['Mai', 'Nam', 'Việt', 'Rô-bốt']], ['Về cuối cùng', 'Rô-bốt', ['Mai', 'Nam', 'Việt', 'Rô-bốt']]], 'Mẫu 12: 10/12; 8/12; 7/12; 11/12. Ít thời gian nhất về đầu: Việt; nhiều nhất về cuối: Rô-bốt.'],
+    [109, 'Luyện tập 2', 4, 'Tính (7 × 9 × 13)/(13 × 7 × 21)', 'so', [['Kết quả', '3/7']], 'Gạch 7 và 13: 9/21 = 3/7.'],
+  ]);
+  A('T69', 'vbt', [
+    [111, 'Tiết 1', 1, 'Phân số chỉ phần tô màu; hình tô 2/5 cây nấm', 'chon', null, 'a) Đếm số hình tam giác bằng nhau và số hình đã tô rồi chọn đáp án. b) 15 cây nấm, 2/5 của 15 là 6: chọn hình có đúng 6 cây nấm tô màu.'],
+    [111, 'Tiết 1', 2, 'Số?', 'so', [['a) 32/?', '36'], ['a) ?/9', '8'], ['a) 40/?', '45'], ['b) ?/12', '9'], ['b) 3/?', '4'], ['b) ?/20', '15']], 'a) 64/72 = 32/36 = 8/9 = 40/45  b) 90/120 = 9/12 = 3/4 = 15/20'],
+    [112, 'Tiết 1', 3, 'Quy đồng mẫu số', 'so', [['3/8 =', '12/32'], ['13/15 =', '52/60'], ['5/7 =', '45/63'], ['8/9 =', '56/63']], '12/32 và 19/32; 37/60 và 52/60; 45/63, 56/63 và 48/63'],
+    [112, 'Tiết 1', 4, '>; <; =', 'sosanh', [['4/9 kg … 7/9 kg', '<', SS], ['1 kg … 12/11 kg', '<', SS], ['13/15 l … 13/17 l', '>', SS], ['14/7 l … 2 l', '=', SS], ['4/7 m … 12/21 m', '=', SS], ['19/6 m … 3 m', '>', SS]], 'a) <; <  b) >; =  c) =; >'],
+    [112, 'Tiết 1', 5, 'Vòi 1: 1/3, vòi 2: 3/8, vòi 3: 7/24 bể', 'so', [['Nhiều nhất', 'Vòi số 2', ['Vòi số 1', 'Vòi số 2', 'Vòi số 3']], ['Ít nhất', 'Vòi số 3', ['Vòi số 1', 'Vòi số 2', 'Vòi số 3']]], 'Mẫu 24: 8/24; 9/24; 7/24. Vòi 2 nhiều nhất, vòi 3 ít nhất.'],
+    [112, 'Tiết 2', 1, 'Lớn hơn 1; bằng 4/9; bé hơn 5/7', 'chon', [['a)', 'C', ABCD], ['b)', 'B', ABCD], ['c)', 'D', ABCD]], 'a) 21/19 → C  b) 36/81 = 4/9 → B  c) 32/56 = 4/7 < 5/7 → D'],
+    [113, 'Tiết 2', 2, 'Quả: 8/9, 7/3, 19/3, 28/6 kg', 'so', [['Bé đến lớn', 'lê; sầu riêng; dưa hấu; mít']], 'Mẫu 9: 8/9; 21/9; 57/9; 42/9. Thứ tự: quả 8/9 kg, quả 7/3 kg, quả 28/6 kg, quả 19/3 kg.'],
+    [113, 'Tiết 2', 3, 'Hùng 3/5, Cường 4/5, Lan 14/15, Huệ 2/3 phút', 'so', [['Về đầu tiên', 'Hùng', ['Hùng', 'Cường', 'Lan', 'Huệ']], ['Về cuối cùng', 'Lan', ['Hùng', 'Cường', 'Lan', 'Huệ']]], 'Mẫu 15: 9/15; 12/15; 14/15; 10/15. Hùng về đầu, Lan về cuối.'],
+    [113, 'Tiết 2', 4, 'Tính (5 × 8 × 11)/(11 × 12 × 5)', 'so', [['Kết quả', '2/3']], 'Gạch 5 và 11: 8/12 = 2/3.'],
+    [113, 'Tiết 2', 5, 'Phân số lớn hơn 5/8, bé hơn 6/7', 'so', null, 'Ví dụ: 3/4 (vì 5/8 = 35/56 < 3/4 = 42/56 < 6/7 = 48/56). Cũng có thể là 2/3, 5/7…'],
+  ]);
+  /* ===== BÀI 70. ÔN TẬP PHÉP TÍNH VỚI PHÂN SỐ ===== */
+  A('T70', 'sgk', [
+    [110, 'Luyện tập 1', 1, 'Tính', 'tinhnham', [['a) 7/24 + 11/6', ['17/8', '51/24']], ['b) 3 + 5/8', '29/8'], ['c) 19/28 − 3/7', ['1/4', '7/28']], ['d) 53/21 − 1', '32/21']], 'a) 7/24 + 44/24 = 51/24 = 17/8  b) 29/8  c) 19/28 − 12/28 = 7/28 = 1/4  d) 32/21'],
+    [110, 'Luyện tập 1', 2, 'Tính giá trị của biểu thức', 'bieuthuc', [['a) 4/9 + 2/9 − 5/18', '7/18'], ['b) 2 − 3/5 + 8/15', '29/15'], ['c) 9/8 − (11/8 − 19/32)', '11/32']], 'a) 8/18 + 4/18 − 5/18 = 7/18\nb) 30/15 − 9/15 + 8/15 = 29/15\nc) 9/8 − 25/32 = 36/32 − 25/32 = 11/32'],
+    [110, 'Luyện tập 1', 3, 'Nhà 2/5, cây 3/10 diện tích; sân và lối đi', 'giaitoan', [['Sân và lối đi', '3/10']], 'Bài giải\n1 − 2/5 − 3/10 = 10/10 − 4/10 − 3/10 = 3/10 (diện tích)\nĐáp số: 3/10 diện tích.'],
+    [110, 'Luyện tập 1', 4, 'Tính bằng cách thuận tiện', 'thuantien', [['4/27 + 5/9 + 13/9 − 2', '4/27']], '4/27 + (5/9 + 13/9) − 2 = 4/27 + 2 − 2 = 4/27'],
+    [110, 'Luyện tập 1', 5, 'Viết 3/4 thành tổng hai phân số tử số 1, mẫu khác nhau', 'so', null, '3/4 = 1/2 + 1/4.'],
+    [111, 'Luyện tập 2', 1, 'Tính', 'tinhnham', [['a) 5/7 × 7/15', '1/3'], ['b) 8/21 × 3', '8/7'], ['c) 24/17 : 9/17', '8/3'], ['d) 36/5 : 9', '4/5']], 'a) 35/105 = 1/3  b) 24/21 = 8/7  c) 24/9 = 8/3  d) 36/45 = 4/5'],
+    [111, 'Luyện tập 2', 2, 'Rút gọn rồi tính giá trị biểu thức', 'bieuthuc', [['a) 25/60 + 6 × 1/8', '7/6'], ['b) 15/9 × (6 : 30/9)', '3']], 'a) 5/12 + 3/4 = 5/12 + 9/12 = 14/12 = 7/6\nb) 5/3 × (6 : 10/3) = 5/3 × 9/5 = 3'],
+    [111, 'Luyện tập 2', 3, 'Nam có 400 000 đồng, dùng 3/8 mua sách vở', 'giaitoan', [['Góp quỹ (đồng)', '250000']], 'Bài giải\nĐã dùng: 400 000 × 3/8 = 150 000 (đồng)\nGóp vào quỹ: 400 000 − 150 000 = 250 000 (đồng)\nĐáp số: 250 000 đồng.'],
+    [111, 'Luyện tập 2', 4, 'Tấm bìa 7/25 m², rộng 2/5 m: chu vi', 'giaitoan', [['Chiều dài (m)', '7/10'], ['Chu vi (m)', ['11/5', '22/10']]], 'Bài giải\nChiều dài: 7/25 : 2/5 = 7/10 (m)\nChu vi: (7/10 + 4/10) × 2 = 22/10 = 11/5 (m)\nĐáp số: 11/5 m.'],
+    [111, 'Luyện tập 2', 5, 'Tính bằng cách thuận tiện', 'thuantien', [['a) 3/5 × 7/11 × 5/3 × 11', '7'], ['b) 3/8 × 2/7 + 5/7 × 3/8', '3/8']], 'a) (3/5 × 5/3) × (7/11 × 11) = 1 × 7 = 7  b) 3/8 × (2/7 + 5/7) = 3/8'],
+  ]);
+  A('T70', 'vbt', [
+    [114, 'Tiết 1', 1, 'Tính', 'tinhnham', [['a) 5/28 + 12/7', '53/28'], ['b) 4 + 7/12', '55/12'], ['c) 23/24 − 5/6', ['1/8', '3/24']], ['d) 64/19 − 3', '7/19']], 'a) 5/28 + 48/28 = 53/28  b) 55/12  c) 23/24 − 20/24 = 3/24 = 1/8  d) 7/19'],
+    [114, 'Tiết 1', 2, 'Tính giá trị của biểu thức', 'bieuthuc', [['a) 5/8 + 7/8 − 9/16', '15/16'], ['b) 2 + 1/6 − 31/18', '4/9'], ['c) 4/9 + (13/9 − 16/27)', '35/27']], 'a) 24/16 − 9/16 = 15/16  b) 36/18 + 3/18 − 31/18 = 8/18 = 4/9  c) 12/27 + 23/27 = 35/27'],
+    [114, 'Tiết 1', 3, 'Rau 4/7, cây ăn quả 5/14 diện tích; lối đi', 'giaitoan', [['Lối đi', '1/14']], 'Bài giải\n1 − 4/7 − 5/14 = 14/14 − 8/14 − 5/14 = 1/14 (diện tích)\nĐáp số: 1/14 diện tích.'],
+    [115, 'Tiết 1', 4, 'Tính bằng cách thuận tiện', 'thuantien', [['5/14 + 4/7 + 17/7 − 3', '5/14']], '5/14 + (4/7 + 17/7) − 3 = 5/14 + 3 − 3 = 5/14'],
+    [115, 'Tiết 1', 5, 'Viết 5/8 và 2/3 thành tổng hai phân số tử số 1', 'so', null, 'a) 5/8 = 1/2 + 1/8  b) 2/3 = 1/2 + 1/6'],
+    [115, 'Tiết 2', 1, 'Tính', 'tinhnham', [['a) 8/9 : 9/16', '128/81'], ['b) 7/24 × 6', '7/4'], ['c) 28/19 : 21/19', '4/3'], ['d) 48/7 : 8', '6/7']], 'a) 128/81  b) 42/24 = 7/4  c) 28/21 = 4/3  d) 6/7'],
+    [115, 'Tiết 2', 2, 'Rút gọn rồi tính', 'bieuthuc', [['a) 21/36 − 7/6 : 4', '7/24'], ['b) 12/8 : (10/8 × 3)', '2/5']], 'a) 7/12 − 7/24 = 14/24 − 7/24 = 7/24\nb) 3/2 : (5/4 × 3) = 3/2 : 15/4 = 3/2 × 4/15 = 2/5'],
+    [115, 'Tiết 2', 3, 'Mai có 350 000 đồng, dùng 5/7', 'giaitoan', [['Còn lại (đồng)', '100000']], 'Bài giải\nĐã dùng: 350 000 × 5/7 = 250 000 (đồng)\nCòn lại: 350 000 − 250 000 = 100 000 (đồng)\nĐáp số: 100 000 đồng.'],
+    [116, 'Tiết 2', 4, 'Tấm kính 8/9 m², dài 4/3 m: chu vi', 'giaitoan', [['Chiều rộng (m)', '2/3'], ['Chu vi (m)', '4']], 'Bài giải\nChiều rộng: 8/9 : 4/3 = 2/3 (m)\nChu vi: (4/3 + 2/3) × 2 = 4 (m)\nĐáp số: 4 m.'],
+    [116, 'Tiết 2', 5, 'Tính bằng cách thuận tiện', 'thuantien', [['a) 7/6 × 9/16 × 6/7 × 16', '9'], ['b) 7/12 × 4/9 + 4/9 × 5/12 − 2/9', '2/9']], 'a) (7/6 × 6/7) × (9/16 × 16) = 9  b) 4/9 × (7/12 + 5/12) − 2/9 = 4/9 − 2/9 = 2/9'],
+  ]);
+  /* ===== BÀI 71. ÔN TẬP HÌNH HỌC VÀ ĐO LƯỜNG ===== */
+  A('T71', 'sgk', [
+    [112, 'Luyện tập 1', 1, 'Tên góc nhọn, góc tù, góc vuông (tam giác ABC, điểm M)', 've', null, 'Dùng ê ke kiểm tra từng góc. Ví dụ: góc vuông đỉnh B (cạnh BA, BC); góc nhọn đỉnh A, đỉnh C, đỉnh B (BA, BM), đỉnh B (BM, BC), đỉnh M (MA, MB); góc tù đỉnh M (cạnh MB, MC).'],
+    [112, 'Luyện tập 1', 2, 'Số? (đổi khối lượng)', 'so', [['3 yến = ? kg', '30'], ['5 tạ = ? kg', '500'], ['6 tấn = ? kg', '6000'], ['4 tạ = ? yến', '40'], ['2 tấn = ? tạ', '20'], ['3 tấn = ? yến', '300'], ['40 kg = ? yến', '4'], ['200 kg = ? tạ', '2'], ['7 000 kg = ? tấn', '7'], ['2 tấn 4 tạ = ? tạ', '24'], ['4 tạ 5 kg = ? kg', '405'], ['5 tấn 300 kg = ? kg', '5300']], 'a) 30; 500; 6 000; 40; 20; 300  b) 4; 2; 7  c) 24; 405; 5 300'],
+    [112, 'Luyện tập 1', 3, 'Đo các góc của hình thoi ABCD', 've', null, 'Đặt tâm thước đo góc trùng đỉnh, một cạnh trùng vạch 0°. Hai góc đối diện của hình thoi bằng nhau.'],
+    [112, 'Luyện tập 1', 4, '1 tấn 540 kg gạo tẻ; gạo nếp bằng 2/7', 'giaitoan', [['Gạo nếp (kg)', '440'], ['Tất cả (kg)', '1980']], 'Bài giải\n1 tấn 540 kg = 1 540 kg\nGạo nếp: 1 540 × 2/7 = 440 (kg)\nTất cả: 1 540 + 440 = 1 980 (kg)\nĐáp số: 1 980 kg.'],
+    [112, 'Luyện tập 1', 5, 'Đếm khối lập phương nhỏ', 'chon', null, 'Đếm từng tầng từ trên xuống (kể cả các khối bị che ở phía sau), rồi cộng lại.'],
+    [113, 'Luyện tập 2', 1, 'Các hình bình hành; AD song song và bằng cạnh nào', 've', null, 'Các hình bình hành: AMND, MBCN, ABCD. AD song song và bằng MN, BC.'],
+    [113, 'Luyện tập 2', 2, 'Số? (thời gian)', 'so', [['4 giờ = ? phút', '240'], ['12 phút = ? giây', '720'], ['3 thế kỉ = ? năm', '300'], ['3 giờ 25 phút = ? phút', '205'], ['10 giờ 4 phút = ? phút', '604'], ['15 phút 20 giây = ? giây', '920'], ['1/3 giờ = ? phút', '20'], ['1/5 phút = ? giây', '12'], ['1/4 thế kỉ = ? năm', '25']], 'a) 240; 720; 300  b) 205; 604; 920  c) 20; 12; 25'],
+    [113, 'Luyện tập 2', 3, 'Nam 10 tuổi, kém mẹ 30 tuổi: mẹ sinh năm nào', 'giaitoan', [['Tuổi mẹ', '40']], 'Tuổi mẹ: 10 + 30 = 40 (tuổi). Năm sinh của mẹ = năm nay − 40 (ví dụ năm nay 2025 thì mẹ sinh năm 1985, thuộc thế kỉ XX — từ 1901 đến 2000).'],
+    [113, 'Luyện tập 2', 4, 'Số? (diện tích)', 'so', [['4 m² = ? dm²', '400'], ['25 cm² = ? mm²', '2500'], ['12 dm² = ? cm²', '1200'], ['200 cm² = ? dm²', '2'], ['80 000 cm² = ? dm²', '800'], ['3 400 mm² = ? cm²', '34'], ['5 m² 52 dm² = ? dm²', '552'], ['7 cm² 6 mm² = ? mm²', '706'], ['6 dm² 15 cm² = ? cm²', '615']], 'a) 400; 2 500; 1 200  b) 2; 800; 34  c) 552; 706; 615'],
+    [113, 'Luyện tập 2', 5, 'Gạch cạnh 50 cm lát nền 8 m × 6 m', 'giaitoan', [['Số viên gạch', '192']], 'Bài giải\nDiện tích nền: 8 × 6 = 48 (m²) = 480 000 cm²\nDiện tích một viên gạch: 50 × 50 = 2 500 (cm²)\nSố viên gạch: 480 000 : 2 500 = 192 (viên)\nĐáp số: 192 viên gạch.'],
+  ]);
+  A('T71', 'vbt', [
+    [117, 'Tiết 1', 1, 'Góc nhọn, vuông, tù (tam giác ABC, đường cao BH)', 've', null, 'Dùng ê ke: góc vuông đỉnh H (HB, HA) và (HB, HC); góc nhọn đỉnh A, đỉnh C, đỉnh B (BA, BH), đỉnh B (BH, BC); góc đỉnh B (BA, BC) so với góc vuông để biết tù hay vuông.'],
+    [117, 'Tiết 1', 2, 'Viết số (đổi khối lượng)', 'so', [['5 yến = … kg', '50'], ['6 tạ = … kg', '600'], ['8 tấn = … kg', '8000'], ['7 tạ = … yến', '70'], ['3 tấn = … tạ', '30'], ['4 tấn = … yến', '400'], ['90 kg = … yến', '9'], ['400 kg = … tạ', '4'], ['5 000 kg = … tấn', '5'], ['3 tấn 5 tạ = … tạ', '35'], ['2 tạ 8 kg = … kg', '208'], ['4 tấn 40 kg = … kg', '4040']], 'a) 50; 600; 8 000; 70; 30; 400  b) 9; 4; 5  c) 35; 208; 4 040'],
+    [117, 'Tiết 1', 3, 'Đo góc hình bình hành ABCD', 've', null, 'Đặt thước đo góc đúng cách; hai góc đối diện bằng nhau, hai góc kề một cạnh cộng lại bằng 180°.'],
+    [117, 'Tiết 1', 4, '1 tấn 710 kg bột mì; bột gạo bằng 4/9', 'giaitoan', [['Bột gạo (kg)', '760'], ['Tất cả (kg)', '2470']], 'Bài giải\n1 tấn 710 kg = 1 710 kg\nBột gạo: 1 710 × 4/9 = 760 (kg)\nTất cả: 1 710 + 760 = 2 470 (kg)\nĐáp số: 2 470 kg.'],
+    [118, 'Tiết 1', 5, 'Số khối lập phương nhỏ', 'chon', null, 'Đếm từng tầng (cả khối bị che) rồi cộng lại.'],
+    [118, 'Tiết 2', 1, 'Hình bình hành; AB song song với cạnh nào', 've', null, 'Các hình bình hành: ABNM, MNCD, ABCD. AB song song với MN và DC.'],
+    [118, 'Tiết 2', 2, 'Viết số (thời gian)', 'so', [['5 giờ = … phút', '300'], ['15 phút = … giây', '900'], ['4 thế kỉ = … năm', '400'], ['2 giờ 37 phút = … phút', '157'], ['8 giờ 5 phút = … phút', '485'], ['12 phút 15 giây = … giây', '735'], ['1/6 giờ = … phút', '10'], ['1/2 phút = … giây', '30'], ['1/5 thế kỉ = … năm', '20']], 'a) 300; 900; 400  b) 157; 485; 735  c) 10; 30; 20'],
+    [118, 'Tiết 2', 3, 'Chị Lan 13 tuổi, kém mẹ 28 tuổi', 'giaitoan', [['Tuổi mẹ', '41']], 'Tuổi mẹ: 13 + 28 = 41 (tuổi). Năm sinh của mẹ = năm nay − 41, rồi xem năm đó thuộc thế kỉ nào (1901–2000: thế kỉ XX).'],
+    [119, 'Tiết 2', 4, 'Viết số (diện tích)', 'so', [['4 m² = … dm²', '400'], ['16 cm² = … mm²', '1600'], ['21 dm² = … cm²', '2100'], ['300 cm² = … dm²', '3'], ['90 000 cm² = … dm²', '900'], ['4 500 mm² = … cm²', '45'], ['3 m² 26 dm² = … dm²', '326'], ['9 dm² 30 cm² = … cm²', '930'], ['8 cm² 8 mm² = … mm²', '808'], ['7 m² 50 cm² = … cm²', '70050']], 'a) 400; 1 600; 2 100  b) 3; 900; 45  c) 326; 930; 808; 70 050'],
+    [119, 'Tiết 2', 5, 'Gạch cạnh 60 cm, 30 cm lát phòng 9 m × 6 m', 'giaitoan', [['a) Số viên 60 cm', '150'], ['b) Đáp án', 'D', ABCD]], 'Bài giải\na) Diện tích phòng: 9 × 6 = 54 (m²) = 540 000 cm². Một viên: 60 × 60 = 3 600 cm². Số viên: 540 000 : 3 600 = 150 (viên).\nb) Một viên cạnh 30 cm: 900 cm²; 540 000 : 900 = 600 viên. Chọn D.'],
+  ]);
+  /* ===== BÀI 72. ÔN TẬP MỘT SỐ YẾU TỐ THỐNG KÊ VÀ XÁC SUẤT ===== */
+  A('T72', 'sgk', [
+    [114, 'Luyện tập', 1, 'Chiều cao 6 vận động viên', 'so', [['Thắng (cm)', '180'], ['Bình (cm)', '182'], ['Dũng (cm)', '185'], ['Trung (cm)', '178'], ['b) Thấp đến cao', 'Hùng; Trung; Thắng; Bình'], ['c) Thấp hơn Hùng', 'Lợi', ['Lợi', 'Trung', 'Dũng']], ['c) Cao hơn Bình', 'Dũng', ['Lợi', 'Trung', 'Dũng']]], 'a) Thắng 180; Bình 182; Dũng 185; Trung 178.\nb) 175 (Hùng); 178 (Trung); 180 (Thắng); 182 (Bình).\nc) Lợi thấp hơn Hùng; Dũng cao hơn Bình.'],
+    [114, 'Luyện tập', 2, 'Biểu đồ học sinh các lớp ngoại khoá', 'so', [['a) Số lớp', '4'], ['b) Nhiều nhất', 'Bơi', ['Bơi', 'Võ', 'Cờ', 'Múa']], ['b) Ít nhất', 'Cờ', ['Bơi', 'Võ', 'Cờ', 'Múa']], ['c) Trung bình', '45']], 'a) 4 lớp: Bơi (60), Võ (45), Cờ (30), Múa (45).\nb) Bơi nhiều nhất; Cờ ít nhất; Võ và Múa bằng nhau.\nc) (60 + 45 + 30 + 45) : 4 = 45 (học sinh).'],
+    [115, 'Luyện tập', 3, 'Lấy bóng 30 lần: đỏ, xanh, vàng', 'so', [['a) Đỏ', '10'], ['a) Xanh', '12'], ['a) Vàng', '8'], ['b) Nhiều nhất', 'Xanh', ['Đỏ', 'Xanh', 'Vàng']], ['b) Ít nhất', 'Vàng', ['Đỏ', 'Xanh', 'Vàng']]], 'a) Đỏ 10 lần; xanh 12 lần; vàng 8 lần.\nb) Xanh nhiều nhất; vàng ít nhất.'],
+  ]);
+  A('T72', 'vbt', [
+    [120, 'Luyện tập', 1, 'Chiều cao Tùng, Hoà, Việt, Bình', 'so', [['Hoà', '187'], ['Bình', '185'], ['Việt', '178'], ['Tùng', '182'], ['b) Lớn đến bé', '187; 185; 182; 178']], 'a) Hoà 187; Bình 185; Việt 178; Tùng 182.\nb) 187; 185; 182; 178.\nc) Thấp nhất: Việt. Cao hơn 182 cm: Hoà, Bình.'],
+    [120, 'Luyện tập', 2, 'Biểu đồ lớp ngoại khoá', 'so', [['Bơi', '65'], ['Võ', '45'], ['Cờ', '30'], ['Múa', '40'], ['c) Trung bình', '45']], 'a) Bơi 65; Võ 45; Cờ 30; Múa 40.\nb) Nhiều hơn 30 học sinh: Bơi, Võ, Múa.\nc) (65 + 45 + 30 + 40) : 4 = 45 (học sinh).'],
+    [121, 'Luyện tập', 3, 'Lấy bóng 40 lần: đỏ, xanh, vàng, trắng', 'so', [['Đỏ', '11'], ['Xanh', '8'], ['Vàng', '9'], ['Trắng', '12'], ['b) Nhiều nhất', 'Trắng', ['Đỏ', 'Xanh', 'Vàng', 'Trắng']], ['c) Ít nhất', 'Xanh', ['Đỏ', 'Xanh', 'Vàng', 'Trắng']]], 'a) Đỏ 11; xanh 8; vàng 9; trắng 12.\nb) Trắng  c) Xanh'],
+  ]);
+  /* ===== BÀI 73. ÔN TẬP CHUNG ===== */
+  A('T73', 'sgk', [
+    [116, 'Luyện tập 1', 1, 'Viết số, đọc số (theo mẫu)', 'so', [['2 chục nghìn, 7 nghìn, 5 trăm, 4 chục, 4 đơn vị', '27544'], ['8 chục nghìn, 5 trăm, 2 chục, 5 đơn vị', '80525'], ['3 triệu, 2 trăm nghìn, 4 chục nghìn, 6 nghìn, 3 trăm, 4 đơn vị', '3246304']], '27 544: hai mươi bảy nghìn năm trăm bốn mươi bốn.\n80 525: tám mươi nghìn năm trăm hai mươi lăm.\n3 246 304: ba triệu hai trăm bốn mươi sáu nghìn ba trăm linh bốn.'],
+    [116, 'Luyện tập 1', 2, 'Đặt tính rồi tính', 'dattinh', [['2 667 + 3 825', '6492'], ['8 274 − 4 516', '3758'], ['324 × 14', '4536'], ['74 165 : 5', '14833']], '6 492; 3 758; 4 536; 14 833'],
+    [116, 'Luyện tập 1', 3, 'Sắp xếp 3 142; 2 413; 2 431; 3 421', 'so', [['a) Bé đến lớn', '2413; 2431; 3142; 3421'], ['b) Lớn đến bé', '3421; 3142; 2431; 2413']], 'a) 2 413; 2 431; 3 142; 3 421  b) ngược lại.'],
+    [116, 'Luyện tập 1', 4, 'Bán vải 45 m, 38 m, 52 m', 'giaitoan', [['Trung bình (m)', '45']], 'Bài giải\n(45 + 38 + 52) : 3 = 45 (m)\nĐáp số: 45 m vải.'],
+    [116, 'Luyện tập 1', 5, 'Đất rộng 15 m, dài gấp 2 lần', 'giaitoan', [['Chu vi (m)', '90'], ['Diện tích (m²)', '450']], 'Bài giải\nChiều dài: 15 × 2 = 30 (m)\nChu vi: (30 + 15) × 2 = 90 (m)\nDiện tích: 30 × 15 = 450 (m²)\nĐáp số: 90 m; 450 m².'],
+    [117, 'Luyện tập 2', 1, 'Hình đã tô màu 3/5', 'chon', [['Đáp án', 'D', ABCD]], 'Hình D có 5 ô vuông bằng nhau, tô 3 ô → 3/5. Chọn D.'],
+    [117, 'Luyện tập 2', 2, 'Rút gọn 15/25; 24/28; 18/33; 12/36', 'so', [['15/25', '3/5'], ['24/28', '6/7'], ['18/33', '6/11'], ['12/36', '1/3']], '3/5; 6/7; 6/11; 1/3'],
+    [117, 'Luyện tập 2', 3, 'Tính', 'tinhnham', [['a) 3/5 + 7/25', '22/25'], ['b) 8/11 − 19/33', '5/33'], ['c) 16/21 × 3/5', '16/35'], ['d) 14/41 : 7/9', '18/41']], 'a) 15/25 + 7/25 = 22/25  b) 24/33 − 19/33 = 5/33  c) 48/105 = 16/35  d) 14/41 × 9/7 = 18/41'],
+    [117, 'Luyện tập 2', 4, '30 bạn văn nghệ, nam hơn nữ 4 bạn', 'giaitoan', [['Nam', '17'], ['Nữ', '13']], 'Bài giải\nSố bạn nam: (30 + 4) : 2 = 17 (bạn)\nSố bạn nữ: 17 − 4 = 13 (bạn)\nĐáp số: 17 nam; 13 nữ.'],
+    [117, 'Luyện tập 2', 5, 'Kho 31 tấn 5 tạ muối; đợt 1: 2/5, đợt 2: 3/7', 'giaitoan', [['Cả hai đợt (tạ)', '261']], 'Bài giải\n31 tấn 5 tạ = 315 tạ\nĐợt Một: 315 × 2/5 = 126 (tạ)\nĐợt Hai: 315 × 3/7 = 135 (tạ)\nCả hai đợt: 126 + 135 = 261 (tạ)\nĐáp số: 261 tạ muối.'],
+    [117, 'Luyện tập 3', 1, 'Đặt tính rồi tính', 'dattinh', [['34 187 + 26 305', '60492'], ['73 506 − 28 375', '45131'], ['46 125 × 3', '138375'], ['3 756 : 12', '313']], '60 492; 45 131; 138 375; 313'],
+    [118, 'Luyện tập 3', 2, 'Biểu đồ người tham gia đồng diễn', 'so', [['Đội Một', '120'], ['Đội Hai', '140'], ['Đội Ba', '100'], ['b) Trung bình', '120'], ['c) Hơn kém (người)', '40']], 'a) Đội Một 120; Đội Hai 140; Đội Ba 100.\nb) (120 + 140 + 100) : 3 = 120 (người).\nc) Đội Hai nhiều nhất, Đội Ba ít nhất, hơn kém nhau 40 người.'],
+    [118, 'Luyện tập 3', 3, 'Ô tô nào đi lâu nhất', 'chon', [['Đáp án', 'B', ABCD]], 'Đổi ra phút: đỏ 1/5 giờ = 12 phút; xanh 780 giây = 13 phút; đen 1/6 giờ = 10 phút; trắng 11 phút. Ô tô xanh lâu nhất. Chọn B.'],
+    [118, 'Luyện tập 3', 4, 'Cạnh vuông góc, song song (hình chữ nhật ABCD, hình thoi MNPQ)', 've', null, 'Hình chữ nhật ABCD: vuông góc: AB và AD, AB và BC, BC và CD, CD và DA; song song: AB và DC, AD và BC.\nHình thoi MNPQ: song song: MN và QP, NP và MQ (các cạnh hình thoi không vuông góc với nhau).'],
+    [118, 'Luyện tập 3', 5, '100 l dầu, lấy 2/5 rót đều 8 can; 3 can', 'giaitoan', [['3 can (l)', '15']], 'Bài giải\nSố lít dầu lấy ra: 100 × 2/5 = 40 (l)\nMỗi can: 40 : 8 = 5 (l)\n3 can: 5 × 3 = 15 (l)\nĐáp số: 15 l dầu.'],
+  ]);
+  A('T73', 'vbt', [
+    [122, 'Tiết 1', 1, 'Viết, đọc số (theo mẫu)', 'so', [['3 chục nghìn, 7 nghìn, 7 chục, 1 đơn vị', '37071'], ['2 triệu, 5 chục nghìn, 8 trăm, 3 chục, 9 đơn vị', '2050839'], ['8 nghìn, 5 trăm, 6 chục, 1 đơn vị', '8561']], '37 071: ba mươi bảy nghìn không trăm bảy mươi mốt.\n2 050 839: hai triệu không trăm năm mươi nghìn tám trăm ba mươi chín.\n8 561: tám nghìn năm trăm sáu mươi mốt.'],
+    [122, 'Tiết 1', 2, 'Đặt tính rồi tính', 'dattinh', [['12 667 + 30 825', '43492'], ['89 162 − 8 407', '80755'], ['2 824 × 23', '64952'], ['20 710 : 5', '4142']], '43 492; 80 755; 64 952; 4 142'],
+    [123, 'Tiết 1', 3, 'Sắp xếp 4 253; 3 524; 3 542; 4 532', 'so', [['a) Bé đến lớn', '3524; 3542; 4253; 4532'], ['b) Lớn đến bé', '4532; 4253; 3542; 3524']], 'a) 3 524; 3 542; 4 253; 4 532  b) ngược lại.'],
+    [123, 'Tiết 1', 4, 'Bán đường 52 kg, 45 kg, 59 kg', 'giaitoan', [['Trung bình (kg)', '52']], 'Bài giải\n(52 + 45 + 59) : 3 = 52 (kg)\nĐáp số: 52 kg.'],
+    [123, 'Tiết 1', 5, 'Đất dài 54 m, gấp 3 lần chiều rộng', 'giaitoan', [['Chu vi (m)', '144'], ['Diện tích (m²)', '972']], 'Bài giải\nChiều rộng: 54 : 3 = 18 (m)\nChu vi: (54 + 18) × 2 = 144 (m)\nDiện tích: 54 × 18 = 972 (m²)\nĐáp số: 144 m; 972 m².'],
+    [124, 'Tiết 2', 1, 'Hình đã tô màu 3/8', 'chon', null, 'Tìm hình được chia thành 8 phần bằng nhau và có 3 phần tô màu.'],
+    [124, 'Tiết 2', 2, 'Rút gọn', 'so', [['15/35', '3/7'], ['27/45', '3/5'], ['24/36', '2/3'], ['75/100', '3/4']], '3/7; 3/5; 2/3; 3/4'],
+    [124, 'Tiết 2', 3, 'Tính', 'tinhnham', [['a) 4/7 + 8/21', '20/21'], ['b) 9/16 − 7/48', '5/12'], ['c) 16/39 × 13/5', '16/15'], ['d) 25/33 : 25/27', '9/11']], 'a) 12/21 + 8/21 = 20/21  b) 27/48 − 7/48 = 20/48 = 5/12  c) 16/15  d) 27/33 = 9/11'],
+    [124, 'Tiết 2', 4, '45 bạn học bơi, nam hơn nữ 7 bạn', 'giaitoan', [['Nam', '26'], ['Nữ', '19']], 'Bài giải\nNam: (45 + 7) : 2 = 26 (bạn)\nNữ: 26 − 7 = 19 (bạn)\nĐáp số: 26 nam; 19 nữ.'],
+    [124, 'Tiết 2', 5, 'Mặt bàn dài 1 m 20 cm, rộng bằng 2/3 chiều dài', 'giaitoan', [['Chu vi (cm)', '400']], 'Bài giải\n1 m 20 cm = 120 cm\nChiều rộng: 120 × 2/3 = 80 (cm)\nChu vi: (120 + 80) × 2 = 400 (cm)\nĐáp số: 400 cm.'],
+    [125, 'Tiết 3', 1, 'Đặt tính rồi tính', 'dattinh', [['45 278 + 37 305', '82583'], ['82 405 − 37 284', '45121'], ['51 605 × 4', '206420'], ['7 224 : 24', '301']], '82 583; 45 121; 206 420; 301'],
+    [126, 'Tiết 3', 2, 'Biểu đồ 4 đội đồng diễn', 'so', [['Đội Một', '120'], ['Đội Hai', '140'], ['Đội Ba', '100'], ['Đội Bốn', '120'], ['b) Trung bình', '120']], 'a) 120; 140; 100; 120.\nb) (120 + 140 + 100 + 120) : 4 = 120 (người).\nc) Đội Một và Đội Bốn bằng nhau.\nd) Đội Hai và Đội Ba hơn kém nhau 40 người.'],
+    [126, 'Tiết 3', 3, 'Ô tô nào đi hết ít thời gian nhất', 'chon', [['Đáp án', 'C', ABCD]], 'Đổi ra phút: đỏ 2/3 giờ = 40 phút; xanh 2 400 giây = 40 phút; đen 7/12 giờ = 35 phút; trắng 42 phút. Ô tô đen ít thời gian nhất. Chọn C.'],
+    [126, 'Tiết 3', 4, 'Hình H: vuông góc, bằng AE, song song AB', 've', null, 'a) Hình vuông ABCD có các cạnh kề vuông góc: AB và AD, AB và BC, BC và CD, CD và DA.\nb) AEQM là hình bình hành nên AE = MQ; MNPQ là hình thoi nên MQ = QP = PN = NM; MNGB là hình bình hành nên NG = MB… Dùng thước đo lại để ghi đủ các đoạn bằng AE.\nc) Dùng ê ke và thước để tìm các đoạn song song với AB trong hình (ví dụ cạnh DC của hình vuông).'],
+    [127, 'Tiết 3', 5, '128 bánh, lấy 3/4 chia đều 4 hộp; 16 hộp', 'giaitoan', [['Mỗi hộp', '24'], ['16 hộp', '384']], 'Bài giải\nSố bánh lấy ra: 128 × 3/4 = 96 (cái)\nMỗi hộp: 96 : 4 = 24 (cái)\n16 hộp: 24 × 16 = 384 (cái)\nĐáp số: 384 cái bánh.'],
+  ]);
 })(window.GV);
