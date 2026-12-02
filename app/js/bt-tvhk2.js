@@ -239,4 +239,179 @@
     [36, 'Nói và nghe', 2, 'Ghi góp ý', 'noi', null, 'Ghi ý kiến góp ý cho bạn hoặc được góp ý.'],
     [36, 'Vận dụng', 3, 'Chép thơ, ca dao về lòng biết ơn', 'vandung', null, 'Ví dụ: "Ăn quả nhớ kẻ trồng cây".'],
   ]);
+  /* ===== BÀI 11. SÁNG THÁNG NĂM ===== */
+  const TNB = ['Mục đích', 'Thời gian', 'Nơi chốn'];
+  A('V2-11', 'sgk', [
+    [49, 'Đọc', 1, 'Nhà thơ thăm Bác ở đâu, khi nào?', 'doc', null, 'Ở Việt Bắc, vào một buổi sáng tháng Năm.'],
+    [49, 'Đọc', 2, 'Đường lên Việt Bắc có gì đẹp?', 'doc', null, 'Suối dài, nương ngô xanh mướt; gió ngàn lồng lộng bốn phương.'],
+    [49, 'Đọc', 3, 'Tả khung cảnh nơi Bác làm việc', 'doc', null, 'Nhà sàn đơn sơ; Bác ngồi bên bàn viết; con chim bồ câu trắng ngây thơ đi tìm thóc quanh bồ công văn.'],
+    [49, 'Đọc', 4, 'Câu thơ cho thấy sự gắn bó giữa Bác và nhà thơ', 'doc', null, '"Bàn tay con nắm tay cha / Bàn tay Bác ấm vào da vào lòng." (và "Bác kêu con đến bên bàn")'],
+    [49, 'Đọc', 5, 'Hình ảnh nói lên sự cao cả, vĩ đại của Bác', 'doc', null, '"Bác ngồi đó, lớn mênh mông / Trời xanh biển rộng ruộng đồng nước non…"'],
+    [49, 'Luyện từ và câu', 1, 'Chủ ngữ, vị ngữ; thành phần thêm vào', 'ltvc', null, 'Cột A: Bác / đã đi khắp năm châu, bốn biển. Bác Hồ / đọc Tuyên ngôn Độc lập. Vườn cây Bác Hồ / xanh tốt quanh năm.\nCột B thêm: "Để tìm đường cứu nước", "Ngày 2 tháng 9 năm 1945", "Trong Phủ Chủ tịch".'],
+    [49, 'Luyện từ và câu', 2, 'Thành phần thêm vào bổ sung thông tin gì', 'ltvc', [['Để tìm đường cứu nước', TNB[0], TNB], ['Ngày 2 tháng 9 năm 1945', TNB[1], TNB], ['Trong Phủ Chủ tịch', TNB[2], TNB]], 'mục đích; thời gian; nơi chốn.'],
+    [49, 'Luyện từ và câu', 3, 'Nhận xét vị trí, dấu hiệu ngăn cách', 'ltvc', null, 'a) Đứng đầu câu, trước chủ ngữ và vị ngữ. b) Ngăn cách bằng dấu phẩy.'],
+    [50, 'Luyện từ và câu', 4, 'Trạng ngữ trong đoạn văn về Ngô Quyền', 'ltvc', null, '"Năm 938" – thời gian; "trên sông Bạch Đằng" – nơi chốn; "Sau chiến thắng oanh liệt đó" – thời gian; "Ngày nay" – thời gian.'],
+    [50, 'Viết', 1, 'Trả bài văn kể lại câu chuyện', 'viet', null, 'Soát: mở đầu – diễn biến – kết thúc rõ; chi tiết đúng; sắp xếp hợp lí; lỗi từ, câu, chính tả. Học bài bạn, viết lại một đoạn cho hay hơn.'],
+    [50, 'Vận dụng', 2, 'Đọc bài thơ Sáng tháng Năm cho người thân', 'vandung', null, 'Đọc diễn cảm, ngắt nghỉ đúng nhịp thơ lục bát.'],
+  ]);
+  A('V2-11', 'vbt', [
+    [37, 'Luyện từ và câu', 1, 'CN, VN và thành phần thêm vào', 'ltvc', null, 'Thành phần thêm: Để tìm đường cứu nước; Ngày 2 tháng 9 năm 1945; Trong Phủ Chủ tịch. CN: Bác; Bác Hồ; vườn cây Bác Hồ.'],
+    [37, 'Luyện từ và câu', 2, 'Thông tin bổ sung', 'ltvc', [['Để tìm đường cứu nước', TNB[0], TNB], ['Ngày 2 tháng 9 năm 1945', TNB[1], TNB], ['Trong Phủ Chủ tịch', TNB[2], TNB]], 'mục đích; thời gian; nơi chốn.'],
+    [38, 'Luyện từ và câu', 3, 'Nhận xét vị trí, dấu ngăn cách', 'ltvc', null, 'a) Đứng trước chủ ngữ và vị ngữ. b) Dấu phẩy.'],
+    [38, 'Luyện từ và câu', 4, 'Trạng ngữ và thông tin (Ngô Quyền)', 'ltvc', null, 'Năm 938 (thời gian); trên sông Bạch Đằng (nơi chốn); Sau chiến thắng oanh liệt đó (thời gian); Ngày nay (thời gian).'],
+    [38, 'Luyện từ và câu', 5, 'Đặt một câu có trạng ngữ', 'ltvc', null, 'Ví dụ: Sáng nay, em dậy sớm tập thể dục.'],
+    [39, 'Viết', 1, 'Phát hiện lỗi; viết lại cho hay hơn', 'viet', null, 'Ghi lỗi và viết lại một đoạn.'],
+    [40, 'Vận dụng', 2, 'Điền từ còn thiếu bài thơ Sáng tháng Năm', 'vandung', null, 'Vui sao một sáng tháng Năm / Suối dài xanh mướt nương ngô / Bốn phương lồng lộng thủ đô gió ngàn / Bác kêu con đến bên bàn / Bác ngồi Bác viết, nhà sàn đơn sơ / Con bồ câu trắng ngây thơ / Nó đi tìm thóc quanh bồ công văn / Lát rồi, chim nhé, chim ăn / Bàn tay con nắm tay cha / Bàn tay Bác ấm vào da vào lòng / Bác ngồi đó, lớn mênh mông / Trời xanh biển rộng ruộng đồng nước non.'],
+  ]);
+  /* ===== BÀI 12. CHÀNG TRAI LÀNG PHÙ ỦNG ===== */
+  const TNG = ['Toàn năng, vừa giỏi văn vừa giỏi võ', 'Đánh trận nào thắng trận đó', 'Bố trí lực lượng, trận địa', '(Trận đánh) thiệt hại nhiều'];
+  A('V2-12', 'sgk', [
+    [51, 'Đọc', 1, 'Câu văn nói về tài năng Phạm Ngũ Lão khi nhỏ', 'doc', null, '"Từ nhỏ, ông đã nổi tiếng thông minh, văn võ song toàn, chí khí khác thường."'],
+    [51, 'Đọc', 2, 'Chuyện gì xảy ra khi quân Trần Hưng Đạo đi qua?', 'doc', null, 'Ông mải đan sọt, nghĩ về binh thư, không hay biết quân đi qua; một người lính tức giận lấy giáo đâm vào đùi, máu chảy nhưng ông vẫn ngồi yên; đến khi ngựa của Trần Hưng Đạo qua mới sực tỉnh, đứng dậy vái chào.'],
+    [52, 'Đọc', 3, 'Ghép thẻ nguyên nhân – kết quả', 'doc', null, 'Vì Phạm Ngũ Lão có tài, có đức → nên ông được mời về kinh đô.\nNhờ được khổ luyện ở kinh đô → tài năng dần được bộc lộ.\nVì chỉ huy binh sĩ đánh tan giặc Nguyên → nên kẻ thù vô cùng khiếp sợ uy danh.\nVì trận đánh nào ông cũng thắng → nên ông được gọi là "vị tướng bách chiến bách thắng".'],
+    [52, 'Đọc', 4, 'Đóng góp của Phạm Ngũ Lão', 'doc', null, 'Trở thành vị tướng kiệt xuất, hai lần chỉ huy đánh tan giặc Nguyên, chỉ huy nhiều trận đánh và đều thắng, góp phần bảo vệ đất nước.'],
+    [53, 'Luyện từ và câu', 1, '"Tài" nghĩa là "có khả năng hơn người"', 'ltvc', [['tài nghệ', 'Có', ['Có', 'Không']], ['tài sản', 'Không', ['Có', 'Không']], ['tài trợ', 'Không', ['Có', 'Không']], ['tài hoa', 'Có', ['Có', 'Không']], ['tài năng', 'Có', ['Có', 'Không']]], 'tài nghệ, tài hoa, tài năng. (tài sản, tài trợ: "tài" là của cải, tiền bạc.)'],
+    [53, 'Luyện từ và câu', 2, 'Nghĩa của thành ngữ', 'ltvc', [['Văn võ song toàn', TNG[0], TNG], ['Bách chiến bách thắng', TNG[1], TNG], ['Bài binh bố trận', TNG[2], TNG], ['Hao binh tổn tướng', TNG[3], TNG]], 'Văn võ song toàn – toàn năng, vừa có tài văn chương vừa giỏi võ nghệ; Bách chiến bách thắng – đánh trận nào thắng trận đó; Bài binh bố trận – bố trí lực lượng, trận địa để chuẩn bị chiến đấu; Hao binh tổn tướng – (trận đánh) thiệt hại nhiều.'],
+    [53, 'Viết', 1, 'Đoạn văn nêu lí do yêu thích câu chuyện về yêu thương / biết ơn', 'viet', null, 'Đoạn mẫu: Em rất thích câu chuyện "Trên khóm tre đầu ngõ" của Vũ Hùng. Em thích cô bé Bua Kham nhân hậu, thương lũ cò con bị bão quật ngã nên nhờ ông đặt chúng về tổ cũ. Chi tiết em xúc động nhất là năm sau vợ chồng cò rủ thêm hàng chục cặp cò về làm tổ, khiến vườn nhà Bua Kham vui nhất vùng. Câu chuyện dạy em biết yêu thương loài vật. Đây là câu chuyện em sẽ nhớ mãi.'],
+    [54, 'Đọc mở rộng', 1, 'Đọc thơ, ca dao về lòng biết ơn; phiếu đọc sách', 'noi', null, 'Ví dụ: Ăn quả nhớ kẻ trồng cây… Phiếu: ngày đọc, tên bài thơ/chủ đề ca dao, câu em thích, mức độ yêu thích.'],
+    [54, 'Vận dụng', 2, 'Kể chuyện Chàng trai làng Phù Ủng', 'vandung', null, 'Kể theo trình tự: tài năng từ nhỏ → bị giáo đâm vẫn ngồi yên → Trần Hưng Đạo mời về kinh → trở thành vị tướng tài.'],
+  ]);
+  A('V2-12', 'vbt', [
+    [41, 'Viết', 1, 'Chuẩn bị, tìm ý đoạn văn nêu ý kiến', 'viet', null, 'Chọn câu chuyện; mở đầu (tên truyện, ý kiến chung) – triển khai (lí do, dẫn chứng) – kết thúc (khẳng định lại).'],
+    [41, 'Viết', 2, 'Viết đoạn văn', 'viet', null, 'Viết liền, không xuống dòng; mỗi lí do có dẫn chứng.'],
+    [42, 'Viết', 3, 'Đọc soát (bảng)', 'viet', null, 'Đủ 3 phần; lí do rõ ràng; không lỗi dùng từ, câu, chính tả.'],
+    [42, 'Đọc mở rộng', 1, 'Phiếu đọc sách thơ, ca dao biết ơn', 'noi', null, 'Ngày đọc, tên bài thơ hoặc chủ đề ca dao, mức độ yêu thích.'],
+    [42, 'Đọc mở rộng', 2, 'Chép đoạn thơ, ca dao bạn chia sẻ', 'noi', null, 'Chép đúng chính tả.'],
+    [43, 'Vận dụng', 3, 'Kể chuyện Chàng trai làng Phù Ủng', 'vandung', null, 'Nhân vật: Phạm Ngũ Lão — văn võ song toàn, mải nghĩ binh thư đến mức bị giáo đâm vẫn không biết; sau thành danh tướng.'],
+  ]);
+  /* ===== BÀI 13. VƯỜN CỦA ÔNG TÔI ===== */
+  const TGNC = ['Thời gian', 'Nơi chốn'];
+  A('V2-13', 'sgk', [
+    [55, 'Đọc', 1, 'Bà giới thiệu những cây nào?', 'doc', null, 'Cây mít cạnh bể nước, cây nhãn giữa vườn, cây sung ở bờ ao; ngoài ra có chuối, năm cây cau, hoa dành dành, hoa mẫu đơn.'],
+    [56, 'Đọc', 2, 'Qua lời bà, bạn nhỏ hiểu gì về vườn cây?', 'doc', null, 'Tất cả cây trong vườn đều do ông trồng; cây nào cũng gợi nhớ đến ông; cây nào lụi, bà bảo các chú trồng lại đúng như khi ông còn sống.'],
+    [56, 'Đọc', 3, 'Vì sao hình bóng ông không phai nhạt?', 'doc', null, 'Vì vườn cây ông trồng vẫn mãi xanh tươi; mỗi lần vào vườn, mọi người lại nhớ ông vun xới, chăm cây; bà giữ vườn y như khi ông còn sống.'],
+    [56, 'Đọc', 4, 'Đóng vai bạn nhỏ nhận xét vườn cây', 'doc', null, 'Ví dụ: "Vườn của ông thật đẹp, có đủ loại cây, mùa nào cũng có hoa. Mỗi cây đều chứa đựng tình yêu của ông."'],
+    [56, 'Đọc', 5, 'Em sẽ làm gì để giữ vườn cây của ông?', 'doc', null, 'Ví dụ: tưới cây, nhổ cỏ, bắt sâu cùng bà; cây nào lụi thì trồng lại đúng chỗ cũ.'],
+    [57, 'Luyện từ và câu', 1, 'Trạng ngữ và thông tin bổ sung', 'ltvc', [['a) Mùa xuân', TGNC[0], TGNC], ['b) Dưới chân đê', TGNC[1], TGNC], ['c) Tháng Ba', TGNC[0], TGNC], ['d) Trước nhà', TGNC[1], TGNC]], 'a) Mùa xuân – thời gian  b) Dưới chân đê – nơi chốn  c) Tháng Ba – thời gian  d) Trước nhà – nơi chốn'],
+    [57, 'Luyện từ và câu', 2, 'Đặt câu hỏi cho trạng ngữ', 'ltvc', null, 'a) Khi nào các loài hoa đua nhau khoe sắc? b) Đàn trâu đang thung thăng gặm cỏ ở đâu? c) Khi nào hoa ban nở trắng núi rừng Tây Bắc? d) Bà đã trồng một hàng cau thẳng tắp ở đâu?'],
+    [57, 'Luyện từ và câu', 3, 'Xếp trạng ngữ vào nhóm (cây cam của bà)', 'ltvc', [['Ở góc vườn', TGNC[1], TGNC], ['Tháng Chạp', TGNC[0], TGNC], ['Vào ngày Tết', TGNC[0], TGNC], ['Khắp gian phòng', TGNC[1], TGNC]], 'Thời gian: Tháng Chạp; Vào ngày Tết. Nơi chốn: Ở góc vườn; Khắp gian phòng.'],
+    [57, 'Luyện từ và câu', 4, 'Trạng ngữ thời gian, nơi chốn thay ô vuông', 'ltvc', null, 'Ví dụ: a) Trên cành cây, bầy chim hót líu lo. b) Mùa hè, hoa phượng nở đỏ rực. c) Sáng sớm, đoàn thuyền nối đuôi nhau ra khơi.'],
+    [58, 'Luyện từ và câu', 5, 'Hỏi – đáp về thời gian, nơi chốn', 'ltvc', null, 'Ví dụ: – Khi nào trường mình được nghỉ hè? – Cuối tháng Năm, trường mình được nghỉ hè. – Lớp mình tập văn nghệ ở đâu? – Ở hội trường.'],
+    [58, 'Viết', 1, 'Trả bài viết đoạn văn nêu ý kiến', 'viet', null, 'Đọc nhận xét về: chọn câu chuyện, cách nêu lí do, sắp xếp ý, dẫn chứng, dùng từ. Học bài bạn, sửa lỗi, viết lại câu cho hay hơn.'],
+    [58, 'Vận dụng', 2, 'Chia sẻ điều học được từ đoạn văn của bạn', 'vandung', null, 'Ví dụ: cách mở đầu hấp dẫn; dẫn chứng cụ thể.'],
+  ]);
+  A('V2-13', 'vbt', [
+    [43, 'Luyện từ và câu', 1, 'Gạch dưới trạng ngữ, thông tin bổ sung', 'ltvc', [['a) Mùa xuân', TGNC[0], TGNC], ['b) Dưới chân đê', TGNC[1], TGNC], ['c) Tháng Ba', TGNC[0], TGNC], ['d) Trước nhà', TGNC[1], TGNC]], 'Mùa xuân, Tháng Ba – thời gian; Dưới chân đê, Trước nhà – nơi chốn.'],
+    [44, 'Luyện từ và câu', 2, 'Đặt câu hỏi cho trạng ngữ', 'ltvc', null, 'Khi nào…? / … ở đâu?'],
+    [44, 'Luyện từ và câu', 3, 'Xếp trạng ngữ vào nhóm', 'ltvc', null, 'Thời gian: Tháng Chạp; Vào ngày Tết. Nơi chốn: Ở góc vườn; Khắp gian phòng.'],
+    [44, 'Luyện từ và câu', 4, 'Thêm trạng ngữ thời gian hoặc nơi chốn', 'ltvc', null, 'Ví dụ: Trên cành cây,…; Mùa hè,…; Sáng sớm,…'],
+    [44, 'Luyện từ và câu', 5, 'Đặt và trả lời câu hỏi về thời gian, nơi chốn', 'ltvc', null, '– Khi nào trường mình được nghỉ hè? – Cuối tháng Năm, trường mình được nghỉ hè.'],
+    [45, 'Viết', 1, 'Ưu, nhược điểm; viết lại 1–2 câu', 'viet', null, 'Ghi ưu điểm, nhược điểm; viết lại câu chưa hay.'],
+    [46, 'Vận dụng', 2, 'Điều muốn học tập từ đoạn văn của bạn', 'vandung', null, 'Ghi 1–2 điều.'],
+  ]);
+  /* ===== BÀI 14. TRONG LỜI MẸ HÁT ===== */
+  A('V2-14', 'sgk', [
+    [59, 'Đọc', 1, 'Khổ thơ cho thấy từ nhỏ bạn đã được nghe cổ tích, ca dao', 'doc', null, 'Khổ 1: "Tuổi thơ chở đầy cổ tích / Dòng sông lời mẹ ngọt ngào / Đưa con đi cùng đất nước / Chòng chành nhịp võng ca dao."'],
+    [59, 'Đọc', 2, 'Hình ảnh đẹp, gần gũi từ lời ru', 'doc', null, 'Cánh cò trắng, dải đồng xanh, màu vàng hoa mướp (và các hình ảnh làng quê khác trong bài).'],
+    [60, 'Đọc', 3, 'Qua khổ 3, bạn nhỏ là người thế nào?', 'doc', null, 'Bạn nhỏ yêu thương mẹ, biết quan tâm, nhận ra mẹ vất vả theo năm tháng (lưng mẹ còng dần), biết ơn mẹ.'],
+    [60, 'Đọc', 4, 'Đóng vai bạn nhỏ tâm sự với mẹ (khổ 4)', 'doc', null, 'Ví dụ: "Mẹ ơi, lời ru của mẹ đã cho con đôi cánh. Lớn lên con sẽ bay xa, nhưng con luôn nhớ lời mẹ hát."'],
+    [60, 'Đọc', 5, 'Bài thơ muốn nói về điều gì?', 'mc', null, 'Có thể chọn A, B hoặc C; ý chính: lời ru của mẹ nuôi dưỡng tâm hồn con, thể hiện tình mẹ và lòng biết ơn của con.'],
+    [60, 'Luyện từ và câu', 1, 'Hình ảnh nhân hoá trong bài thơ', 'ltvc', null, 'Ví dụ: "Tuổi thơ chở đầy cổ tích"; "Lời ru chắp con đôi cánh" (vật được tả bằng hoạt động của người).'],
+    [60, 'Luyện từ và câu', 2, 'Câu kể việc mẹ làm, có trạng ngữ thời gian / nơi chốn', 'ltvc', null, 'Ví dụ: Mỗi tối, mẹ kể chuyện cổ tích cho em nghe. Trong bếp, mẹ nấu những món em thích.'],
+    [61, 'Viết', 1, 'Lập dàn ý thuật lại sự việc "Uống nước nhớ nguồn"', 'viet', null, 'Ví dụ (thăm nghĩa trang liệt sĩ):\nMở bài: sáng 27/7, lớp em đến nghĩa trang liệt sĩ xã.\nThân bài: tập trung, nghe thầy nói về ý nghĩa; quét dọn, nhổ cỏ quanh mộ; thắp hương, dâng hoa; phút mặc niệm.\nKết bài: xúc động, biết ơn các anh hùng liệt sĩ; hứa học tốt.'],
+    [62, 'Nói và nghe', 1, 'Thuật lại sự việc "Uống nước nhớ nguồn"', 'noi', null, 'Nói theo dàn ý: giới thiệu – diễn biến – cảm xúc; dùng giọng nói, cử chỉ, tranh ảnh minh hoạ.'],
+    [62, 'Vận dụng', 2, 'Chia sẻ suy nghĩ; tìm đọc truyện về lòng biết ơn', 'vandung', null, 'Ví dụ truyện: Sự tích bánh chưng bánh giầy; Bông hoa cúc trắng…'],
+  ]);
+  A('V2-14', 'vbt', [
+    [46, 'Viết', 1, 'Chuẩn bị: sự việc, hoạt động chính', 'viet', null, 'Ghi sự việc đã tham gia hoặc chứng kiến và các hoạt động chính theo thứ tự.'],
+    [47, 'Viết', 2, 'Lập dàn ý', 'viet', null, 'Mở bài: giới thiệu sự việc. Thân bài: diễn biến theo trình tự. Kết bài: suy nghĩ, cảm xúc.'],
+    [47, 'Nói và nghe', 1, 'Ý chính sẽ trình bày', 'noi', null, 'Ghi ý chính theo dàn ý.'],
+    [48, 'Nói và nghe', 2, 'Ghi góp ý', 'noi', null, 'Ghi góp ý về diễn biến, cảm xúc, cách nói.'],
+    [48, 'Vận dụng', 3, 'Từ ngữ thể hiện cảm xúc; tìm đọc truyện biết ơn', 'vandung', null, 'Ví dụ từ ngữ: biết ơn, kính trọng, tự hào, xúc động.'],
+  ]);
+  /* ===== BÀI 15. NGƯỜI THẦY ĐẦU TIÊN CỦA BỐ TÔI ===== */
+  const NNMD = ['Nguyên nhân', 'Mục đích'];
+  A('V2-15', 'sgk', [
+    [63, 'Đọc', 1, 'Hành động bỏ mũ khi chào thầy nói lên điều gì?', 'doc', null, 'Thể hiện sự kính trọng, lễ phép của bố đối với thầy giáo cũ.'],
+    [64, 'Đọc', 2, 'Cử chỉ, lời nói, việc làm của thầy làm bố xúc động', 'doc', null, 'Thầy nhớ ra tên bố, ôm hôn bố; nhớ cả chỗ bố ngồi lớp Một, tính hiếu động, lần ốm nghỉ học lớp Hai; trò chuyện như chưa hề xa cách; còn giữ bài chính tả cũ của bố.'],
+    [64, 'Đọc', 3, 'Vì sao bố rưng rưng nước mắt?', 'doc', null, 'Vì bố xúc động khi thấy thầy vẫn giữ gìn bài chính tả của mình suốt bao năm, nhận ra tình thương, sự trân trọng thầy dành cho học trò; bố nhớ lại kỉ niệm tuổi thơ.'],
+    [64, 'Đọc', 4, 'Bạn nhỏ có cảm nghĩ gì?', 'doc', null, 'Bạn nhỏ cảm động, hiểu vì sao bố kính trọng thầy; thêm yêu quý, biết ơn thầy cô của mình.'],
+    [64, 'Đọc', 5, 'Ý nghĩa câu chuyện', 'doc', null, 'Ca ngợi tình thầy trò sâu nặng; nhắc chúng ta luôn kính trọng, biết ơn thầy cô (tôn sư trọng đạo).'],
+    [65, 'Luyện từ và câu', 1, 'Trạng ngữ và thông tin bổ sung', 'ltvc', [['a) Nhờ chuyến đi cùng bố', NNMD[0], NNMD], ['b) Vì đã cống hiến đời mình cho Tổ quốc', NNMD[0], NNMD], ['c) Để ghi nhớ công ơn…', NNMD[1], NNMD]], 'a) Nhờ chuyến đi cùng bố – nguyên nhân  b) Vì đã cống hiến đời mình cho Tổ quốc – nguyên nhân  c) Để ghi nhớ công ơn của các thương binh, liệt sĩ – mục đích'],
+    [65, 'Luyện từ và câu', 2, 'Đặt câu hỏi cho trạng ngữ', 'ltvc', null, 'b) Vì sao các liệt sĩ được nhân dân đời đời ghi ơn? c) Trường em tổ chức hoạt động đền ơn đáp nghĩa để làm gì?'],
+    [65, 'Luyện từ và câu', 3, 'Xếp trạng ngữ vào nhóm', 'ltvc', [['a) Nhờ nguồn nước trong lành', NNMD[0], NNMD], ['b) Để viết được bài văn hay', NNMD[1], NNMD], ['c) Nhằm giúp học sinh có trải nghiệm thực tế', NNMD[1], NNMD], ['d) Vì có vẻ đẹp hùng vĩ và thơ mộng', NNMD[0], NNMD]], 'Nguyên nhân: a, d. Mục đích: b, c.'],
+    [65, 'Luyện từ và câu', 4, 'Chọn vì, để hoặc nhờ', 'ltvc', [['a) … mở rộng kiến thức', 'Để', ['Vì', 'Để', 'Nhờ']], ['b) … bác lao công', 'Nhờ', ['Vì', 'Để', 'Nhờ']], ['c) … mưa bão', 'Vì', ['Vì', 'Để', 'Nhờ']]], 'a) Để  b) Nhờ  c) Vì'],
+    [66, 'Luyện từ và câu', 5, 'Đặt câu có trạng ngữ nguyên nhân, mục đích theo tranh', 'ltvc', null, 'Ví dụ: Nhờ chăm chỉ tập luyện, Nam đã đạt giải nhất. Để có sức khoẻ tốt, chúng em tập thể dục mỗi sáng.'],
+    [66, 'Viết', 1, 'Viết bài văn thuật lại sự việc "Uống nước nhớ nguồn"', 'viet', null, 'Bài mẫu ngắn: Sáng 27 tháng 7 vừa qua, lớp em đến thăm nghĩa trang liệt sĩ của xã. Đầu tiên, thầy giáo kể về sự hi sinh của các anh hùng liệt sĩ. Tiếp theo, chúng em chia nhau quét lá, nhổ cỏ quanh các ngôi mộ. Sau đó, cả lớp thắp hương, đặt những bó hoa tươi và đứng mặc niệm. Em thấy lòng mình lặng đi vì xúc động. Em tự hứa sẽ học thật giỏi để xứng đáng với sự hi sinh của các chú.'],
+    [66, 'Viết', 2, 'Đọc soát và chỉnh sửa', 'viet', null, 'Bố cục 3 phần; sự việc thể hiện truyền thống; đúng trình tự; từ ngữ, câu đúng.'],
+    [66, 'Vận dụng', 3, 'Đọc bài văn cho người thân nghe', 'vandung', null, 'Ghi lại góp ý của người thân.'],
+  ]);
+  A('V2-15', 'vbt', [
+    [49, 'Luyện từ và câu', 1, 'Gạch dưới trạng ngữ, thông tin bổ sung', 'ltvc', [['a) Nhờ chuyến đi cùng bố', NNMD[0], NNMD], ['b) Vì đã cống hiến…', NNMD[0], NNMD], ['c) Để ghi nhớ công ơn…', NNMD[1], NNMD]], 'a, b – nguyên nhân; c – mục đích.'],
+    [49, 'Luyện từ và câu', 2, 'Đặt câu hỏi cho trạng ngữ', 'ltvc', null, 'b) Vì sao các liệt sĩ được nhân dân đời đời ghi ơn? c) Trường em tổ chức hoạt động đền ơn đáp nghĩa để làm gì?'],
+    [49, 'Luyện từ và câu', 3, 'Xếp trạng ngữ vào nhóm', 'ltvc', [['a) Nhờ nguồn nước trong lành', NNMD[0], NNMD], ['b) Để viết được bài văn hay', NNMD[1], NNMD], ['c) Nhằm giúp học sinh…', NNMD[1], NNMD], ['d) Vì có vẻ đẹp hùng vĩ…', NNMD[0], NNMD]], 'Nguyên nhân: a, d. Mục đích: b, c.'],
+    [50, 'Luyện từ và câu', 4, 'Điền vì, để hoặc nhờ', 'ltvc', [['a)', 'Để', ['Vì', 'Để', 'Nhờ']], ['b)', 'Nhờ', ['Vì', 'Để', 'Nhờ']], ['c)', 'Vì', ['Vì', 'Để', 'Nhờ']]], 'a) Để  b) Nhờ  c) Vì'],
+    [50, 'Luyện từ và câu', 5, 'Đặt câu có trạng ngữ nguyên nhân, mục đích', 'ltvc', null, 'Ví dụ: Vì trời mưa to, trận bóng phải hoãn lại. Để bảo vệ môi trường, chúng em nhặt rác quanh trường.'],
+    [51, 'Viết', 1, 'Viết bài văn thuật lại sự việc', 'viet', null, 'Theo ý ở trang 47.'],
+    [52, 'Viết', 2, 'Đọc soát (bảng Có / Không)', 'viet', null, 'Tự kiểm tra bố cục, nội dung, trình tự, dùng từ.'],
+    [52, 'Viết', 3, 'Ghi lỗi cần sửa', 'viet', null, 'Ghi và sửa.'],
+    [52, 'Vận dụng', 4, 'Góp ý của người thân', 'vandung', null, 'Ghi lại góp ý.'],
+  ]);
+  /* ===== BÀI 16. NGỰA BIÊN PHÒNG ===== */
+  A('V2-16', 'sgk', [
+    [67, 'Đọc', 1, 'Chú bộ đội làm nhiệm vụ gì; vất vả thế nào?', 'doc', null, 'Chú cưỡi ngựa tuần tra, bảo vệ biên giới. Công việc vất vả: đi cả lúc sớm rừng mù sương, đêm đông giá buốt, đường rừng khó đi.'],
+    [67, 'Đọc', 2, 'Ngựa biên phòng được miêu tả thế nào?', 'doc', null, 'Ngựa phi nhanh như bay, cả cánh rừng nổi gió; phăm phăm bốn vó như băm xuống mặt đường; vó ngựa như có mắt; xong việc bước thong thả. Gợi cảm nghĩ: ngựa khoẻ, dũng mãnh, gắn bó với chú bộ đội.'],
+    [68, 'Đọc', 3, 'Chi tiết cho thấy chú bộ đội và các bạn nhỏ yêu quý ngựa', 'doc', null, 'Xong việc, chú bộ đội đi bên cạnh, để ngựa bước thong thả; các bạn nhỏ trong bản phơi thật nhiều cỏ thơm để mùa đông tặng ngựa.'],
+    [68, 'Đọc', 4, 'Vì sao ngựa biên phòng được yêu quý?', 'doc', null, 'Vì ngựa cùng chú bộ đội vượt gian khổ bảo vệ biên giới, giữ bình yên cho bản làng.'],
+    [68, 'Đọc', 5, 'Ý nghĩa bài thơ', 'mc', null, 'Có thể chọn A, B hoặc C; ý chính: ca ngợi ngựa và chiến sĩ biên phòng, nhắc ta biết ơn những người bảo vệ biên cương.'],
+    [68, 'Luyện từ và câu', 1, 'Câu thơ có so sánh', 'ltvc', null, 'So sánh đặc điểm của hoạt động: "Ngựa phi nhanh như bay"; "Ngựa phăm phăm bốn vó / Như băm xuống mặt đường". So sánh đặc điểm của sự vật: "Vó ngựa như có mắt".'],
+    [68, 'Luyện từ và câu', 2, 'Viết 2–3 câu về ngựa, có so sánh', 'ltvc', null, 'Ví dụ: Chú ngựa có bộ lông nâu bóng như được bôi dầu. Ngựa phi nhanh như một cơn gió.'],
+    [68, 'Viết', 1, 'Trả bài văn thuật lại một sự việc', 'viet', null, 'Nghe nhận xét về bố cục, trình tự, dùng từ; tự chữa; học bài tốt; viết lại một đoạn hay hơn.'],
+    [69, 'Đọc mở rộng', 1, 'Đọc truyện về lòng biết ơn, phiếu đọc sách', 'noi', null, 'Gợi ý: Nhật kí trưởng thành của đứa trẻ ngoan – Làm một người biết ơn; Món quà của lòng biết ơn. Phiếu: tên, ngày đọc, nội dung, điều xúc động, bài học.'],
+    [69, 'Vận dụng', 2, 'Chia sẻ câu chuyện về lòng biết ơn', 'vandung', null, 'Kể cho người thân và ghi lại cảm xúc của họ.'],
+  ]);
+  A('V2-16', 'vbt', [
+    [53, 'Viết', 1, 'Điều muốn học tập từ bài tốt', 'viet', null, 'Ghi 2–3 điều.'],
+    [53, 'Viết', 2, 'Viết lại một đoạn hay hơn', 'viet', null, 'Thêm chi tiết, từ ngữ cảm xúc.'],
+    [53, 'Đọc mở rộng', 1, 'Phiếu đọc sách truyện biết ơn', 'noi', null, 'Tên câu chuyện, nội dung chính, điều xúc động, mức độ yêu thích.'],
+    [54, 'Đọc mở rộng', 2, 'Nội dung bạn chia sẻ', 'noi', null, 'Ghi nội dung chính, điều xúc động.'],
+    [54, 'Vận dụng', 3, 'Suy nghĩ của người thân về câu chuyện', 'vandung', null, 'Ghi lại.'],
+  ]);
+  /* ===== ÔN TẬP GIỮA HỌC KÌ II ===== */
+  const ONGK2 = [
+    [70, 'Ôn tập (1)', 1, 'Đọc một bài chủ điểm Sống để yêu thương, trả lời câu hỏi', 'doc', null, 'Hải Thượng Lãn Ông: chữa bệnh, cho thuốc người nghèo không lấy tiền. Vệt phấn trên mặt bàn: Minh ân hận, muốn làm lành với Thi Ca. Ông Bụt đã đến: ông nhạc sĩ thay chậu lan mới. Con muốn làm một cái cây: ông trồng cây ổi cho cháu. Tờ báo tường của tôi: em khen bạn gan dạ, tốt bụng.'],
+    [70, 'Ôn tập (1)', 2, 'Nghe – viết: Cảm xúc Trường Sa (4 khổ đầu)', 'viet', null, 'Chú ý viết hoa tên đảo: Trường Sa, Đá Thị, Len Đao, Song Tử Tây, Sơn Ca, Sinh Tồn.'],
+    [71, 'Ôn tập (1)', 3, 'Chủ ngữ, vị ngữ (Quê hương)', 'ltvc', null, 'Mùa xuân / trở về. Nước biển / ấm hẳn lên. Những con sóng / không còn ầm ào nữa. Đại dương / khe khẽ hát những lời ca êm đềm. Đàn cá hồi / bỗng ngừng kiếm ăn, ngẩn ngơ nhớ tới quê hương. "Nơi chôn rau cắt rốn" của chúng / là thượng nguồn của dòng sông.'],
+    [71, 'Ôn tập (1)', 4, 'Tìm trạng ngữ trong các đoạn văn', 'ltvc', null, 'a) Mùa đông; Khi đi chợ; Mỗi khi ăn cơm.\nb) Một giờ sau cơn dông; Mùa hè; Quanh các luống kim hương.'],
+    [71, 'Ôn tập (1)', 5, 'Đoạn văn 2–3 câu về nhân vật; xác định CN, VN, TN', 'ltvc', null, 'Ví dụ: Một ngày đầu hè, (TN) đôi cò / bay đến khóm tre. Sau cơn bão, (TN) Bua Kham / nhờ ông đặt cò con về tổ.'],
+    [71, 'Ôn tập (2)', 1, 'Đọc thuộc lòng đoạn thơ, trả lời câu hỏi', 'doc', null, 'Ví dụ: Sáng tháng Năm — "Bàn tay con nắm tay cha / Bàn tay Bác ấm vào da vào lòng" thể hiện tình cảm của nhà thơ khi gặp Bác.'],
+    [72, 'Ôn tập (2)', 2, 'Trứng bọ ngựa nở', 'doc', null, 'a) Giới thiệu sự việc trứng bọ ngựa nở trên cành chanh bên cửa sổ.\nb) Trong lúc lách khỏi kẽ hở: bé tí như con muỗi, màu xanh cốm, đầu tinh nghịch, mắt thô lố, cố trườn ra. Khi vừa ra khỏi ổ: treo lơ lửng trên sợi tơ, nằm đờ một lát rồi ngọ ngoạy, sợi tơ dài ra thả xuống. Lúc "đổ bộ": chú đầu đàn đứng hiên ngang trên quả chanh, giương đôi tay kiếm, lắc lư như võ sĩ; cả đàn chạy tíu tít, dàn quân khắp cây chanh.\nc) Ví dụ: thích hình ảnh chú bọ ngựa đầu đàn như võ sĩ, vì rất ngộ nghĩnh.'],
+    [73, 'Ôn tập (2)', 3, 'Câu chủ đề trong mỗi đoạn', 'viet', null, 'a) "Cuộc sống quê tôi gắn bó với cây cọ." (đầu đoạn)\nb) "Ngày mùa, cánh đồng lúa trông thật đẹp mắt." (cuối đoạn)\nc) "Sau trận mưa rào, mọi vật đều sáng và tươi." (đầu đoạn)'],
+    [73, 'Ôn tập (2)', 4, 'Đoạn văn có câu chủ đề "Họ hàng nhà kiến chăm chỉ, hiền lành."', 'viet', null, 'Ví dụ: Họ hàng nhà kiến chăm chỉ, hiền lành. Suốt ngày, chúng tha mồi về tổ. Kiến nào cũng bận rộn, chẳng con nào chịu ngồi yên. Gặp nhau, chúng chạm râu như chào hỏi. Chúng chẳng bao giờ làm hại ai.'],
+    [74, 'Ôn tập (3)', 1, 'Mẹ vắng nhà ngày bão: các bạn nhỏ hiểu điều gì?', 'doc', null, 'Khi mẹ vắng nhà, các bạn thấy thiếu vắng, mong nhớ mẹ; khi mẹ về, ngôi nhà như sáng ấm lên — các bạn hiểu mẹ quan trọng, gắn bó thế nào với gia đình.'],
+    [74, 'Ôn tập (3)', 2, 'Cảm nhận hai dòng "Mẹ về như nắng mới…"', 'mc', null, 'Có thể chọn A, B hoặc C và nói lí do; ý nào cũng hợp lí.'],
+    [74, 'Ôn tập (3)', 3, 'Viết 5–7 câu tình cảm về người thân', 'viet', null, 'Mở đầu giới thiệu người thân → kỉ niệm, việc làm của người đó → tình cảm, việc em làm → khẳng định tình cảm.'],
+    [75, 'Đánh giá', 1, 'Con rắn vuông: suy nghĩ khi đọc tên, chi tiết gây cười, phê phán', 'doc', null, '1) Tò mò vì không có con rắn nào vuông. 2) Anh chồng cứ giảm dần chiều dài con rắn, đến 40 thước bằng bề ngang — thành "con rắn vuông". 3) Phê phán tính khoác lác.'],
+    [76, 'Đánh giá', 2, 'Người nông dân và con chim ưng: câu 1–3', 'doc', null, '1) Chim ưng bị thương nặng. 2) Bác mang về nhà, tận tình chăm sóc, chữa vết thương. 3) Bác thả chim về với bầu trời — bác hiền lành, tốt bụng, yêu thương loài vật.'],
+    [78, 'Đánh giá', 3, 'Đ, S (câu 4)', 'doc', [['a) Chim ưng trở về bầu trời', 'Đ', DS], ['b) Không quay lại gặp người cứu mình', 'S', DS], ['c) Thỉnh thoảng về thăm nhà bác', 'S', DS], ['d) Quắp mũ để bác đuổi theo', 'Đ', DS], ['e) Nhờ đuổi theo chim, bác thoát nạn', 'Đ', DS]], 'a) Đ  b) S  c) S  d) Đ  e) Đ'],
+    [78, 'Đánh giá', 4, 'Câu chuyện muốn nói điều gì? (câu 5)', 'mc', [['Câu 5', 'C', ABCD]], 'C. Ở hiền thì gặp lành.'],
+    [78, 'Đánh giá', 5, 'Trạng ngữ và thông tin (câu 6)', 'ltvc', null, '"Một ngày kia", "trong lúc đi làm nương" — đều bổ sung thông tin về thời gian.'],
+    [78, 'Đánh giá', 6, 'Đặt câu có trạng ngữ mục đích / nguyên nhân (câu 7)', 'ltvc', null, 'Ví dụ: Nhờ đuổi theo chim ưng, bác nông dân thoát nạn. Để cứu chim ưng, bác tận tình chữa vết thương cho nó.'],
+    [78, 'Đánh giá', 7, 'Viết tiếp câu có vị ngữ nêu đặc điểm (câu 8)', 'ltvc', null, 'Trong câu chuyện, người nông dân rất hiền lành, tốt bụng.'],
+    [78, 'Đánh giá', 8, 'Viết (chọn 1 trong 3 đề)', 'viet', null, 'Đề 1: đoạn văn nêu lí do yêu thích câu chuyện. Đề 2: đoạn văn tình cảm về bác nông dân. Đề 3: bài văn kể lại chuyện Thánh Gióng hoặc An Dương Vương.'],
+  ];
+  A('V2-GK', 'sgk', ONGK2);
+  A('V2-GK', 'vbt', [
+    [55, 'Tiết 1–2', 1, 'Trả lời câu hỏi về bài đọc chủ điểm Sống để yêu thương', 'doc', null, ONGK2[0][6]],
+    [55, 'Tiết 1–2', 2, 'Gạch chéo ngăn CN, VN (Quê hương)', 'ltvc', null, ONGK2[2][6]],
+    [55, 'Tiết 1–2', 3, 'Gạch dưới trạng ngữ', 'ltvc', null, ONGK2[3][6]],
+    [56, 'Tiết 1–2', 4, 'Đoạn văn 2–3 câu, gạch TN và ngăn CN/VN', 'ltvc', null, ONGK2[4][6]],
+    [56, 'Tiết 3–4', 1, 'Tên bài thơ đọc thuộc và câu trả lời', 'doc', null, ONGK2[5][6]],
+    [56, 'Tiết 3–4', 2, 'Trứng bọ ngựa nở', 'doc', null, ONGK2[6][6]],
+    [57, 'Tiết 3–4', 3, 'Câu chủ đề của 3 đoạn văn', 'viet', null, ONGK2[7][6]],
+    [58, 'Tiết 3–4', 4, 'Đoạn văn về họ hàng nhà kiến', 'viet', null, ONGK2[8][6]],
+    [58, 'Tiết 5', 1, 'Mẹ vắng nhà ngày bão', 'doc', null, ONGK2[9][6]],
+    [59, 'Tiết 5', 2, 'Cảm nhận "Mẹ về như nắng mới…"', 'mc', null, ONGK2[10][6]],
+    [59, 'Tiết 5', 3, '5–7 câu tình cảm về người thân', 'viet', null, ONGK2[11][6]],
+  ]);
 })(window.GV);
