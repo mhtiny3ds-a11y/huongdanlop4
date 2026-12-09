@@ -124,12 +124,57 @@
   const plant = () => { const t = totalStars(); return t >= 200 ? ['🍎', 'Cây ra quả'] : t >= 100 ? ['🌳', 'Cây cổ thụ'] : t >= 40 ? ['🪴', 'Cây non'] : t >= 12 ? ['🌿', 'Cây con'] : t >= 1 ? ['🌱', 'Mầm xanh'] : ['🌰', 'Hạt giống']; };
 
   /* ================= GIỌNG ĐỌC ================= */
-  let viVoice = null;
-  function pickVoice() { try { const v = speechSynthesis.getVoices(); viVoice = v.find(x => /^vi/i.test(x.lang)) || null; } catch (e) { } }
-  try { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; } catch (e) { }
+  /* Giọng đọc: luôn tiếng Việt. Ưu tiên giọng tiếng Việt có sẵn trên máy; máy không có thì dùng giọng tiếng Việt trực tuyến;
+     không bao giờ để giọng tiếng Anh đọc chữ Việt. */
+  let viVoice = null, ttsAudio = null, ttsSeq = 0;
+  function pickVoice() {
+    try {
+      const v = speechSynthesis.getVoices();
+      const vi = v.filter(x => /^vi([-_]|$)/i.test(x.lang || '') || /vietnam|việt|tiếng việt/i.test(x.name || ''));
+      viVoice = vi.find(x => /google/i.test(x.name)) || vi.find(x => x.localService) || vi[0] || null;
+    } catch (e) { }
+  }
+  try { pickVoice(); if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', pickVoice); else speechSynthesis.onvoiceschanged = pickVoice; } catch (e) { }
+  function stopSpeak() { ttsSeq++; try { speechSynthesis.cancel(); } catch (e) { } if (ttsAudio) { try { ttsAudio.pause(); } catch (e) { } ttsAudio = null; } }
+  function ttsText(t) {
+    return String(t)
+      .replace(/(\d)\s*[–—]\s*(\d)/g, '$1 đến $2')
+      .replace(/(\d)\s*[−-]\s*(\d)/g, '$1 trừ $2').replace(/−/g, ' trừ ')
+      .replace(/(\d)\s*[×x]\s*(\d)/g, '$1 nhân $2').replace(/×/g, ' nhân ')
+      .replace(/(\d)\s*:\s*(\d)/g, '$1 chia $2')
+      .replace(/(^|[\s=+×:(])\?(?=[\s=+×:)]|$)/g, '$1 mấy ')
+      .replace(/(\d) (?=\d{3}\b)/g, '$1')
+      .replace(/=/g, ' bằng ')
+      .replace(/[*_#•→←▾▴]/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+  function ttsChunks(t) {
+    const out = []; let cur = '';
+    t.split(/(?<=[.!?;:,])\s+/).forEach(w => {
+      while (w.length > 180) { const k = w.lastIndexOf(' ', 180) > 40 ? w.lastIndexOf(' ', 180) : 180; if (cur) { out.push(cur); cur = ''; } out.push(w.slice(0, k)); w = w.slice(k).trim(); }
+      if ((cur + ' ' + w).trim().length > 180) { out.push(cur); cur = w; } else cur = (cur + ' ' + w).trim();
+    });
+    if (cur) out.push(cur); return out.filter(Boolean);
+  }
+  function speakOnline(t) {
+    const parts = ttsChunks(t), my = ++ttsSeq; let i = 0;
+    const next = () => {
+      if (my !== ttsSeq || i >= parts.length) { ttsAudio = null; return; }
+      const a = new Audio('https://translate.google.com/translate_tts?ie=UTF-8&tl=vi&client=tw-ob&ttsspeed=0.9&q=' + encodeURIComponent(parts[i++]));
+      ttsAudio = a; a.onended = next;
+      const fail = () => { if (my === ttsSeq && !speak.warned) { speak.warned = 1; toast('Chưa đọc được bằng tiếng Việt. Ba mẹ cài giọng đọc tiếng Việt trong Cài đặt của máy nhé.'); } };
+      a.onerror = fail; const pr = a.play(); if (pr && pr.catch) pr.catch(fail);
+    };
+    next();
+  }
   function speak(t) {
     if (!S.set.tts) return;
-    try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(String(t).replace(/[−–]/g, ' trừ ').replace(/×/g, ' nhân ').replace(/:/g, ' chia ').replace(/\?/g, ' mấy ')); u.lang = 'vi-VN'; if (viVoice) u.voice = viVoice; u.rate = .9; speechSynthesis.speak(u); if (!viVoice && !speak.warned) { speak.warned = 1; toast('Máy chưa có giọng đọc tiếng Việt — ba mẹ có thể cài trong Cài đặt của máy.'); } } catch (e) { }
+    const txt = ttsText(t); if (!txt) return;
+    stopSpeak(); if (!viVoice) pickVoice();
+    if (viVoice) {
+      try { const u = new SpeechSynthesisUtterance(txt); u.voice = viVoice; u.lang = viVoice.lang || 'vi-VN'; u.rate = .9; speechSynthesis.speak(u); return; } catch (e) { }
+    }
+    if (navigator.onLine !== false) { speakOnline(txt); return; }
+    if (!speak.warned) { speak.warned = 1; toast('Máy chưa có giọng đọc tiếng Việt và đang mất mạng. Ba mẹ cài giọng tiếng Việt trong Cài đặt của máy nhé.'); }
   }
 
   /* ================= TIỆN ÍCH GIAO DIỆN ================= */
@@ -175,7 +220,7 @@
   /* ================= ĐIỀU HƯỚNG ================= */
   let view = { tab: 'home' };
   let filter = { toan: { tap: 1, q: '' }, tv: { tap: 1, q: '' }, goc: { mon: 'toan' } };
-  function go(v) { view = v; closeSheet(); try { speechSynthesis.cancel(); } catch (e) { } render(); window.scrollTo(0, 0); }
+  function go(v) { view = v; closeSheet(); stopSpeak(); render(); window.scrollTo(0, 0); }
   function render() {
     if (!F.cur || !S.onboard) return ob.on ? renderOnboard() : renderLogin();
     if (view.player) return; // trình phát tự vẽ
@@ -183,7 +228,7 @@
     $app.className = ''; (tabs[view.tab] || renderHome)(); renderTabbar();
     on('#lo', 'click', logout);
   }
-  function logout() { try { speechSynthesis.cancel(); } catch (e) { } save(); F.cur = null; saveF(); S = normS({}); P = null; parentUntil = 0; ptab = 'tong'; view = { tab: 'home' }; closeSheet(); render(); window.scrollTo(0, 0); }
+  function logout() { stopSpeak(); save(); F.cur = null; saveF(); S = normS({}); P = null; parentUntil = 0; ptab = 'tong'; view = { tab: 'home' }; closeSheet(); render(); window.scrollTo(0, 0); }
   function renderTabbar() {
     let tb = document.querySelector('.tabbar'); if (!tb) { tb = document.createElement('nav'); tb.className = 'tabbar'; document.body.appendChild(tb); }
     const T = [['home', '🏠', 'Hôm nay'], ['toan', '🔢', 'Toán'], ['tv', '📖', 'Tiếng Việt'], ['goc', '🌱', 'Gốc'], ['phu', '👪', 'Ba mẹ']];

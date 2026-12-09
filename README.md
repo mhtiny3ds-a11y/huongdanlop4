@@ -59,6 +59,12 @@ Xem đáp số xong, con làm một **bài sinh đôi** (cùng dạng, khác s�
 
 Lưu ý: chỉ mục được lập tự động bằng nhận dạng chữ, nên đôi chỗ số bài hoặc vài chữ gợi nhớ có thể lệch so với sách. Con luôn đối chiếu với trang sách giấy. Ứng dụng có ghi chú: nếu số trong sách khác số Rùa đưa ra thì con báo ba mẹ.
 
+## Giọng đọc
+
+- Luôn đọc bằng **tiếng Việt**: dùng giọng tiếng Việt có sẵn trên máy; máy không có thì dùng giọng tiếng Việt trực tuyến (cần mạng, gửi câu cần đọc tới dịch vụ đọc của Google). Không dùng giọng tiếng Anh.
+- Phép tính được đọc thành lời: "25 − 7 = ?" → "25 trừ 7 bằng mấy".
+- Muốn giọng đọc chạy cả khi mất mạng: cài giọng tiếng Việt trong Cài đặt của máy (Android: Cài đặt → Chuyển văn bản thành giọng nói → Tiếng Việt; iPhone: Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Việt).
+
 ## Dữ liệu
 
 - Tiến độ được lưu trong **trình duyệt của máy** (localStorage), không gửi đi đâu. Nên vào **Ba mẹ → Cài đặt → Tải file sao lưu** định kỳ (file gồm tất cả các hồ sơ; khôi phục được cả file sao lưu bản cũ một con).
