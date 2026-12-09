@@ -220,7 +220,7 @@
   /* ================= ĐIỀU HƯỚNG ================= */
   let view = { tab: 'home' };
   let filter = { toan: { tap: 1, q: '' }, tv: { tap: 1, q: '' }, goc: { mon: 'toan' } };
-  function go(v) { view = v; closeSheet(); stopSpeak(); render(); window.scrollTo(0, 0); }
+  function go(v) { if (window.__gvReload && !P) { location.reload(); return; } view = v; closeSheet(); stopSpeak(); render(); window.scrollTo(0, 0); }
   function render() {
     if (!F.cur || !S.onboard) return ob.on ? renderOnboard() : renderLogin();
     if (view.player) return; // trình phát tự vẽ
@@ -730,5 +730,15 @@
 
   /* ================= KHỞI ĐỘNG ================= */
   render();
-  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { });
+  /* Cập nhật ngay: luôn hỏi bản mới khi mở app / quay lại app; có bản mới thì tự tải lại (đợi con làm xong bài đang dở). */
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    const hadCtl = !!navigator.serviceWorker.controller; let reloaded = false;
+    const doReload = () => { if (reloaded) return; if (P) { window.__gvReload = true; return; } reloaded = true; location.reload(); };
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadCtl) doReload(); });
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
+      const chk = () => reg.update().catch(() => { });
+      chk(); setInterval(chk, 30 * 60 * 1000);
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') chk(); });
+    }).catch(() => { });
+  }
 })();
